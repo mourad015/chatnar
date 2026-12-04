@@ -3,3 +3,5 @@
 2026-12-04 19:08 · render smoke test · src/ from template, shared playwright 1.63.0 · cache/smoke-v1 · ok (CPU, SwiftShader)
 2026-12-04 19:10 · script v1 drafted · Derja survival horror, Douz → Ksar Ghilane · plan/script.md · awaiting approval
 2026-12-04 19:25 · VO intake · user sent vo_v1.wav (104.58 s, 24 kHz mono, -22.3 LUFS, peak -1.2 dB), reworded script · assets/vo/vo_v1.wav, plan/beats.json, plan/script-v2-as-recorded.md · 60 phrases timed by silence detection; text rebuilt from Whisper small (sherpa-onnx, model from GitHub releases), unconfirmed
+2026-12-04 19:40 · text confirmed by user; VO tightened (pauses capped 0.45 s, 104.6 → 92.3 s incl. 2 s tail) · assets/vo/vo_v1_tight.wav, plan/beats.json · ok, tightening not yet approved
+2026-12-04 20:05 · scenes built (15 picture scenes + overlay), two passes · src/lib.js, src/film.js, src/overlay.js; fonts Cairo + Space Mono (OFL, via @fontsource npm) · storyboard v1 rendered: renders/previews/Storyboard v1.jpg, plan/frames/storyboard-v1/

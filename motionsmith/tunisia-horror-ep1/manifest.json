@@ -1,1 +1,43 @@
-[{"path":"assets/refs/ref.mp4","type":"video","source_url":"user upload","author":"unknown (user-supplied reference)","license":"reference-only","used_in":[]}]
+[
+ {
+  "path": "assets/refs/ref.mp4",
+  "type": "video",
+  "source_url": "user upload",
+  "author": "unknown (user-supplied reference)",
+  "license": "reference-only",
+  "used_in": []
+ },
+ {
+  "path": "assets/vo/vo_v1.wav",
+  "type": "audio",
+  "source_url": "user upload",
+  "author": "user",
+  "license": "user-owned",
+  "used_in": [
+   "all"
+  ]
+ },
+ {
+  "path": "assets/fonts/Cairo/",
+  "type": "font",
+  "source_url": "https://www.npmjs.com/package/@fontsource/cairo",
+  "author": "The Cairo Project Authors",
+  "license": "SIL OFL 1.1",
+  "license_file": "assets/fonts/Cairo/LICENSE",
+  "used_in": [
+   "captions",
+   "labels"
+  ]
+ },
+ {
+  "path": "assets/fonts/SpaceMono/",
+  "type": "font",
+  "source_url": "https://www.npmjs.com/package/@fontsource/space-mono",
+  "author": "Colophon Foundry",
+  "license": "SIL OFL 1.1",
+  "license_file": "assets/fonts/SpaceMono/LICENSE",
+  "used_in": [
+   "clock"
+  ]
+ }
+]
