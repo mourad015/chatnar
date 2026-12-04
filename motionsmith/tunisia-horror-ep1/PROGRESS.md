@@ -1,5 +1,5 @@
 # PROGRESS – Tunisia Horror Ep.1 "الصحرا تعرف الأسامي"   (updated 2026-12-04 19:10)
-Phase: storyboard-v2 sent, waiting for approval (then preview MP4 with mix)
+Phase: Preview v1 sent, waiting for notes (then final 1080x1920 + QA)
 Done: - setup (cloud session, CPU render) · project created · reference analysed (plan/reference-breakdown.md) · script v1 drafted (plan/script.md)
 In progress: - storyboard v1 shown, waiting for approval or feedback
 Next step: user approves storyboard v1 (or gives changes) and the 92 s tightened pacing → sound design (framewright/sfx.md) → preview MP4
