@@ -13,3 +13,4 @@ renders/previews/*.mp3
 renders/previews/*.mp4
 assets/vo/
 cache/
+renders/final/

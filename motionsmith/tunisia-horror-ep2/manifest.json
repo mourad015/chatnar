@@ -1,1 +1,133 @@
-[]
+[
+ {
+  "kind": "music",
+  "title": "Crying Winds – Deskant",
+  "id": "32d89e65-4660-3714-961b-a6619c021880",
+  "file": "assets/music/crying-winds_deskant.mp3",
+  "source": "Epidemic Sound (user's subscription); file kept out of git"
+ },
+ {
+  "kind": "sfx",
+  "title": "cicadas",
+  "id": "54e0a221-7021-4730-8bbf-ca13e0dbb2ba",
+  "file": "assets/sfx/cicadas.mp3",
+  "source": "Epidemic Sound (user's subscription); file kept out of git"
+ },
+ {
+  "kind": "sfx",
+  "title": "clock",
+  "id": "c1e782d0-8246-4e5a-bf20-8708c522e095",
+  "file": "assets/sfx/clock.mp3",
+  "source": "Epidemic Sound (user's subscription); file kept out of git"
+ },
+ {
+  "kind": "sfx",
+  "title": "bolt-creak",
+  "id": "c345e815-28fd-435c-a813-00fdfc9ba863",
+  "file": "assets/sfx/bolt-creak.mp3",
+  "source": "Epidemic Sound (user's subscription); file kept out of git"
+ },
+ {
+  "kind": "sfx",
+  "title": "knock",
+  "id": "7260544b-5aec-489c-bd5e-10cc62a5d74e",
+  "file": "assets/sfx/knock.mp3",
+  "source": "Epidemic Sound (user's subscription); file kept out of git"
+ },
+ {
+  "kind": "sfx",
+  "title": "run-dirt",
+  "id": "d9ae3304-1ad0-4706-be40-1d0945badd85",
+  "file": "assets/sfx/run-dirt.mp3",
+  "source": "Epidemic Sound (user's subscription); file kept out of git"
+ },
+ {
+  "kind": "sfx",
+  "title": "fly",
+  "id": "ae7d2e05-12e7-42f6-8028-394c96d6de1d",
+  "file": "assets/sfx/fly.mp3",
+  "source": "Epidemic Sound (user's subscription); file kept out of git"
+ },
+ {
+  "kind": "sfx",
+  "title": "fan",
+  "id": "058a3195-500d-4edb-bbc6-53e92cc4cd4b",
+  "file": "assets/sfx/fan.mp3",
+  "source": "Epidemic Sound (user's subscription); file kept out of git"
+ },
+ {
+  "kind": "sfx",
+  "title": "ghost-breath",
+  "id": "1e0f7135-0ea5-44e3-8549-1c04f66cfd5c",
+  "file": "assets/sfx/ghost-breath.mp3",
+  "source": "Epidemic Sound (user's subscription); file kept out of git"
+ },
+ {
+  "kind": "sfx",
+  "title": "old-breath",
+  "id": "21ac0c5b-1d44-420a-9828-60a1161af0d9",
+  "file": "assets/sfx/old-breath.mp3",
+  "source": "Epidemic Sound (user's subscription); file kept out of git"
+ },
+ {
+  "kind": "sfx",
+  "title": "ball-bounce",
+  "id": "30a5a0c9-36fd-462c-9f16-e7d1ec81b5a2",
+  "file": "assets/sfx/ball-bounce.mp3",
+  "source": "Epidemic Sound (user's subscription); file kept out of git"
+ },
+ {
+  "kind": "sfx",
+  "title": "horror-stinger",
+  "id": "e716fe61-0ca1-43e9-b27e-acc3cfad462c",
+  "file": "assets/sfx/horror-stinger.mp3",
+  "source": "Epidemic Sound (user's subscription); file kept out of git"
+ },
+ {
+  "kind": "sfx",
+  "title": "dark-thud",
+  "id": "3b701b97-42f5-4b94-8c2e-2aa8f5b62546",
+  "file": "assets/sfx/dark-thud.mp3",
+  "source": "Epidemic Sound (user's subscription); file kept out of git"
+ },
+ {
+  "kind": "sfx",
+  "title": "riser-strings",
+  "id": "b3ff834b-ce36-4808-8ae8-8b934a6370bf",
+  "file": "assets/sfx/riser-strings.mp3",
+  "source": "Epidemic Sound (user's subscription); file kept out of git"
+ },
+ {
+  "kind": "sfx",
+  "title": "riser-metallic",
+  "id": "e564079a-27e4-42db-8920-79e8a9d1ae48",
+  "file": "assets/sfx/riser-metallic.mp3",
+  "source": "Epidemic Sound (user's subscription); file kept out of git"
+ },
+ {
+  "kind": "sfx",
+  "title": "ghost-whispers",
+  "id": "97ad2590-b1de-48cd-bad6-99840f634749",
+  "file": "assets/sfx/ghost-whispers.mp3",
+  "source": "Epidemic Sound (user's subscription); file kept out of git"
+ },
+ {
+  "kind": "sfx",
+  "title": "heartbeat",
+  "id": "adab3d6d-43c5-4832-a27e-b114ef6ae8bd",
+  "file": "assets/sfx/heartbeat.mp3",
+  "source": "Epidemic Sound (user's subscription); file kept out of git"
+ },
+ {
+  "kind": "font",
+  "title": "Cairo, Space Mono",
+  "file": "assets/fonts/",
+  "source": "Google Fonts, SIL OFL"
+ },
+ {
+  "kind": "voice",
+  "title": "Narration (Tunisian Derja)",
+  "file": "assets/vo/vo_v1.wav",
+  "source": "supplied by the user; kept out of git"
+ }
+]
