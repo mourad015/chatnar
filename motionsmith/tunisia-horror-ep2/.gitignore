@@ -1,0 +1,13 @@
+.env
+node_modules
+cache/
+assets/refs/
+# MotionSmith engine files: licence forbids publishing them (public repo)
+src/
+TASTE.md
+renders/logs/
+assets/music/
+assets/sfx/
+renders/audio/
+renders/previews/*.mp3
+renders/previews/*.mp4
