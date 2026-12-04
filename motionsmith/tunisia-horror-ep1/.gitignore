@@ -6,3 +6,7 @@ assets/refs/
 src/
 TASTE.md
 renders/logs/
+assets/music/
+assets/sfx/
+renders/audio/
+renders/previews/*.mp3
