@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "motionsmith": {
+      "type": "http",
+      "url": "https://motionsmith.miftahul.com/api/mcp"
+    }
+  }
+}
