@@ -4,3 +4,5 @@ cache/
 renders/logs/
 # third-party reference video: study only, not redistributed
 assets/refs/
+# videos are committed only once final and QA-passed
+renders/previews/*.mp4
