@@ -1,1 +1,133 @@
-[]
+[
+ {
+  "kind": "music",
+  "title": "Who's at the Window? – Lennon Hutton",
+  "id": "438db82a-25bb-486d-b829-d2b96509d644",
+  "file": "assets/music/whos-at-the-window_lennon-hutton.mp3",
+  "source": "Epidemic Sound (user's subscription); file kept out of git"
+ },
+ {
+  "kind": "sfx",
+  "title": "drips",
+  "id": "3c0e93a3-96e6-4be8-86b0-da506fcd7b18",
+  "file": "assets/sfx/drips.mp3",
+  "source": "Epidemic Sound (user's subscription); file kept out of git"
+ },
+ {
+  "kind": "sfx",
+  "title": "pour-bowl",
+  "id": "7a17a6e2-f2d4-455b-86ee-b43a50cd7226",
+  "file": "assets/sfx/pour-bowl.mp3",
+  "source": "Epidemic Sound (user's subscription); file kept out of git"
+ },
+ {
+  "kind": "sfx",
+  "title": "splash",
+  "id": "e964eb2b-c28a-42b3-bde9-aa08d7469df8",
+  "file": "assets/sfx/splash.mp3",
+  "source": "Epidemic Sound (user's subscription); file kept out of git"
+ },
+ {
+  "kind": "sfx",
+  "title": "bulb-buzz",
+  "id": "41f45a4d-ae2c-4260-842b-f6338714ae0d",
+  "file": "assets/sfx/bulb-buzz.mp3",
+  "source": "Epidemic Sound (user's subscription); file kept out of git"
+ },
+ {
+  "kind": "sfx",
+  "title": "skin-rub",
+  "id": "f95f33c6-3061-477d-8aa7-3920d23c9a09",
+  "file": "assets/sfx/skin-rub.mp3",
+  "source": "Epidemic Sound (user's subscription); file kept out of git"
+ },
+ {
+  "kind": "sfx",
+  "title": "ice-crackle",
+  "id": "bf0a4f14-e238-4ddf-8338-8230aa8efffc",
+  "file": "assets/sfx/ice-crackle.mp3",
+  "source": "Epidemic Sound (user's subscription); file kept out of git"
+ },
+ {
+  "kind": "sfx",
+  "title": "goat",
+  "id": "c7953896-9402-43b2-855f-5983485357c0",
+  "file": "assets/sfx/goat.mp3",
+  "source": "Epidemic Sound (user's subscription); file kept out of git"
+ },
+ {
+  "kind": "sfx",
+  "title": "whistle",
+  "id": "c24862c2-5bce-4a93-9ee7-83732a734a0c",
+  "file": "assets/sfx/whistle.mp3",
+  "source": "Epidemic Sound (user's subscription); file kept out of git"
+ },
+ {
+  "kind": "sfx",
+  "title": "flesh-tear",
+  "id": "a7120fb1-e60a-46ce-a387-ffba9118cb1f",
+  "file": "assets/sfx/flesh-tear.mp3",
+  "source": "Epidemic Sound (user's subscription); file kept out of git"
+ },
+ {
+  "kind": "sfx",
+  "title": "female-laugh",
+  "id": "00858b6e-2ed7-4d8e-af29-f19372474d74",
+  "file": "assets/sfx/female-laugh.mp3",
+  "source": "Epidemic Sound (user's subscription); file kept out of git"
+ },
+ {
+  "kind": "sfx",
+  "title": "heartbeat",
+  "id": "adab3d6d-43c5-4832-a27e-b114ef6ae8bd",
+  "file": "assets/sfx/heartbeat.mp3",
+  "source": "Epidemic Sound (user's subscription); file kept out of git"
+ },
+ {
+  "kind": "sfx",
+  "title": "horror-stinger",
+  "id": "e716fe61-0ca1-43e9-b27e-acc3cfad462c",
+  "file": "assets/sfx/horror-stinger.mp3",
+  "source": "Epidemic Sound (user's subscription); file kept out of git"
+ },
+ {
+  "kind": "sfx",
+  "title": "dark-thud",
+  "id": "3b701b97-42f5-4b94-8c2e-2aa8f5b62546",
+  "file": "assets/sfx/dark-thud.mp3",
+  "source": "Epidemic Sound (user's subscription); file kept out of git"
+ },
+ {
+  "kind": "sfx",
+  "title": "riser-strings",
+  "id": "b3ff834b-ce36-4808-8ae8-8b934a6370bf",
+  "file": "assets/sfx/riser-strings.mp3",
+  "source": "Epidemic Sound (user's subscription); file kept out of git"
+ },
+ {
+  "kind": "sfx",
+  "title": "riser-metallic",
+  "id": "e564079a-27e4-42db-8920-79e8a9d1ae48",
+  "file": "assets/sfx/riser-metallic.mp3",
+  "source": "Epidemic Sound (user's subscription); file kept out of git"
+ },
+ {
+  "kind": "sfx",
+  "title": "ghost-whispers",
+  "id": "97ad2590-b1de-48cd-bad6-99840f634749",
+  "file": "assets/sfx/ghost-whispers.mp3",
+  "source": "Epidemic Sound (user's subscription); file kept out of git"
+ },
+ {
+  "kind": "font",
+  "title": "Cairo, Space Mono",
+  "file": "assets/fonts/",
+  "source": "Google Fonts, SIL OFL"
+ },
+ {
+  "kind": "voice",
+  "title": "Narration (Tunisian Derja), user-written script",
+  "file": "assets/vo/vo_v1.wav",
+  "source": "supplied by the user; kept out of git"
+ }
+]
