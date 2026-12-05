@@ -3,7 +3,7 @@ import { PAL, loadAssets, camera, camLayer, radial, linear, dustMotes, fogBand, 
 import { readerFigure } from '../chars.js';
 export const init = loadAssets;
 function arch(ctx, cx, y, w, h, col) { ctx.beginPath(); ctx.moveTo(cx - w / 2, y + h); ctx.lineTo(cx - w / 2, y + w * 0.35); ctx.bezierCurveTo(cx - w / 2, y - w * 0.1, cx - w * 0.18, y - w * 0.32, cx, y - w * 0.32); ctx.bezierCurveTo(cx + w * 0.18, y - w * 0.32, cx + w / 2, y - w * 0.1, cx + w / 2, y + w * 0.35); ctx.lineTo(cx + w / 2, y + h); ctx.closePath(); ctx.fillStyle = col; ctx.fill(); }
-export function draw(ctx, t, { W, H }) {
+export function draw(ctx, t, { W, H, dur }) {
   const cam = camera(t, { x: 0, y: 0, zoom: 1.0 }, { x: 0, y: -30, zoom: 1.12 }, 0.2, dur - 0.2);
   const vx = W / 2, vy = H * 0.44;
   camLayer(ctx, W, H, cam, 0, () => {

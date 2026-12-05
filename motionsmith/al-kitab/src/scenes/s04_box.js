@@ -2,7 +2,7 @@
 import { PAL, loadAssets, camera, camLayer, radial, linear, k, travel, decel, dustMotes, glowPool } from '../lib.js';
 import { bookClosed } from '../chars.js';
 export const init = loadAssets;
-export function draw(ctx, t, { W, H }) {
+export function draw(ctx, t, { W, H, dur }) {
   const cam = camera(t, { x: 0, y: 0, zoom: 1.0 }, { x: 0, y: 20, zoom: 1.1 }, 0.9, dur - 0.2);
   const open = k(t, 0.2, 1.5, travel);
   const cx = W / 2, cy = H * 0.52, bw = 820, bh = 1080;
