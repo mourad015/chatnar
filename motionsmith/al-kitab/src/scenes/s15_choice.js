@@ -14,16 +14,26 @@ function card(ctx, x, y, w, h, n, label, u, col, inner) {
 export function draw(ctx, t, { W, H, dur }) {
   const still = dur - 1.0; const tt = Math.min(t, still); // last second holds completely still
   camLayer(ctx, W, H, { x: 0, y: 0, zoom: 1 }, 0, () => { ctx.fillStyle = '#050607'; ctx.fillRect(0, 0, W, H); });
-  titleWords(ctx, ['شنوة', 'تعمل؟'], W / 2, H * 0.17, tt, 0.2, { size: 130, color: '#f2e7da' });
+  titleWords(ctx, ['شنوة', 'تعمل؟'], W / 2, H * 0.135, tt, 0.2, { size: 130, color: '#f2e7da' });
   const a = k(tt, 2.6, 3.2, enter), b = k(tt, 6.0, 6.6, enter);
   const fl = 0.8 + 0.2 * noise1(tt, 7, 2);
-  card(ctx, W / 2, H * 0.37, 820, 420, '١', 'تحرق الكتاب فيسع', a, '#ff9a3c', (w, h) => {
+  card(ctx, W / 2, H * 0.315, 820, 410, '١', 'تحرق الكتاب فيسع', a, '#ff9a3c', (w, h) => {
     ctx.fillStyle = radial(ctx, 0, h / 2, 500, [[0, `rgba(255,120,30,${0.6 * fl})`], [1, 'rgba(0,0,0,0)']]); ctx.fillRect(-w / 2, -h / 2, w, h);
     bookClosed(ctx, { x: 0, y: -10, w: 220, h: 300, t: tt, tilt: 0.4, thick: 30, key: '#ff9a3c' });
-    for (let i = 0; i < 5; i++) { const x = -90 + i * 45, hh = 70 + noise1(tt, 5, i) * 25; ctx.fillStyle = `rgba(255,${150 + i * 12},60,0.85)`; ctx.beginPath(); ctx.moveTo(x - 22, 40); ctx.quadraticCurveTo(x, 40 - hh * 2, x + 22, 40); ctx.fill(); }
+    const flame = (fx, fy, fw, fh, ph, col) => { const sway = noise1(tt, 4, ph) * fw * 0.5; ctx.beginPath(); ctx.moveTo(fx - fw, fy);
+      ctx.bezierCurveTo(fx - fw * 1.1, fy - fh * 0.45, fx - fw * 0.2 + sway * 0.5, fy - fh * 0.6, fx + sway, fy - fh);
+      ctx.bezierCurveTo(fx + fw * 0.3 + sway * 0.5, fy - fh * 0.55, fx + fw * 1.1, fy - fh * 0.4, fx + fw, fy); ctx.quadraticCurveTo(fx, fy + fw * 0.5, fx - fw, fy); ctx.fillStyle = col; ctx.fill(); };
+    ctx.save(); ctx.globalCompositeOperation = 'screen'; ctx.filter = 'blur(10px)';
+    for (const [fx, fw, fh, ph] of [[-70, 45, 150, 1], [10, 60, 210, 2], [85, 42, 140, 3]]) flame(fx, 70, fw, fh * (0.9 + 0.1 * noise1(tt, 6, ph)), ph, 'rgba(255,110,30,0.8)');
+    ctx.filter = 'blur(2px)';
+    for (const [fx, fw, fh, ph] of [[-70, 30, 120, 1], [10, 40, 170, 2], [85, 28, 110, 3]]) flame(fx, 70, fw, fh * (0.9 + 0.1 * noise1(tt, 6, ph)), ph, 'rgba(255,170,60,0.9)');
+    for (const [fx, fw, fh, ph] of [[-70, 14, 60, 1], [10, 20, 90, 2], [85, 13, 55, 3]]) flame(fx, 70, fw, fh, ph, 'rgba(255,240,190,0.95)');
+    ctx.restore();
   });
-  card(ctx, W / 2, H * 0.62, 820, 420, '٢', 'تدور تشوف شكون وراك', b, '#ff3b3b', (w, h) => {
+  card(ctx, W / 2, H * 0.54, 820, 410, '٢', 'تدور تشوف شكون وراك', b, '#ff3b3b', (w, h) => {
     ctx.fillStyle = radial(ctx, 0, h / 2, 500, [[0, 'rgba(212,31,40,0.35)'], [1, 'rgba(0,0,0,0)']]); ctx.fillRect(-w / 2, -h / 2, w, h);
     reader(ctx, { x: 0, y: -40, s: 0.42, t: tt, light: 'red', fear: 1, look: [0.9, 0], sweat: 1 });
   });
+  // CTA stays on screen through the final still second (captions end with the VO)
+  titleWords(ctx, ['قلّي', 'في', { t: 'الكومنتار', c: '#ffb347' }], W / 2, H * 0.82, tt, dur - 1.7, { size: 72, font: 'Readex', weight: 700, stagger: 0.07 });
 }
