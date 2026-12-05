@@ -1,5 +1,5 @@
-# Mix v2: VO + Epidemic Sound music bed (ducked under the voice) + ambience + SFX placed on VO words.
-# Run from the project root with the framewright venv. Output: cache/mix/al-kitab-mix-v2-pre.wav (pre-loudnorm).
+# Mix v3: as v2, but effects go on their own bus: -6 dB, ducked a further 8 dB under the voice, and a rider keeps them >= 8 dB under any spoken word.
+# Run from the project root with the framewright venv. Output: cache/mix/al-kitab-mix-v3-pre.wav (pre-loudnorm).
 import numpy as np, soundfile as sf, librosa, pyloudnorm as pyln
 SR = 48000; END = 152.51; N = int(END * SR)
 def load(p):
@@ -27,13 +27,14 @@ wi = load('assets/sfx/wind-ghosts.wav')[:N]; wi = wi * db(vo_l - 30 - meter.inte
 t = np.arange(len(wi)) / SR; wg = np.interp(t, [0, 2, 118, 120, 138, 141, END], [0, 1, 1, db(9), db(9), 1, 0.6])
 mix[:len(wi)] += wi * wg[:, None]
 pk = {}
+sfx = np.zeros((N, 2), np.float32)  # v3: effects on their own bus, lowered and ducked under the voice
 def place(at, f, off=0.0, ln=None, gain=-12, fi=0.02, fo=0.3, loop=False):
     a = pk.setdefault(f, load(f'assets/sfx/{f}.wav')); a = a / (np.abs(a).max() + 1e-9)  # peak-normalised
     if loop:
         reps = int(np.ceil((off + ln) * SR / len(a))) + 1; a = np.concatenate([a] * reps)
     seg = a[int(off * SR): int((off + ln) * SR) if ln else None].copy(); n = len(seg)
     e = np.ones(n); i1 = max(1, int(fi * SR)); o1 = max(1, int(fo * SR)); e[:i1] *= np.linspace(0, 1, min(i1, n))[:min(i1, n)] if i1 <= n else 1; e[-o1:] *= np.linspace(1, 0, o1) if o1 <= n else 1
-    s0 = int(at * SR); s1 = min(N, s0 + n); mix[s0:s1] += (seg * e[:, None] * db(gain))[:s1 - s0]
+    s0 = int(at * SR); s1 = min(N, s0 + n); sfx[s0:s1] += (seg * e[:, None] * db(gain))[:s1 - s0]
 P = place
 P(0.15, 'boom-deep', gain=-8, fo=1.5)                       # title
 P(4.85, 'fire', 2.0, 2.6, -16, 0.3, 1.2)                    # "أحرقو"
@@ -75,5 +76,23 @@ P(137.85, 'stinger-evil', 0, 6.0, -7, fo=2.0)               # "سجّلناك"
 P(139.6, 'heartbeat', 20.0, 8.5, -14, 1.0, 1.5)             # the choice
 P(142.3, 'fire', 10.0, 3.0, -18, 0.3, 1.0)                  # "تحرق"
 P(147.3, 'stinger-bell', 0, 4.5, -10, fo=1.5)               # "شكون وراك؟"
-sf.write('cache/mix/al-kitab-mix-v2-pre.wav', mix, SR, subtype='FLOAT')
+SFX_TRIM, SFX_DUCK = -6, -8  # whole bus 6 dB lower; a further 8 dB down while the voice speaks
+bus = sfx * db(SFX_TRIM) * (1 - duck * (1 - db(SFX_DUCK)))
+# rider: 10 ms hops, 120 ms RMS; where the voice is active, cap effects at voice -8 dB (fast attack, 300 ms release)
+hop2 = 480; k = np.ones(5760) / 5760
+rms = lambda x: np.sqrt(np.convolve((x ** 2).mean(1), k, 'same')[::hop2])
+vr = rms(np.pad(vo[:N], ((0, max(0, N - len(vo))), (0, 0)))); br = rms(bus)
+want = np.where(vr > db(-42), np.minimum(1, vr * db(-8) / (br + 1e-9)), 1.0)
+want = np.minimum(want, np.minimum(np.roll(want, 6), np.roll(want, -6)))  # look-ahead/behind 60 ms
+gs = np.empty_like(want); s_ = 1.0
+for i, v in enumerate(want): s_ = v if v < s_ else s_ + (v - s_) * 0.033; gs[i] = s_
+bus *= np.interp(np.arange(N), np.arange(len(gs)) * hop2, gs)[:, None].astype(np.float32)
+mix += bus
+# check: wherever the voice is speaking, effects must stay >= 6 dB under it (400 ms windows, 200 ms hop)
+w = int(0.4 * SR); bad = []
+for i in range(0, min(N, len(vo)) - w, w // 2):
+    v = np.sqrt((vo[i:i+w] ** 2).mean()); b = np.sqrt((bus[i:i+w] ** 2).mean())
+    if v > db(-40) and b > v * db(-6): bad.append((round(20 * np.log10(b / v) + 6, 1), round(i / SR, 1)))
+bad.sort(reverse=True); print('windows over target:', len(bad), 'worst (dB over, time):', bad[:12])
+sf.write('cache/mix/al-kitab-mix-v3-pre.wav', mix, SR, subtype='FLOAT')
 print('VO', round(vo_l, 1), 'LUFS · mix', round(meter.integrated_loudness(mix), 1), 'LUFS · peak', round(20 * np.log10(np.abs(mix).max()), 1), 'dBFS')

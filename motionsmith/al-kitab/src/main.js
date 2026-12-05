@@ -8,7 +8,7 @@ const canvas = document.getElementById('c');
 canvas.width = Math.max(2, 2 * Math.round(W * scale / 2));
 canvas.height = Math.max(2, 2 * Math.round(H * scale / 2));
 const ctx = canvas.getContext('2d');
-const mods = await Promise.all(scenes.map(s => import(`./scenes/${s.id}.js`)));
+const mods = await Promise.all(scenes.map(s => import(`./scenes/${s.file ?? s.id}.js`)));
 await Promise.all(mods.map(m => m.init?.({ W, H, scale })));
 await document.fonts.ready;
 window.renderFrame = async t => {
@@ -17,7 +17,7 @@ window.renderFrame = async t => {
   for (let i=0;i<scenes.length;i++) {
     const s=scenes[i];if(t<s.start || t>=s.end || !shown(s))continue;
     ctx.save();ctx.setTransform(canvas.width/W,0,0,canvas.height/H,0,0);
-    await mods[i].draw(ctx,t-s.start,{W,H,scale,dur:s.end-s.start,t});ctx.restore();
+    await mods[i].draw(ctx,t-s.start+(s.t0||0),{W,H,scale,dur:s.dur??(s.end-s.start),t,args:s.args||{},local:t-s.start,span:s.end-s.start});ctx.restore();
   }
 };
 window.grab=(type,quality=.95)=>canvas.toDataURL(type,quality);

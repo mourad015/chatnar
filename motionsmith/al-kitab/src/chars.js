@@ -100,7 +100,7 @@ export function reader(ctx, { x, y, s = 1, t = 0, light = 'under', fear = 0, loo
     ctx.strokeStyle = hexA(L.key, 0.12 + facing * 0.5); ctx.lineWidth = 2.6; ctx.beginPath(); ctx.arc(cx, cy, cr * 0.72, ph, ph + 2.2); ctx.stroke();
     ctx.strokeStyle = 'rgba(0,0,0,0.6)'; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(cx, cy, cr * 0.4, ph + 3, ph + 5); ctx.stroke();
   }
-  ctx.fillStyle = '#0f0907'; ctx.fillRect(-146, -118, 20, 104); ctx.fillRect(126, -118, 20, 104); // sideburns
+  ctx.fillStyle = '#0f0907'; for (const sx of [-1, 1]) { ctx.beginPath(); ctx.moveTo(sx * 128, -124); ctx.quadraticCurveTo(sx * 150, -70, sx * 140, -10); ctx.quadraticCurveTo(sx * 128, -40, sx * 124, -124); ctx.fill(); } // sideburns
   ctx.beginPath(); ctx.moveTo(-138, -100); ctx.quadraticCurveTo(-70, -150, 0, -146); ctx.quadraticCurveTo(70, -150, 138, -100); ctx.lineTo(138, -150); ctx.lineTo(-138, -150); ctx.fill(); // hairline
 
   // ── brows: curiosity = one brow slightly up; fear = inner ends up, pinched

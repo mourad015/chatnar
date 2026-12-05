@@ -153,7 +153,8 @@ export function arText(ctx, s, x, y, { size = 64, weight = 600, font = 'Readex',
 // One camera per scene: hold → travel → hold, plus a small filmed drift. a/b = {x, y, zoom}.
 export function camera(t, a, b, t0, t1, drift = 5) {
   const u = k(t, t0, t1, travel);
-  return { x: lerp(a.x, b.x, u) + Math.sin(t * 0.37) * drift, y: lerp(a.y, b.y, u) + Math.cos(t * 0.29) * drift * 0.7, zoom: lerp(a.zoom, b.zoom, u) };
+  // organic drift (layered slow noise) + a faint handheld tremor, so no shot is ever dead still
+  return { x: lerp(a.x, b.x, u) + noise1(t, 0.35, 1) * drift * 1.4 + noise1(t, 6.5, 3) * 1.6, y: lerp(a.y, b.y, u) + noise1(t, 0.28, 7) * drift + noise1(t, 5.8, 9) * 1.3, zoom: lerp(a.zoom, b.zoom, u) * (1 + noise1(t, 0.2, 4) * 0.004) };
 }
 // Word-by-word title (blur 12 → 0, rise 20 → 0, enter curve).
 export function titleWords(ctx, words, x, y, t, t0, { size = 120, font = 'Lalezar', weight = 400, color = '#f3e6cf', stagger = 0.08, out = null, gap = 0.28, shadow = true } = {}) {
@@ -173,6 +174,5 @@ export function titleWords(ctx, words, x, y, t, t0, { size = 120, font = 'Laleza
 export function paintOver(ctx, clip, { alpha = 0.35, grain = 0.25, scale = 1, ox = 0, oy = 0 } = {}) {
   ctx.save(); clip(); ctx.clip();
   ctx.globalCompositeOperation = 'multiply'; ctx.globalAlpha = alpha; ctx.drawImage(IMG.paper2, -1200 + ox, -1200 + oy, 2400 * scale, 2400 * scale);
-  ctx.globalCompositeOperation = 'overlay'; ctx.globalAlpha = grain; ctx.drawImage(IMG.grainHeavy, -1200 + ox, -1200 + oy, 2400 * scale, 2400 * scale);
   ctx.restore();
 }
