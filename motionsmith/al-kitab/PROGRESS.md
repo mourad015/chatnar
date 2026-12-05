@@ -1,7 +1,7 @@
 # PROGRESS – الكتاب (al-kitab)   (updated 2026-12-05)
-Phase: storyboard-frames (waiting for approval)
-Done: project layout · user VO (150.9 s) + reference copied in · TEMP line timings from VO pauses (plan/beats.json) · fonts (Lalezar, Readex Pro) + grain/paper textures · character sheet v1 (code-drawn) · 15 scene files written (not yet rendered to storyboard) · art direction v2 + 7 image prompts (plan/art-direction.md)
-Next step: user approves renders/previews/Storyboard v1.jpg → preview MP4 with VO (sheets per scene) → final render + QA.
-Open issues: speech model download blocked by network (huggingface CDN) → captions on TEMP timings · earshot sound checker install was refused by the permission check · VO peaks at 0.0 dBFS (possible clipping) · VO is 2:31, not 2:00
-Approvals: script + VO supplied by user (2026-12-05)
-Key files: plan/art-direction.md, src/chars.js, src/scenes/, plan/beats.json
+Phase: delivered (final v1)
+Done: art direction v2 · character sheet v2 · storyboard v1 (approved) · full render 1080x1920 30fps 152.5 s with VO · QA (specs, loudness −15.2 LUFS / −0.9 dBTP, no black or frozen stretches, contact sheet + close frames) · renders/final/Al-Kitab - Final v1.mp4
+Next step: user feedback → fixes as v2 (re-render takes ~80 min on this CPU machine).
+Open issues: captions on TEMP timings (speech model download blocked) · no sound effects (earshot install refused) · VO source peaks at 0 dBFS (clipped in the source) · runs 2:32, not 2:00 · code-drawn art limits (cartoony hand on the book, stiff whisperer fingers, bat-like Babylon demons) · caption at 1:12 sits on the book's top edge
+Approvals: script + VO supplied by user · storyboard v1 approved (2026-12-05)
+Key files: plan/art-direction.md, plan/storyboard.md, src/chars.js, src/scenes/, plan/beats.json

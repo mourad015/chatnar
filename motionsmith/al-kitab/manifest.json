@@ -1,1 +1,13 @@
-[]
+[
+  {"file":"assets/vo/al-kitab-vo.wav","type":"voice-over","source":"supplied by user (ElevenLabs)","license":"user's own"},
+  {"file":"assets/fonts/Lalezar/Lalezar-Regular.ttf","type":"font","source":"Google Fonts","license":"SIL OFL 1.1"},
+  {"file":"assets/fonts/ReadexPro/ReadexPro-Variable.ttf","type":"font","source":"Google Fonts","license":"SIL OFL 1.1"},
+  {"file":"assets/images/textures/film-grain-soft.png","type":"texture","source":"MotionSmith grain pack","license":"MotionSmith plan asset"},
+  {"file":"assets/images/textures/film-grain-heavy.png","type":"texture","source":"MotionSmith grain pack","license":"MotionSmith plan asset"},
+  {"file":"assets/images/textures/dust-scratches-1.png","type":"texture","source":"MotionSmith dust pack","license":"MotionSmith plan asset"},
+  {"file":"assets/images/textures/dust-scratches-2.png","type":"texture","source":"MotionSmith dust pack","license":"MotionSmith plan asset"},
+  {"file":"assets/images/textures/paper002.jpg","type":"texture","source":"ambientCG Paper002","license":"CC0"},
+  {"file":"assets/images/textures/paper004.jpg","type":"texture","source":"ambientCG Paper004","license":"CC0"},
+  {"file":"assets/images/textures/paper005.jpg","type":"texture","source":"ambientCG Paper005","license":"CC0"},
+  {"file":"assets/refs/reference-omek-tabaathlek-tsawira.mp4","type":"style reference","source":"supplied by user","license":"third party, reference only, not used in the video, not committed"}
+]
