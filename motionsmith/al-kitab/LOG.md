@@ -4,3 +4,4 @@
 2026-12-05 11:06 · storyboard v1 (24 key frames, self-check fixes: manuscript script, caption/page collision, page turn, whisperer faces, rubble) · renders/previews/Storyboard v1.jpg, plan/storyboard.md · awaiting approval
 2026-12-05 12:45 · final v1 rendered (78 min, CPU) + QA passed · storyboard approved by user · renders/final/Al-Kitab - Final v1.mp4 · delivered, awaiting feedback
 2026-12-05 16:35 · final v2 (VO sync fixed: real word timings, scenes + captions keyed to words; Epidemic Sound music + SFX) · user reported sync off + asked for SFX/music · renders/final/Al-Kitab - Final v2.mp4 · delivered
+2026-12-05 17:40 · final v3 (no grain, handheld camera, 11 macro/terror inserts, SFX lowered and kept under the voice) · user's last-edit request · renders/final/Al-Kitab - Final v3.mp4 · delivered
