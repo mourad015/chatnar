@@ -357,7 +357,7 @@ export function whisperers(ctx, { x, y, s = 1, t = 0, reveal = 1, light = PAL.bl
   for (let i = 0; i < count; i++) faces.push({ x: (r() - 0.5) * 780, y: (r() - 0.5) * 900, sc: 0.55 + r() * 0.65, d: r(), ph: r() * 9, tilt: (r() - .5) * 0.6 });
   faces.sort((a, b) => a.d - b.d);
   faces.forEach((f, idx) => {
-    const a = reveal * (0.14 + f.d * 0.6); if (a <= 0.01) return;
+    const a = reveal * (0.1 + f.d * 0.5); if (a <= 0.01) return;
     ctx.save(); ctx.translate(f.x + noise1(t, 0.22, f.ph) * 34, f.y + noise1(t, 0.18, f.ph + 3) * 26); ctx.rotate(f.tilt + noise1(t, 0.13, f.ph) * 0.1); ctx.scale(f.sc, f.sc * 1.35);
     ctx.globalAlpha = a; ctx.filter = `blur(${1 + (1 - f.d) * 7}px)`;
     // cold fog behind each face (depth haze)
@@ -370,10 +370,14 @@ export function whisperers(ctx, { x, y, s = 1, t = 0, reveal = 1, light = PAL.bl
     ctx.fillStyle = linear(ctx, 0, -200, 0, 210, [[0, 'rgba(14,13,12,0.9)'], [0.35, 'rgba(14,13,12,0)'], [0.75, 'rgba(14,13,12,0)'], [1, 'rgba(14,13,12,0.95)']]); ctx.fillRect(-150, -220, 300, 460);
     ctx.globalCompositeOperation = 'source-over';
     // soft sockets, cheek hollows, a whispering mouth (no cartoon holes)
-    for (const sx of [-1, 1]) { ctx.fillStyle = radial(ctx, sx * 38, -34, 50, [[0, 'rgba(2,2,3,0.95)'], [0.55, 'rgba(2,2,3,0.7)'], [1, 'rgba(2,2,3,0)']]); ctx.beginPath(); ctx.ellipse(sx * 38, -34, 34, 50, sx * -0.18, 0, 7); ctx.fill();
+    ctx.fillStyle = 'rgba(14,13,12,0.45)'; ctx.beginPath(); ctx.ellipse(0, -78, 90, 22, 0, 0, Math.PI); ctx.fill(); // brow bone shadow
+    ctx.fillStyle = 'rgba(14,13,12,0.4)'; ctx.beginPath(); ctx.moveTo(-6, -30); ctx.quadraticCurveTo(-20, 20, -16, 48); ctx.quadraticCurveTo(0, 56, 14, 48); ctx.quadraticCurveTo(4, 10, 6, -30); ctx.fill(); // nose
+    for (const sx of [-1, 1]) { ctx.fillStyle = radial(ctx, sx * 36, -42, 34, [[0, 'rgba(2,2,3,0.95)'], [0.5, 'rgba(2,2,3,0.75)'], [1, 'rgba(2,2,3,0)']]); ctx.beginPath(); ctx.ellipse(sx * 36, -42, 26, 30, sx * -0.25, 0, 7); ctx.fill();
+      ctx.fillStyle = 'rgba(200,210,214,0.5)'; ctx.beginPath(); ctx.arc(sx * 36 + 4, -40, 2.4, 0, 7); ctx.fill(); // a wet glint deep in the socket
       ctx.fillStyle = 'rgba(10,12,14,0.35)'; ctx.beginPath(); ctx.ellipse(sx * 62, 60, 18, 50, sx * -0.2, 0, 7); ctx.fill(); }
     const m = mouths * (0.55 + 0.45 * Math.sin(t * 6.5 + f.ph * 3));
-    ctx.fillStyle = radial(ctx, 0, 112, 40 + m * 20, [[0, 'rgba(2,2,3,0.95)'], [0.6, 'rgba(2,2,3,0.6)'], [1, 'rgba(2,2,3,0)']]); ctx.beginPath(); ctx.ellipse(0, 112, 20 + m * 4, 14 + m * 30, 0, 0, 7); ctx.fill();
+    ctx.fillStyle = 'rgba(2,2,3,0.85)'; ctx.beginPath(); ctx.moveTo(-30, 100); ctx.quadraticCurveTo(0, 96 - m * 4, 30, 100); ctx.quadraticCurveTo(0, 106 + m * 16, -30, 100); ctx.fill(); // whispering lips, barely parted
+    ctx.strokeStyle = 'rgba(14,13,12,0.35)'; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(-40, 92); ctx.quadraticCurveTo(-54, 120, -40, 140); ctx.moveTo(40, 92); ctx.quadraticCurveTo(54, 120, 40, 140); ctx.stroke();
     ctx.restore();
   });
   ctx.restore();

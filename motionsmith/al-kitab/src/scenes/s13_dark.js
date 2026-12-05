@@ -9,7 +9,7 @@ export function draw(ctx, t, { W, H, dur }) {
   camLayer(ctx, W, H, cam, 0, () => { ctx.fillStyle = '#030304'; ctx.fillRect(-300, -300, W + 600, H + 600); });
   camLayer(ctx, W, H, cam, 0.5, () => whisperers(ctx, { x: W / 2 + 60, y: H * 0.36, s: 1.25, t, reveal: ents, count: 8 }));
   camLayer(ctx, W, H, cam, 1, () => reader(ctx, { x: W / 2, y: H * 0.47, s: 1.3, t, light: out > 0.5 ? 'red' : 'under', fear: 0.6 + ents * 0.4, look: [0.75 * ents, 0], sweat: 1, mouth: 0.35 * ents, glint: 1 - out * 0.7 }));
-  camLayer(ctx, W, H, cam, 1.2, () => fingers(ctx, { x: W + 40, y: H * 0.56, s: 1.4, rot: Math.PI * 0.96, reach: 0.4 + ents * 0.6, t, alpha: ents * 0.55 }));
+  camLayer(ctx, W, H, cam, 1.2, () => fingers(ctx, { x: W + 40, y: H * 0.56, s: 1.4, rot: Math.PI * 0.96, reach: 0.4 + ents * 0.6, t, alpha: ents * 0.35 }));
   camLayer(ctx, W, H, cam, 1.3, () => oilLamp(ctx, { x: W * 0.12, y: H * 0.95, s: 1.2, t, lit: 1 - out }));
   // cold breath vapour behind the neck
   ctx.save(); ctx.globalCompositeOperation = 'screen'; for (let i = 0; i < 3; i++) { const p = ((t * 0.35 + i / 3) % 1); const a = ents * Math.sin(p * Math.PI) * 0.25;

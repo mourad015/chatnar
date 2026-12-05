@@ -116,35 +116,28 @@ export function dustMotes(ctx, W, H, t, n, seed, color = '255,210,150', area = n
 }
 export function rr(ctx, x, y, w, h, r) { ctx.beginPath(); ctx.roundRect(x, y, w, h, r); }
 
-// Red handwritten "script" (illegible pen strokes, seeded) inside a box.
-export function inkLines(ctx, x, y, w, h, seed, { lines = 12, color = PAL.blood, width = 2.2, reveal = 1, wet = 0, gap = null, rtl = true } = {}) {
-  const r = rng(seed); const lh = gap ?? h / lines;
-  ctx.save(); ctx.strokeStyle = color; ctx.lineWidth = width; ctx.lineCap = 'round'; ctx.lineJoin = 'round';
-  const total = lines; let drawn = reveal * total;
+// Red handwritten manuscript: clusters of Arabic letters with no meaning, set RTL with a jittered baseline.
+const GLYPHS = 'ابتثجحخدذرزسشصضطظعغفقكلمنهوي';
+export function inkLines(ctx, x, y, w, h, seed, { lines = 12, color = PAL.blood, width = 2.2, reveal = 1, wet = 0, gap = null } = {}) {
+  const r = rng(seed); const lh = gap ?? h / lines; const size = Math.max(10, lh * 0.62);
+  ctx.save(); ctx.fillStyle = color; ctx.font = `400 ${size}px Lalezar`; ctx.direction = 'rtl'; ctx.textAlign = 'right'; ctx.textBaseline = 'alphabetic';
+  const total = reveal * lines;
   for (let l = 0; l < lines; l++) {
-    const yy = y + lh * (l + 0.7); const len = w * (l === lines - 1 ? 0.35 + r() * 0.3 : 0.82 + r() * 0.18);
-    const part = clamp(drawn - l); if (part <= 0) break;
-    const x0 = rtl ? x + w : x, dir = rtl ? -1 : 1;
-    ctx.beginPath(); let px = 0; ctx.moveTo(x0, yy);
-    while (px < len * part) {
-      const step = 4 + r() * 9; px += step;
-      const word = r() < 0.12; // spaces between words
-      const yj = yy + (r() - 0.5) * lh * 0.38 - (r() < 0.15 ? lh * 0.32 : 0);
-      if (word) { px += 10 + r() * 10; ctx.moveTo(x0 + dir * px, yy); continue; }
-      ctx.lineTo(x0 + dir * px, yj);
-    }
-    ctx.stroke();
-    // dots / diacritics
-    for (let d = 0; d < len * part / 26; d++) {
-      ctx.fillStyle = color; ctx.beginPath();
-      ctx.arc(x0 + dir * r() * len * part, yy + (r() < 0.5 ? -1 : 1) * lh * 0.32, width * 0.8, 0, 7); ctx.fill();
+    const part = clamp(total - l); if (part <= 0) break;
+    const yy = y + lh * (l + 0.78); const len = w * (l === lines - 1 ? 0.3 + r() * 0.3 : 0.86 + r() * 0.14) * part;
+    let px = 0;
+    while (px < len) {
+      let word = ''; const n = 2 + Math.floor(r() * 5); for (let i = 0; i < n; i++) word += GLYPHS[Math.floor(r() * GLYPHS.length)];
+      const ww = ctx.measureText(word).width; if (px + ww > len) break;
+      ctx.save(); ctx.globalAlpha = 0.72 + r() * 0.28; ctx.translate(x + w - px, yy + (r() - 0.5) * lh * 0.08); ctx.rotate((r() - 0.5) * 0.03); ctx.fillText(word, 0, 0); ctx.restore();
+      px += ww + size * (0.35 + r() * 0.3);
     }
   }
-  if (wet > 0) { // wet shine on fresh ink
-    ctx.globalCompositeOperation = 'screen'; ctx.globalAlpha = wet; ctx.strokeStyle = PAL.bloodHi; ctx.lineWidth = width * 0.4;
+  if (wet > 0) { // fresh ink catches the lamp
+    ctx.globalCompositeOperation = 'screen'; ctx.globalAlpha = wet; ctx.strokeStyle = PAL.bloodHi; ctx.lineWidth = Math.max(1, size * 0.06);
     const r2 = rng(seed + 9);
-    for (let i = 0; i < lines * 2; i++) { const yy = y + lh * (Math.floor(r2() * lines) + 0.6); const xx = x + r2() * w;
-      ctx.beginPath(); ctx.moveTo(xx, yy); ctx.lineTo(xx + 6 + r2() * 14, yy - 2); ctx.stroke(); }
+    for (let i = 0; i < lines * 3; i++) { const yy = y + lh * (Math.floor(r2() * lines * clamp(reveal)) + 0.5); const xx = x + r2() * w;
+      ctx.beginPath(); ctx.moveTo(xx, yy); ctx.lineTo(xx + size * 0.4 + r2() * size * 0.6, yy - 1); ctx.stroke(); }
   }
   ctx.restore();
 }
@@ -163,14 +156,14 @@ export function camera(t, a, b, t0, t1, drift = 5) {
   return { x: lerp(a.x, b.x, u) + Math.sin(t * 0.37) * drift, y: lerp(a.y, b.y, u) + Math.cos(t * 0.29) * drift * 0.7, zoom: lerp(a.zoom, b.zoom, u) };
 }
 // Word-by-word title (blur 12 → 0, rise 20 → 0, enter curve).
-export function titleWords(ctx, words, x, y, t, t0, { size = 120, font = 'Lalezar', weight = 400, color = '#f3e6cf', stagger = 0.08, out = null, gap = 0.28 } = {}) {
+export function titleWords(ctx, words, x, y, t, t0, { size = 120, font = 'Lalezar', weight = 400, color = '#f3e6cf', stagger = 0.08, out = null, gap = 0.28, shadow = true } = {}) {
   ctx.save(); ctx.font = `${weight} ${size}px ${font}`; ctx.direction = 'rtl'; ctx.textBaseline = 'middle'; ctx.textAlign = 'right';
   const ws = words.map(w => ctx.measureText(w.t ?? w).width); const tot = ws.reduce((a, b) => a + b, 0) + size * gap * (words.length - 1);
   let cx = x + tot / 2;
   words.forEach((w, i) => {
     const u = k(t, t0 + i * stagger, t0 + i * stagger + 0.45, enter); const o = out ? k(t, out, out + 0.3, enter) : 0;
     ctx.save(); ctx.globalAlpha = u * (1 - o); ctx.filter = `blur(${(1 - u) * 12 + o * 12}px)`;
-    ctx.shadowColor = 'rgba(0,0,0,0.9)'; ctx.shadowBlur = size * 0.4; ctx.fillStyle = w.c ?? color;
+    if (shadow) { ctx.shadowColor = 'rgba(0,0,0,0.9)'; ctx.shadowBlur = size * 0.4; } ctx.fillStyle = w.c ?? color;
     ctx.fillText(w.t ?? w, cx, y + (1 - u) * 20); ctx.restore(); cx -= ws[i] + size * gap;
   });
   ctx.restore();

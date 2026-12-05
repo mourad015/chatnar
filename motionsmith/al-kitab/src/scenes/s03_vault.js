@@ -22,7 +22,7 @@ export function draw(ctx, t, { W, H, dur }) {
     ctx.fillStyle = '#020202'; ctx.beginPath();
     const r = rng(8); for (let i = 0; i <= 18; i++) { const a = i / 18 * Math.PI * 2, rr = 190 + r() * 70; i ? ctx.lineTo(hx + Math.cos(a) * rr, hy + Math.sin(a) * rr * 1.15) : ctx.moveTo(hx + Math.cos(a) * rr, hy + Math.sin(a) * rr * 1.15); } ctx.fill();
     // rubble
-    for (let i = 0; i < 26; i++) { ctx.fillStyle = `rgb(${40 + r() * 20},${30 + r() * 14},${24})`; ctx.save(); ctx.translate(hx - 300 + r() * 600, hy + 330 + r() * 120); ctx.rotate(r() * 3); ctx.fillRect(-30, -14, 40 + r() * 40, 22 + r() * 14); ctx.restore(); }
+    for (let i = 0; i < 40; i++) { const rx = hx - 330 + r() * 660, ry = hy + 300 + r() * 150, rw = 26 + r() * 44; ctx.fillStyle = `rgb(${34 + r() * 18},${26 + r() * 12},${20})`; ctx.beginPath(); ctx.ellipse(rx, ry, rw, rw * (0.45 + r() * 0.3), r() * 0.6 - 0.3, 0, 7); ctx.fill(); ctx.fillStyle = 'rgba(255,225,180,0.12)'; ctx.beginPath(); ctx.ellipse(rx - rw * 0.2, ry - rw * 0.2, rw * 0.5, rw * 0.18, 0, 0, 7); ctx.fill(); }
     // iron box inside the hole
     ctx.fillStyle = linear(ctx, 0, hy - 60, 0, hy + 120, [[0, '#3c4044'], [1, '#121416']]); ctx.fillRect(hx - 120, hy - 40, 240, 150);
     ctx.fillStyle = '#1a1c1e'; ctx.fillRect(hx - 130, hy - 60, 260, 34);
@@ -38,7 +38,7 @@ export function draw(ctx, t, { W, H, dur }) {
   ctx.restore();
   // glint on the box when the camera lands
   glowPool(ctx, hx + 40 + cam.x, hy - 40 + cam.y, 60, 'rgba(255,230,190,0.9)', k(t, 6.4, 7.0, decel) * (0.6 + 0.4 * Math.sin(t * 3)));
-  camLayer(ctx, W, H, cam, 1.2, () => readerFigure(ctx, { x: W * 0.1, y: H * 1.02, s: 1.15, rim: PAL.lamp, t, torchAng: -0.55 }));
+  camLayer(ctx, W, H, cam, 1.2, () => readerFigure(ctx, { x: W * 0.2, y: H * 0.98, s: 1.0, rim: PAL.lamp, t, torchAng: -0.55 }));
   dustMotes(ctx, W, H, t, 160, 21, '255,230,200', { x: hx, y: hy, r: 600 }, 0.8 * beam);
   fogBand(ctx, W, H * 0.8, 200, t, 0.12, '140,130,120', 4);
 }

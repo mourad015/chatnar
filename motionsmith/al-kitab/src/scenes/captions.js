@@ -4,7 +4,7 @@ import { loadAssets, enter, k, clamp } from '../lib.js';
 export const init = loadAssets;
 const RED = ['أكحل', 'أحرقو', 'ميّت.', 'الدم.', 'الشياطين', 'السحر', 'الحروب،', 'العهد.»', 'اسمك', 'أمّك…', 'الليلة.', 'تطفى', 'ظلام', 'بارد', 'رقبتك.', 'بَشر،', 'تحرق', 'وراك؟', 'عبد'];
 const AMBER = ['كتاب', 'الكتاب', 'الكتاب،', 'الكاتب…', 'أرشيف', 'قبو', 'صندوق', 'واحد.', 'غريب،', 'حيوان…', 'الفضول', 'لامبة', 'صفراء،', 'أحمر', 'تقرى.', 'عادي.', 'التاريخ:', 'بابل،', '«السيّد', 'الأعظم»', 'ثقيل،', 'تصفر.', 'يسحب', 'عين', 'تغزرلك', 'جملة', 'قلبك', 'اللخرة…', 'يتقصّ.', 'طري…', 'يلمع', 'وصوت…', 'شنوة', 'الكومنتار'];
-const SKIP = new Set(['L38', 'L39']); // the voice line is set big inside scene 14
+const SKIP = new Set(['L24', 'L25', 'L38', 'L39']); // the book's sentence (s10) and the voice (s14) are set big inside their scenes
 const groups = [];
 for (const l of LINES) {
   if (SKIP.has(l.id)) continue;
