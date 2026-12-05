@@ -2,9 +2,10 @@
 import { PAL, loadAssets, camera, camLayer, k, decel, travel, enter, glowPool, noise1, linear } from '../lib.js';
 import { reader, bookOpen, hand } from '../chars.js';
 import { inkLines, IMG } from '../lib.js';
+import { at } from '../data.js';
 export const init = loadAssets;
 export function draw(ctx, t, { W, H, dur }) {
-  const flipAt = 4.2, flip = k(t, flipAt, flipAt + 1.2, travel);
+  const flipAt = at('s11_heart', 'L27') - 0.3, flip = k(t, flipAt, flipAt + 1.2, travel);
   const beat = Math.pow(Math.max(0, Math.sin(t * Math.PI * 2 * 1.4)), 12); // ~84 bpm
   if (t < flipAt + 0.6) {
     const cam = camera(t, { x: 0, y: 0, zoom: 1.0 }, { x: 0, y: 60, zoom: 1.2 }, 0.3, 3.6, 2);

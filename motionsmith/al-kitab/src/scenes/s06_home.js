@@ -1,6 +1,7 @@
 // 30.2–41.7 s · "You take it home; curiosity won't let you sleep. At midnight you switch off the light, light only a small lamp, and open the book."
 import { PAL, loadAssets, camera, camLayer, radial, linear, k, decel, enter, glowPool, rng, noise1, dustMotes } from '../lib.js';
 import { reader, oilLamp, bookClosed, bookOpen } from '../chars.js';
+import { at } from '../data.js';
 export const init = loadAssets;
 function skyline(ctx, W, y) { // Tunis rooftops: flat roofs, domes, one minaret
   ctx.fillStyle = '#0b1218'; const r = rng(2); let x = -40;
@@ -10,10 +11,10 @@ function skyline(ctx, W, y) { // Tunis rooftops: flat roofs, domes, one minaret
   ctx.fillRect(W * 0.7, y - 360, 46, 360); ctx.fillRect(W * 0.7 - 8, y - 380, 62, 26); ctx.beginPath(); ctx.moveTo(W * 0.7 + 23, y - 450); ctx.lineTo(W * 0.7 + 50, y - 380); ctx.lineTo(W * 0.7 - 4, y - 380); ctx.fill();
 }
 export function draw(ctx, t, { W, H, dur }) {
-  const off = k(t, 4.6, 4.9, decel);      // "تطفّي الضو" — ceiling light off
-  const lamp = k(t, 6.4, 7.6, enter);     // "تشعل كان لامبة"
-  const open = k(t, 9.2, 10.6, decel);    // "وتحلّ الكتاب"
-  const cam = camera(t, { x: 0, y: -60, zoom: 1.0 }, { x: 0, y: 40, zoom: 1.1 }, 7.6, 10.2);
+  const off = k(t, at('s06_home', 'L10', 'الضو') - 0.2, at('s06_home', 'L10', 'الضو') + 0.1, decel);      // "تطفّي الضو" — ceiling light off
+  const lamp = k(t, at('s06_home', 'L10', 'تشعل') - 0.1, at('s06_home', 'L10', 'تشعل') + 1.1, enter);     // "تشعل كان لامبة"
+  const open = k(t, at('s06_home', 'L10', 'وتحلّ') - 0.1, at('s06_home', 'L10', 'وتحلّ') + 1.1, decel);    // "وتحلّ الكتاب"
+  const cam = camera(t, { x: 0, y: -60, zoom: 1.0 }, { x: 0, y: 40, zoom: 1.1 }, at('s06_home', 'L10', 'تشعل') + 0.4, dur - 0.2);
   const room = 1 - off * 0.85;
   camLayer(ctx, W, H, cam, 0, () => {
     ctx.fillStyle = '#0a0e12'; ctx.fillRect(-300, -300, W + 600, H + 600);

@@ -1,6 +1,7 @@
 // 139.1 s – end · What do you do? Burn the book now… or turn around to see who's behind you? Tell me in the comments.
 import { PAL, loadAssets, camera, camLayer, k, decel, enter, glowPool, noise1, titleWords, radial, rr } from '../lib.js';
 import { bookClosed, reader } from '../chars.js';
+import { at } from '../data.js';
 export const init = loadAssets;
 function card(ctx, x, y, w, h, n, label, u, col, inner) {
   ctx.save(); ctx.globalAlpha = u; ctx.translate(x, y + (1 - u) * 30);
@@ -15,7 +16,7 @@ export function draw(ctx, t, { W, H, dur }) {
   const still = dur - 1.0; const tt = Math.min(t, still); // last second holds completely still
   camLayer(ctx, W, H, { x: 0, y: 0, zoom: 1 }, 0, () => { ctx.fillStyle = '#050607'; ctx.fillRect(0, 0, W, H); });
   titleWords(ctx, ['شنوة', 'تعمل؟'], W / 2, H * 0.135, tt, 0.2, { size: 130, color: '#f2e7da' });
-  const a = k(tt, 2.6, 3.2, enter), b = k(tt, 6.0, 6.6, enter);
+  const a = k(tt, at('s15_choice', 'L41') - 0.2, at('s15_choice', 'L41') + 0.4, enter), b = k(tt, at('s15_choice', 'L42') - 0.2, at('s15_choice', 'L42') + 0.4, enter);
   const fl = 0.8 + 0.2 * noise1(tt, 7, 2);
   card(ctx, W / 2, H * 0.315, 820, 410, '١', 'تحرق الكتاب فيسع', a, '#ff9a3c', (w, h) => {
     ctx.fillStyle = radial(ctx, 0, h / 2, 500, [[0, `rgba(255,120,30,${0.6 * fl})`], [1, 'rgba(0,0,0,0)']]); ctx.fillRect(-w / 2, -h / 2, w, h);
@@ -35,5 +36,6 @@ export function draw(ctx, t, { W, H, dur }) {
     reader(ctx, { x: 0, y: -40, s: 0.42, t: tt, light: 'red', fear: 1, look: [0.9, 0], sweat: 1 });
   });
   // CTA stays on screen through the final still second (captions end with the VO)
-  titleWords(ctx, ['قلّي', 'في', { t: 'الكومنتار', c: '#ffb347' }], W / 2, H * 0.82, tt, dur - 1.7, { size: 72, font: 'Readex', weight: 700, stagger: 0.07 });
+  titleWords(ctx, ['قلّي', 'في', { t: 'الكومنتار', c: '#ffb347' }], W / 2, H * 0.79, tt, at('s15_choice', 'L43'), { size: 72, font: 'Readex', weight: 700, stagger: 0.25 });
+  titleWords(ctx, ['باش', 'نكمّلو', 'الحكاية.'], W / 2, H * 0.85, tt, at('s15_choice', 'L43', 'باش'), { size: 54, font: 'Readex', weight: 700, color: 'rgba(242,231,218,0.85)', stagger: 0.2 });
 }

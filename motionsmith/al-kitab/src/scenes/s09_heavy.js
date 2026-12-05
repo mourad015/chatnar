@@ -2,10 +2,11 @@
 import { PAL, loadAssets, camera, camLayer, k, decel, travel, glowPool, radial, noise1, rng, linear } from '../lib.js';
 import { reader, oilLamp, bookOpen } from '../chars.js';
 import { inkLines } from '../lib.js';
+import { at } from '../data.js';
 export const init = loadAssets;
 export function draw(ctx, t, { W, H, dur }) {
-  const pull = k(t, 7.2, 9.6, travel); // "يسحب فيك": push toward the book
-  const cam = camera(t, { x: 0, y: -120, zoom: 1.0 }, { x: 0, y: 260, zoom: 1.45 }, 7.2, 9.6, 3);
+  const pull = k(t, at('s09_heavy', 'L20') - 0.1, at('s09_heavy', 'L20', 'يسحب') + 0.8, travel); // "يسحب فيك": push toward the book
+  const cam = camera(t, { x: 0, y: -120, zoom: 1.0 }, { x: 0, y: 260, zoom: 1.45 }, at('s09_heavy', 'L20') - 0.1, at('s09_heavy', 'L20', 'يسحب') + 0.8, 3);
   camLayer(ctx, W, H, cam, 0, () => { ctx.fillStyle = '#060708'; ctx.fillRect(-300, -300, W + 600, H + 600); });
   // walls closing in: shadow tendrils from the edges, growing
   const g = k(t, 0, 7, decel);
@@ -17,7 +18,7 @@ export function draw(ctx, t, { W, H, dur }) {
   // ear ringing: thin rings from the ear
   const ex = W / 2 - 190 * 1.15 + cam.x, ey = H * 0.4 + cam.y;
   ctx.save(); ctx.strokeStyle = 'rgba(230,240,255,0.5)'; ctx.lineWidth = 2;
-  for (let i = 0; i < 4; i++) { const p = ((t * 0.8 + i / 4) % 1); const a = k(t, 3.2, 4.0) * (1 - k(t, 8, 9)); ctx.globalAlpha = a * (1 - p) * 0.8; ctx.beginPath(); ctx.arc(ex, ey, 40 + p * 260, Math.PI * 0.6, Math.PI * 1.4); ctx.stroke(); }
+  for (let i = 0; i < 4; i++) { const p = ((t * 0.8 + i / 4) % 1); const a = k(t, at('s09_heavy', 'L18', 'ووذنيك'), at('s09_heavy', 'L18', 'تصفر')) * (1 - k(t, at('s09_heavy', 'L20', 'يسحب'), at('s09_heavy', 'L20', 'يسحب') + 1)); ctx.globalAlpha = a * (1 - p) * 0.8; ctx.beginPath(); ctx.arc(ex, ey, 40 + p * 260, Math.PI * 0.6, Math.PI * 1.4); ctx.stroke(); }
   ctx.restore();
   camLayer(ctx, W, H, cam, 1.1, () => {
     ctx.fillStyle = linear(ctx, 0, H * 0.74, 0, H, [[0, '#24180e'], [1, '#0b0805']]); ctx.fillRect(-300, H * 0.74, W + 600, H);

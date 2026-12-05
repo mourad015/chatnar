@@ -1,13 +1,182 @@
 [
-  {"file":"assets/vo/al-kitab-vo.wav","type":"voice-over","source":"supplied by user (ElevenLabs)","license":"user's own"},
-  {"file":"assets/fonts/Lalezar/Lalezar-Regular.ttf","type":"font","source":"Google Fonts","license":"SIL OFL 1.1"},
-  {"file":"assets/fonts/ReadexPro/ReadexPro-Variable.ttf","type":"font","source":"Google Fonts","license":"SIL OFL 1.1"},
-  {"file":"assets/images/textures/film-grain-soft.png","type":"texture","source":"MotionSmith grain pack","license":"MotionSmith plan asset"},
-  {"file":"assets/images/textures/film-grain-heavy.png","type":"texture","source":"MotionSmith grain pack","license":"MotionSmith plan asset"},
-  {"file":"assets/images/textures/dust-scratches-1.png","type":"texture","source":"MotionSmith dust pack","license":"MotionSmith plan asset"},
-  {"file":"assets/images/textures/dust-scratches-2.png","type":"texture","source":"MotionSmith dust pack","license":"MotionSmith plan asset"},
-  {"file":"assets/images/textures/paper002.jpg","type":"texture","source":"ambientCG Paper002","license":"CC0"},
-  {"file":"assets/images/textures/paper004.jpg","type":"texture","source":"ambientCG Paper004","license":"CC0"},
-  {"file":"assets/images/textures/paper005.jpg","type":"texture","source":"ambientCG Paper005","license":"CC0"},
-  {"file":"assets/refs/reference-omek-tabaathlek-tsawira.mp4","type":"style reference","source":"supplied by user","license":"third party, reference only, not used in the video, not committed"}
+ {
+  "file": "assets/vo/al-kitab-vo.wav",
+  "type": "voice-over",
+  "source": "supplied by user (ElevenLabs)",
+  "license": "user's own"
+ },
+ {
+  "file": "assets/fonts/Lalezar/Lalezar-Regular.ttf",
+  "type": "font",
+  "source": "Google Fonts",
+  "license": "SIL OFL 1.1"
+ },
+ {
+  "file": "assets/fonts/ReadexPro/ReadexPro-Variable.ttf",
+  "type": "font",
+  "source": "Google Fonts",
+  "license": "SIL OFL 1.1"
+ },
+ {
+  "file": "assets/images/textures/film-grain-soft.png",
+  "type": "texture",
+  "source": "MotionSmith grain pack",
+  "license": "MotionSmith plan asset"
+ },
+ {
+  "file": "assets/images/textures/film-grain-heavy.png",
+  "type": "texture",
+  "source": "MotionSmith grain pack",
+  "license": "MotionSmith plan asset"
+ },
+ {
+  "file": "assets/images/textures/dust-scratches-1.png",
+  "type": "texture",
+  "source": "MotionSmith dust pack",
+  "license": "MotionSmith plan asset"
+ },
+ {
+  "file": "assets/images/textures/dust-scratches-2.png",
+  "type": "texture",
+  "source": "MotionSmith dust pack",
+  "license": "MotionSmith plan asset"
+ },
+ {
+  "file": "assets/images/textures/paper002.jpg",
+  "type": "texture",
+  "source": "ambientCG Paper002",
+  "license": "CC0"
+ },
+ {
+  "file": "assets/images/textures/paper004.jpg",
+  "type": "texture",
+  "source": "ambientCG Paper004",
+  "license": "CC0"
+ },
+ {
+  "file": "assets/images/textures/paper005.jpg",
+  "type": "texture",
+  "source": "ambientCG Paper005",
+  "license": "CC0"
+ },
+ {
+  "file": "assets/refs/reference-omek-tabaathlek-tsawira.mp4",
+  "type": "style reference",
+  "source": "supplied by user",
+  "license": "third party, reference only, not used in the video, not committed"
+ },
+ {
+  "file": "assets/music/es-who-is-at-the-window.wav",
+  "type": "music bed",
+  "source": "Epidemic Sound: Who's at the Window? (Lennon Hutton)",
+  "license": "Epidemic Sound licence (user's account); not committed to git"
+ },
+ {
+  "file": "assets/sfx/boom-deep.wav",
+  "type": "sound effect",
+  "source": "Epidemic Sound: Designed, Boom, Cinematic, Impact, Big, Deep, Mysterious, Frightening",
+  "license": "Epidemic Sound licence (user's account); not committed to git"
+ },
+ {
+  "file": "assets/sfx/boom-low.wav",
+  "type": "sound effect",
+  "source": "Epidemic Sound: Designed, Boom, Impact, Dark, Cinematic, Low Hit",
+  "license": "Epidemic Sound licence (user's account); not committed to git"
+ },
+ {
+  "file": "assets/sfx/stinger-evil.wav",
+  "type": "sound effect",
+  "source": "Epidemic Sound: Designed, Stinger, Jump Scare, Horror, Cinematic, Evil Impact, Creepy",
+  "license": "Epidemic Sound licence (user's account); not committed to git"
+ },
+ {
+  "file": "assets/sfx/stinger-bell.wav",
+  "type": "sound effect",
+  "source": "Epidemic Sound: Designed, Stinger, Jump Scare, Horror, Cinematic, Creepy, Bell Hit",
+  "license": "Epidemic Sound licence (user's account); not committed to git"
+ },
+ {
+  "file": "assets/sfx/whispers.wav",
+  "type": "sound effect",
+  "source": "Epidemic Sound: Designed, Eerie, Ghostly Whispers, Scary, Creepy",
+  "license": "Epidemic Sound licence (user's account); not committed to git"
+ },
+ {
+  "file": "assets/sfx/heartbeat.wav",
+  "type": "sound effect",
+  "source": "Epidemic Sound: Human, Heartbeat, Cinematic, 54 BPM",
+  "license": "Epidemic Sound licence (user's account); not committed to git"
+ },
+ {
+  "file": "assets/sfx/page-turn-1.wav",
+  "type": "sound effect",
+  "source": "Epidemic Sound: Objects, Book, Magazine, Page Turn",
+  "license": "Epidemic Sound licence (user's account); not committed to git"
+ },
+ {
+  "file": "assets/sfx/page-turn-2.wav",
+  "type": "sound effect",
+  "source": "Epidemic Sound: Objects, Book, Page Turn",
+  "license": "Epidemic Sound licence (user's account); not committed to git"
+ },
+ {
+  "file": "assets/sfx/fire.wav",
+  "type": "sound effect",
+  "source": "Epidemic Sound: Fire, Burning, Fire, Crackles",
+  "license": "Epidemic Sound licence (user's account); not committed to git"
+ },
+ {
+  "file": "assets/sfx/door-dungeon.wav",
+  "type": "sound effect",
+  "source": "Epidemic Sound: Doors, Dungeon, Medieval Door, Heavy, Open, Close 01",
+  "license": "Epidemic Sound licence (user's account); not committed to git"
+ },
+ {
+  "file": "assets/sfx/footsteps.wav",
+  "type": "sound effect",
+  "source": "Epidemic Sound: Footsteps, Human, Barefoot, Cobblestone, Slow, Creep, Distant",
+  "license": "Epidemic Sound licence (user's account); not committed to git"
+ },
+ {
+  "file": "assets/sfx/riser.wav",
+  "type": "sound effect",
+  "source": "Epidemic Sound: Designed, Riser, Transition, Long, Build Up, Horror, Mysterious, Ghostly 01",
+  "license": "Epidemic Sound licence (user's account); not committed to git"
+ },
+ {
+  "file": "assets/sfx/wind-ghosts.wav",
+  "type": "sound effect",
+  "source": "Epidemic Sound: Wind, Designed, Spooky Winds, Tonal, Whispers, Ghosts",
+  "license": "Epidemic Sound licence (user's account); not committed to git"
+ },
+ {
+  "file": "assets/sfx/metal-squeak.wav",
+  "type": "sound effect",
+  "source": "Epidemic Sound: Mechanical, Lever, Metal, Old, Squeak",
+  "license": "Epidemic Sound licence (user's account); not committed to git"
+ },
+ {
+  "file": "assets/sfx/drip.wav",
+  "type": "sound effect",
+  "source": "Epidemic Sound: Water, Drip, Wet, Drops, Processed",
+  "license": "Epidemic Sound licence (user's account); not committed to git"
+ },
+ {
+  "file": "assets/sfx/match.wav",
+  "type": "sound effect",
+  "source": "Epidemic Sound: Fire, Ignite, Match, Strike 02",
+  "license": "Epidemic Sound licence (user's account); not committed to git"
+ },
+ {
+  "file": "assets/sfx/breath-scared.wav",
+  "type": "sound effect",
+  "source": "Epidemic Sound: Human, Breath, Male Scared",
+  "license": "Epidemic Sound licence (user's account); not committed to git"
+ },
+ {
+  "file": "assets/sfx/leather-creak.wav",
+  "type": "sound effect",
+  "source": "Epidemic Sound: Leather, Creak, Leather Crackles, Stretching, Pulling, Retract",
+  "license": "Epidemic Sound licence (user's account); not committed to git"
+ }
 ]

@@ -1,10 +1,11 @@
 // 0–7.4 s · "If you find an old book, black, no author… burn it where it lies. Don't open it."
 import { PAL, loadAssets, camera, camLayer, radial, linear, IMG, dustMotes, titleWords, k, enter, decel, noise1, glowPool } from '../lib.js';
 import { bookClosed } from '../chars.js';
+import { at } from '../data.js';
 export const init = loadAssets;
 export function draw(ctx, t, { W, H, dur }) {
   const cam = camera(t, { x: 0, y: 40, zoom: 1.0 }, { x: 0, y: 0, zoom: 1.07 }, 0.6, 4.0);
-  const fire = k(t, 4.3, 5.4, enter); // "burn it": warm firelight rises from below
+  const fire = k(t, at('s01_hook', 'L02') - 0.3, at('s01_hook', 'L02') + 0.8, enter); // "burn it": warm firelight rises from below
   camLayer(ctx, W, H, cam, 0, () => { // table, far
     ctx.fillStyle = PAL.night; ctx.fillRect(-200, -200, W + 400, H + 400);
     ctx.globalAlpha = 0.5; ctx.drawImage(IMG.paper3, -200, -200, W + 400, H + 400); ctx.globalAlpha = 1;

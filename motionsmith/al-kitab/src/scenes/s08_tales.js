@@ -1,6 +1,7 @@
 // 55.4–69.4 s · Tales from before history: demons teaching sorcery in Babylon, secret societies steering wars, the "Great Master" waiting to come out.
 import { PAL, loadAssets, camLayer, k, travel, decel, enter, IMG, rng, glowPool, lerp, linear, radial } from '../lib.js';
 import { master } from '../chars.js';
+import { at } from '../data.js';
 export const init = loadAssets;
 const INK = '#4a0a0c';
 function hatch(ctx, path, step = 9, ang = 1) { ctx.save(); path(); ctx.clip(); ctx.strokeStyle = INK; ctx.lineWidth = 1.8; for (let i = -2000; i < 2000; i += step) { ctx.beginPath(); ctx.moveTo(i, -1000); ctx.lineTo(i + 1000 * ang, 1000); ctx.stroke(); } ctx.restore(); }
@@ -29,7 +30,7 @@ function council(ctx, x, y, t) { // hooded figures round a table with a war map
 }
 export function draw(ctx, t, { W, H, dur }) {
   // one long parchment scroll; camera travels down it (hold → travel → hold, three stops)
-  const stops = [0, 1, 2], st = [0, 4.4, 9.4]; // seconds of each vignette
+  const stops = [0, 1, 2], st = [0, at('s08_tales', 'L16', 'جمعيّات') - 0.2, at('s08_tales', 'L16', 'وأسرار') + 0.4]; // seconds of each vignette
   let y = 0; for (let i = 1; i < 3; i++) y = lerp(y, i * 1500, k(t, st[i] - 1.0, st[i] + 0.3, travel));
   const cam = { x: Math.sin(t * 0.3) * 5, y: -y, zoom: 1.04 + t * 0.002 };
   camLayer(ctx, W, H, cam, 1, () => {
@@ -38,10 +39,10 @@ export function draw(ctx, t, { W, H, dur }) {
     ctx.fillStyle = 'rgba(160,115,50,0.45)'; ctx.fillRect(-100, -300, W + 200, 6000);
     babylon(ctx, W / 2, H * 0.42, t);
     council(ctx, W / 2, H * 0.42 + 1500, t);
-    master(ctx, { x: W / 2, y: H * 0.42 + 3000, s: 1.25, eyes: k(t, 11.0, 12.2, decel), ink: INK });
+    master(ctx, { x: W / 2, y: H * 0.42 + 3000, s: 1.25, eyes: k(t, at('s08_tales', 'L16', 'الأعظم'), at('s08_tales', 'L16', 'الأعظم') + 1.2, decel), ink: INK });
     ctx.restore();
   });
   // candle-lit edges
   ctx.fillStyle = radial(ctx, W / 2, H * 0.45, H * 0.6, [[0.35, 'rgba(0,0,0,0)'], [1, 'rgba(10,4,2,0.85)']]); ctx.fillRect(0, 0, W, H);
-  glowPool(ctx, W / 2, H * 0.4, 260, 'rgba(255,40,20,0.35)', k(t, 11.2, 12.4, decel));
+  glowPool(ctx, W / 2, H * 0.4, 260, 'rgba(255,40,20,0.35)', k(t, at('s08_tales', 'L16', 'الأعظم') + 0.2, at('s08_tales', 'L16', 'الأعظم') + 1.4, decel));
 }

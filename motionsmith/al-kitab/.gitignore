@@ -6,3 +6,5 @@ renders/logs/
 assets/refs/
 # videos are committed only once final and QA-passed
 renders/previews/*.mp4
+assets/music/
+assets/sfx/

@@ -1,5 +1,5 @@
 // Design size and absolute scene timing. Scene edges are the start of a VO line in plan/beats.json
-// (copied to src/beats.json). TEMP timing until word timestamps exist: retime = edit beats only.
+// (copied to src/beats.json). Word times aligned from the VO (cache/align2.py); scenes key their events to words with at().
 import beats from './beats.json' with { type: 'json' };
 export const W = 1080, H = 1920, FPS = 30;
 const L = id => beats.lines.find(l => l.id === id);
@@ -18,3 +18,6 @@ export const scenes = [
   { id: 'charsheet', start: 300, end: 301, sheet: true }
 ];
 export const DURATION = END;
+const SC = Object.fromEntries(video.map(s => [s.id, s.start]));
+// at(scene, line, word?) → seconds from that scene's start to the line (or to the first word containing `word`)
+export const at = (scene, lid, word) => { const l = L(lid); const w = word ? l.words.find(x => x.w.includes(word)) : null; if (word && !w) throw new Error(`at(): ${word} not in ${lid}`); return (w ? w.s : l.start) - SC[scene]; };

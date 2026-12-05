@@ -1,6 +1,7 @@
 // 11.4–19.8 s · "One day, cleaning a sealed vault over a hundred years old, you find an iron box hidden behind a broken wall."
 import { PAL, loadAssets, camera, camLayer, radial, linear, dustMotes, rng, k, decel, glowPool, fogBand } from '../lib.js';
 import { readerFigure } from '../chars.js';
+import { at } from '../data.js';
 export const init = loadAssets;
 function bricks(ctx, x, y, w, h, seed, a = 1) {
   const r = rng(seed); const bw = 120, bh = 52;
@@ -10,7 +11,7 @@ function bricks(ctx, x, y, w, h, seed, a = 1) {
   }
 }
 export function draw(ctx, t, { W, H, dur }) {
-  const cam = camera(t, { x: 0, y: 0, zoom: 1.0 }, { x: -60, y: 60, zoom: 1.32 }, 3.2, 6.4);
+  const cam = camera(t, { x: 0, y: 0, zoom: 1.0 }, { x: -60, y: 60, zoom: 1.32 }, at('s03_vault', 'L04', 'تلقى') - 1.2, at('s03_vault', 'L04', 'صندوق') + 0.6);
   const hx = W * 0.56, hy = H * 0.5; // hole in the wall
   const beam = k(t, 0.3, 1.6, decel);
   camLayer(ctx, W, H, cam, 0.4, () => {
@@ -37,7 +38,7 @@ export function draw(ctx, t, { W, H, dur }) {
   ctx.fillStyle = radial(ctx, hx, hy, 420, [[0, 'rgba(255,225,180,0.55)'], [1, 'rgba(255,225,180,0)']]); ctx.fillRect(0, 0, W, H);
   ctx.restore();
   // glint on the box when the camera lands
-  glowPool(ctx, hx + 40 + cam.x, hy - 40 + cam.y, 60, 'rgba(255,230,190,0.9)', k(t, 6.4, 7.0, decel) * (0.6 + 0.4 * Math.sin(t * 3)));
+  glowPool(ctx, hx + 40 + cam.x, hy - 40 + cam.y, 60, 'rgba(255,230,190,0.9)', k(t, at('s03_vault', 'L04', 'حديد'), at('s03_vault', 'L04', 'حديد') + 0.6, decel) * (0.6 + 0.4 * Math.sin(t * 3)));
   camLayer(ctx, W, H, cam, 1.2, () => readerFigure(ctx, { x: W * 0.2, y: H * 0.98, s: 1.0, rim: PAL.lamp, t, torchAng: -0.55 }));
   dustMotes(ctx, W, H, t, 160, 21, '255,230,200', { x: hx, y: hy, r: 600 }, 0.8 * beam);
   fogBand(ctx, W, H * 0.8, 200, t, 0.12, '140,130,120', 4);
