@@ -1,10 +1,17 @@
-# VO script – Tunisia Horror Ep.1 Part 2 "الكرهبة" – v1
+# VO script – Tunisia Horror Ep.1 Part 2 "الكرهبة" – v2 (with a recap of part 1)
 Picks up where part 1 ended («تجري للكرهبة… ولّا تدور تشوف؟») — this part follows «تجري للكرهبة».
-Target: 9:16, ~80–95 s · 172 Derja words · ≈ 80–95 s with the pauses (estimate; final timing comes from the recording)
+Target: 9:16, ~95–110 s · 172 + 44 recap = 216 Derja words · ≈ 95–110 s with the pauses (estimate; final timing comes from the recording)
 Voice: the user's own recording, same delivery as part 1. Fast and breathless on the run, then very slow and quiet inside the car.
 
 ## Clean narration (blank line = longer pause)
 ```
+في الجزء الأول…
+إنتي وأمين، الكرهبة طفات وحدها في وسط الصحرا.
+أمين مشى يلوّج على الثنية… وما رجعش.
+صوتو نادالك من ورا العرق… وبعد، صوت أمّك.
+وميساج من أمين: «أنا في الكرهبة… شكون اللي قاعد بحذاك؟»
+وإنتوما اخترتو… تجري للكرهبة.
+
 جريت للكرهبة… وهذي كانت أكبر غلطة.
 
 ما دوّرتش راسك.
@@ -49,6 +56,7 @@ Voice: the user's own recording, same delivery as part 1. Fast and breathless on
 ## Picture per beat
 | Beat | Picture |
 |---|---|
+| Recap (≈15 s) | «الجزء الأول» title card, then fast push-ins on real part-1 shots, aged like old film (warm, scratched, softer): the car dying → Amine walking off with the torch → the waveform turning red on «صوت أمّك» → the phone message → the two shadows. A single hit cuts back to the present. |
 | Hook | Running POV across the dunes at night toward the 4x4, the dying campfire behind. |
 | Footsteps | Low shot of your feet in the sand — and a second pair of long grey feet keeping pace just behind. |
 | The car | The door flung open from inside, Amine's hand; you fall into the seat. |
