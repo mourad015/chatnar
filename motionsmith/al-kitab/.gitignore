@@ -1,0 +1,6 @@
+.env
+node_modules
+cache/
+renders/logs/
+# third-party reference video: study only, not redistributed
+assets/refs/
