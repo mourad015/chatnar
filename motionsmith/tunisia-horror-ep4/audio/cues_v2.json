@@ -1,0 +1,25 @@
+{
+ "duration": 143.5, "fps": 30, "out": "../renders/audio",
+ "voice": "../assets/vo/vo_v1_padded.wav",
+ "music": { "file": "../assets/music/ancient-spells_ruiqi-zhao.mp3", "gain": -21, "offset": 0, "duck": 6 },
+ "cues": [
+  { "t": 0.0,   "file": "../assets/sfx/drips.mp3", "gain": -33, "align": "start", "skip": 5, "dur": 8.1, "fadein": 0.8, "fadeout": 0.3 },
+  { "t": 15.45, "file": "../assets/sfx/whistle.mp3", "gain": -21, "align": "onset" },
+  { "t": 18.2,  "file": "../assets/sfx/drips.mp3", "gain": -31, "align": "start", "skip": 20, "dur": 60.8, "fadein": 0.6, "fadeout": 0.6 },
+  { "t": 39.8,  "file": "../assets/sfx/bulb-buzz.mp3", "gain": -23, "align": "start", "skip": 5, "dur": 2.3, "fadeout": 0.2 },
+  { "t": 43.9,  "file": "../assets/sfx/pour-bowl.mp3", "gain": -21, "align": "start", "dur": 2.4, "fadeout": 0.2 },
+  { "t": 46.4,  "file": "../assets/sfx/splash.mp3", "gain": -18, "align": "onset", "dur": 1.4, "fadeout": 0.4 },
+  { "t": 47.6,  "file": "../assets/sfx/pour-bowl.mp3", "gain": -21, "align": "start", "skip": 1, "dur": 1.1, "fadeout": 0.15 },
+  { "t": 48.8,  "file": "../assets/sfx/splash.mp3", "gain": -17, "align": "onset", "dur": 1.5, "fadeout": 0.5 },
+  { "t": 58.3,  "file": "../assets/sfx/riser-strings.mp3", "gain": -24, "align": "end", "dur": 3.0, "fadein": 0.5, "fadeout": 0.03 },
+  { "t": 83.0,  "file": "../assets/sfx/ice-crackle.mp3", "gain": -20, "align": "start", "dur": 5.0, "fadeout": 1.0 },
+  { "t": 88.9,  "file": "../assets/sfx/skin-rub.mp3", "gain": -18, "align": "start", "rate": 0.9 },
+  { "t": 90.0,  "file": "../assets/sfx/skin-rub.mp3", "gain": -18, "align": "start", "rate": 0.85 },
+  { "t": 91.3,  "file": "../assets/sfx/flesh-tear.mp3", "gain": -21, "align": "start", "dur": 2.2, "fadeout": 0.5 },
+  { "t": 107.3, "file": "../assets/sfx/goat.mp3", "gain": -22, "align": "onset", "rate": 0.82, "dur": 2.0, "fadeout": 0.5 },
+  { "t": 118.8, "file": "../assets/sfx/drips.mp3", "gain": -32, "align": "start", "skip": 130, "dur": 24.7, "fadein": 0.2, "fadeout": 1.5 },
+  { "t": 122.2, "file": "../assets/sfx/flesh-tear.mp3", "gain": -22, "align": "start", "skip": 1, "dur": 1.5, "fadeout": 0.4 },
+  { "t": 129.6, "file": "../assets/sfx/female-laugh.mp3", "gain": -21, "align": "start", "dur": 1.6, "fadeout": 0.4, "pan": 0.5 },
+  { "t": 140.0, "file": "../assets/sfx/heartbeat.mp3", "gain": -25, "align": "start", "rate": 0.9, "fadeout": 0.5 }
+ ]
+}
