@@ -1,68 +1,243 @@
 [
- {
-  "file": "assets/vo/al-kitab-2-vo.wav",
-  "type": "voice-over",
-  "source": "supplied by user (ElevenLabs), script written for Part 2",
-  "license": "user's own"
- },
- {
-  "file": "assets/fonts/Lalezar/Lalezar-Regular.ttf",
-  "type": "font",
-  "source": "Google Fonts",
-  "license": "SIL OFL 1.1"
- },
- {
-  "file": "assets/fonts/ReadexPro/ReadexPro-Variable.ttf",
-  "type": "font",
-  "source": "Google Fonts",
-  "license": "SIL OFL 1.1"
- },
- {
-  "file": "assets/images/textures/film-grain-soft.png",
-  "type": "texture",
-  "source": "MotionSmith grain pack",
-  "license": "MotionSmith plan asset"
- },
- {
-  "file": "assets/images/textures/film-grain-heavy.png",
-  "type": "texture",
-  "source": "MotionSmith grain pack",
-  "license": "MotionSmith plan asset"
- },
- {
-  "file": "assets/images/textures/dust-scratches-1.png",
-  "type": "texture",
-  "source": "MotionSmith dust pack",
-  "license": "MotionSmith plan asset"
- },
- {
-  "file": "assets/images/textures/dust-scratches-2.png",
-  "type": "texture",
-  "source": "MotionSmith dust pack",
-  "license": "MotionSmith plan asset"
- },
- {
-  "file": "assets/images/textures/paper002.jpg",
-  "type": "texture",
-  "source": "ambientCG Paper002",
-  "license": "CC0"
- },
- {
-  "file": "assets/images/textures/paper004.jpg",
-  "type": "texture",
-  "source": "ambientCG Paper004",
-  "license": "CC0"
- },
- {
-  "file": "assets/images/textures/paper005.jpg",
-  "type": "texture",
-  "source": "ambientCG Paper005",
-  "license": "CC0"
- },
- {
-  "file": "assets/refs/reference-omek-tabaathlek-tsawira.mp4",
-  "type": "style reference",
-  "source": "supplied by user",
-  "license": "third party, reference only, not used in the video, not committed"
- }
+  {
+    "file": "assets/vo/al-kitab-2-vo.wav",
+    "type": "voice-over",
+    "source": "supplied by user (ElevenLabs), script written for Part 2",
+    "license": "user's own"
+  },
+  {
+    "file": "assets/fonts/Lalezar/Lalezar-Regular.ttf",
+    "type": "font",
+    "source": "Google Fonts",
+    "license": "SIL OFL 1.1"
+  },
+  {
+    "file": "assets/fonts/ReadexPro/ReadexPro-Variable.ttf",
+    "type": "font",
+    "source": "Google Fonts",
+    "license": "SIL OFL 1.1"
+  },
+  {
+    "file": "assets/images/textures/film-grain-soft.png",
+    "type": "texture",
+    "source": "MotionSmith grain pack",
+    "license": "MotionSmith plan asset"
+  },
+  {
+    "file": "assets/images/textures/film-grain-heavy.png",
+    "type": "texture",
+    "source": "MotionSmith grain pack",
+    "license": "MotionSmith plan asset"
+  },
+  {
+    "file": "assets/images/textures/dust-scratches-1.png",
+    "type": "texture",
+    "source": "MotionSmith dust pack",
+    "license": "MotionSmith plan asset"
+  },
+  {
+    "file": "assets/images/textures/dust-scratches-2.png",
+    "type": "texture",
+    "source": "MotionSmith dust pack",
+    "license": "MotionSmith plan asset"
+  },
+  {
+    "file": "assets/images/textures/paper002.jpg",
+    "type": "texture",
+    "source": "ambientCG Paper002",
+    "license": "CC0"
+  },
+  {
+    "file": "assets/images/textures/paper004.jpg",
+    "type": "texture",
+    "source": "ambientCG Paper004",
+    "license": "CC0"
+  },
+  {
+    "file": "assets/images/textures/paper005.jpg",
+    "type": "texture",
+    "source": "ambientCG Paper005",
+    "license": "CC0"
+  },
+  {
+    "file": "assets/refs/reference-omek-tabaathlek-tsawira.mp4",
+    "type": "style reference",
+    "source": "supplied by user",
+    "license": "third party, reference only, not used in the video, not committed"
+  },
+  {
+    "file": "assets/sfx/match-fail-1.wav",
+    "type": "sfx",
+    "title": "Fire, Ignite, Match, Strike 01",
+    "source": "Epidemic Sound (connector download)",
+    "license": "Epidemic Sound licence (user subscription)"
+  },
+  {
+    "file": "assets/sfx/match-fail-2.wav",
+    "type": "sfx",
+    "title": "Fire, Ignite, Match, Strike 02",
+    "source": "Epidemic Sound (connector download)",
+    "license": "Epidemic Sound licence (user subscription)"
+  },
+  {
+    "file": "assets/sfx/match-light.wav",
+    "type": "sfx",
+    "title": "Fire, Ignite, Match, Strike Box, Light 02",
+    "source": "Epidemic Sound (connector download)",
+    "license": "Epidemic Sound licence (user subscription)"
+  },
+  {
+    "file": "assets/sfx/ignite-big.wav",
+    "type": "sfx",
+    "title": "Fire, Ignite, Cinematic, Large Ignition, Gasp Flame",
+    "source": "Epidemic Sound (connector download)",
+    "license": "Epidemic Sound licence (user subscription)"
+  },
+  {
+    "file": "assets/sfx/pour.wav",
+    "type": "sfx",
+    "title": "Water, Pour, Pouring Liquid Into Water",
+    "source": "Epidemic Sound (connector download)",
+    "license": "Epidemic Sound licence (user subscription)"
+  },
+  {
+    "file": "assets/sfx/knock.wav",
+    "type": "sfx",
+    "title": "Doors, Knock, Knocking On Wooden Door 02",
+    "source": "Epidemic Sound (connector download)",
+    "license": "Epidemic Sound licence (user subscription)"
+  },
+  {
+    "file": "assets/sfx/clock.wav",
+    "type": "sfx",
+    "title": "Clocks, Tick, Old Wall Clock, Ticking",
+    "source": "Epidemic Sound (connector download)",
+    "license": "Epidemic Sound licence (user subscription)"
+  },
+  {
+    "file": "assets/sfx/screams.wav",
+    "type": "sfx",
+    "title": "Voices, Scream, Unsettling Distant Screams, Sewers",
+    "source": "Epidemic Sound (connector download)",
+    "license": "Epidemic Sound licence (user subscription)"
+  },
+  {
+    "file": "assets/sfx/switch.wav",
+    "type": "sfx",
+    "title": "Mechanical, Switch, Light Switch, On, Off",
+    "source": "Epidemic Sound (connector download)",
+    "license": "Epidemic Sound licence (user subscription)"
+  },
+  {
+    "file": "assets/sfx/shutter.wav",
+    "type": "sfx",
+    "title": "Windows, Wood, Wooden Frame, Old Fashioned, Open",
+    "source": "Epidemic Sound (connector download)",
+    "license": "Epidemic Sound licence (user subscription)"
+  },
+  {
+    "file": "assets/sfx/sizzle.wav",
+    "type": "sfx",
+    "title": "Fire, Sizzle, Long, Burning, Dark Sizzling",
+    "source": "Epidemic Sound (connector download)",
+    "license": "Epidemic Sound licence (user subscription)"
+  },
+  {
+    "file": "assets/sfx/morning.wav",
+    "type": "sfx",
+    "title": "Ambience, Urban, City, Early Morning, Birds, Tram Passing",
+    "source": "Epidemic Sound (connector download)",
+    "license": "Epidemic Sound licence (user subscription)"
+  },
+  {
+    "file": "assets/sfx/boom-deep.wav",
+    "type": "sfx",
+    "source": "Epidemic Sound (connector download), reused from Part 1",
+    "license": "Epidemic Sound licence (user subscription)"
+  },
+  {
+    "file": "assets/sfx/boom-low.wav",
+    "type": "sfx",
+    "source": "Epidemic Sound (connector download), reused from Part 1",
+    "license": "Epidemic Sound licence (user subscription)"
+  },
+  {
+    "file": "assets/sfx/breath-scared.wav",
+    "type": "sfx",
+    "source": "Epidemic Sound (connector download), reused from Part 1",
+    "license": "Epidemic Sound licence (user subscription)"
+  },
+  {
+    "file": "assets/sfx/fire.wav",
+    "type": "sfx",
+    "source": "Epidemic Sound (connector download), reused from Part 1",
+    "license": "Epidemic Sound licence (user subscription)"
+  },
+  {
+    "file": "assets/sfx/footsteps.wav",
+    "type": "sfx",
+    "source": "Epidemic Sound (connector download), reused from Part 1",
+    "license": "Epidemic Sound licence (user subscription)"
+  },
+  {
+    "file": "assets/sfx/heartbeat.wav",
+    "type": "sfx",
+    "source": "Epidemic Sound (connector download), reused from Part 1",
+    "license": "Epidemic Sound licence (user subscription)"
+  },
+  {
+    "file": "assets/sfx/riser.wav",
+    "type": "sfx",
+    "source": "Epidemic Sound (connector download), reused from Part 1",
+    "license": "Epidemic Sound licence (user subscription)"
+  },
+  {
+    "file": "assets/sfx/stinger-bell.wav",
+    "type": "sfx",
+    "source": "Epidemic Sound (connector download), reused from Part 1",
+    "license": "Epidemic Sound licence (user subscription)"
+  },
+  {
+    "file": "assets/sfx/stinger-evil.wav",
+    "type": "sfx",
+    "source": "Epidemic Sound (connector download), reused from Part 1",
+    "license": "Epidemic Sound licence (user subscription)"
+  },
+  {
+    "file": "assets/sfx/whispers.wav",
+    "type": "sfx",
+    "source": "Epidemic Sound (connector download), reused from Part 1",
+    "license": "Epidemic Sound licence (user subscription)"
+  },
+  {
+    "file": "assets/sfx/wind-ghosts.wav",
+    "type": "sfx",
+    "source": "Epidemic Sound (connector download), reused from Part 1",
+    "license": "Epidemic Sound licence (user subscription)"
+  },
+  {
+    "file": "assets/sfx/page-turn-1.wav",
+    "type": "sfx",
+    "source": "Epidemic Sound (connector download), reused from Part 1",
+    "license": "Epidemic Sound licence (user subscription)"
+  },
+  {
+    "file": "assets/sfx/page-turn-2.wav",
+    "type": "sfx",
+    "source": "Epidemic Sound (connector download), reused from Part 1",
+    "license": "Epidemic Sound licence (user subscription)"
+  },
+  {
+    "file": "assets/sfx/drip.wav",
+    "type": "sfx",
+    "source": "Epidemic Sound (connector download), reused from Part 1",
+    "license": "Epidemic Sound licence (user subscription)"
+  },
+  {
+    "file": "assets/music/es-who-is-at-the-window.wav",
+    "type": "music",
+    "title": "Who Is at the Window",
+    "source": "Epidemic Sound (connector download), reused from Part 1",
+    "license": "Epidemic Sound licence (user subscription)"
+  }
 ]

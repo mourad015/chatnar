@@ -1,2 +1,3 @@
 2026-12-06 · project created · Part 2 of al-kitab (he burns the book) · layout + TASTE.md copied from Part 1 · script v1 written, waiting for approval
 2026-12-06 · VO received, aligned; 32 shots built; self-check fixed fire shape, burning skin, palm lines, whisperer face boxes (source-atop over busy backgrounds → offscreen layer), night blanket · renders/previews/Storyboard v1.jpg · awaiting approval
+2026-12-06 · storyboard v1 approved · full render started (4 parts) · 12 new Epidemic Sound effects + Part 1 music/SFX · plan/mix.py v1 (Part 1 v3 rules: fx bus −6 dB, ducked −8, rider ≥8 dB under voice; music −17 LU, hard drop on «سكتت») · check: 1.3% of speech blocks with bed+fx within 6 dB, 0 above voice · loudnorm −14.8 LUFS / −1.3 dBTP
