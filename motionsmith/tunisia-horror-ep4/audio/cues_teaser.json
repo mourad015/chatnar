@@ -1,0 +1,133 @@
+{
+ "duration": 15,
+ "fps": 30,
+ "out": "../renders/audio/teaser",
+ "voice": "../assets/vo/vo_teaser.wav",
+ "cues": [
+  {
+   "t": 0.0,
+   "file": "../assets/sfx/drips.mp3",
+   "gain": -28,
+   "align": "start",
+   "skip": 5,
+   "dur": 3.85,
+   "fadein": 0.3,
+   "fadeout": 0.05
+  },
+  {
+   "t": 0.0,
+   "file": "../assets/sfx/drone-deep.mp3",
+   "gain": -26,
+   "align": "start",
+   "skip": 20,
+   "dur": 3.85,
+   "fadein": 0.6,
+   "fadeout": 0.05
+  },
+  {
+   "t": 2.2,
+   "file": "../assets/sfx/whoosh-reverse.mp3",
+   "gain": -24,
+   "align": "end",
+   "fadeout": 0.05
+  },
+  {
+   "t": 4.06,
+   "file": "../assets/sfx/js-evil.mp3",
+   "gain": -10,
+   "align": "peak",
+   "fadeout": 0.9
+  },
+  {
+   "t": 4.06,
+   "file": "../assets/music/ancient-spells_ruiqi-zhao.mp3",
+   "gain": -17,
+   "align": "start",
+   "skip": 131.0,
+   "dur": 6.0,
+   "fadein": 0.05,
+   "fadeout": 0.3
+  },
+  {
+   "t": 5.0,
+   "file": "../assets/sfx/bulb-buzz.mp3",
+   "gain": -20,
+   "align": "start",
+   "skip": 5,
+   "dur": 0.5,
+   "fadeout": 0.1
+  },
+  {
+   "t": 5.55,
+   "file": "../assets/sfx/splash.mp3",
+   "gain": -17,
+   "align": "onset",
+   "dur": 0.6,
+   "fadeout": 0.2
+  },
+  {
+   "t": 6.1,
+   "file": "../assets/sfx/ice-crackle.mp3",
+   "gain": -16,
+   "align": "start",
+   "dur": 0.6,
+   "fadeout": 0.15
+  },
+  {
+   "t": 6.69,
+   "file": "../assets/sfx/js-powerful.mp3",
+   "gain": -11,
+   "align": "peak",
+   "fadeout": 0.6
+  },
+  {
+   "t": 7.45,
+   "file": "../assets/sfx/js-bell.mp3",
+   "gain": -14,
+   "align": "peak",
+   "fadeout": 1.5
+  },
+  {
+   "t": 9.9,
+   "file": "../assets/sfx/whoosh-reverse.mp3",
+   "gain": -24,
+   "align": "end",
+   "fadeout": 0.05,
+   "dur": 0.9
+  },
+  {
+   "t": 9.8,
+   "file": "../assets/music/ancient-spells_ruiqi-zhao.mp3",
+   "gain": -7,
+   "align": "start",
+   "skip": 136.74,
+   "dur": 5.2,
+   "fadein": 0.3,
+   "fadeout": 1.6
+  },
+  {
+   "t": 10.18,
+   "file": "../assets/sfx/dark-thud.mp3",
+   "gain": -12,
+   "align": "peak"
+  },
+  {
+   "t": 11.9,
+   "file": "../assets/sfx/ghost-whispers.mp3",
+   "gain": -27,
+   "align": "start",
+   "skip": 9,
+   "dur": 2.0,
+   "fadein": 0.3,
+   "fadeout": 0.4
+  },
+  {
+   "t": 13.6,
+   "file": "../assets/sfx/heartbeat.mp3",
+   "gain": -22,
+   "align": "start",
+   "rate": 0.9,
+   "fadeout": 0.4
+  }
+ ]
+}
