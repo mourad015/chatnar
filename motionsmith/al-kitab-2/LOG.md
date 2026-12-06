@@ -1,1 +1,2 @@
 2026-12-06 · project created · Part 2 of al-kitab (he burns the book) · layout + TASTE.md copied from Part 1 · script v1 written, waiting for approval
+2026-12-06 · VO received, aligned; 32 shots built; self-check fixed fire shape, burning skin, palm lines, whisperer face boxes (source-atop over busy backgrounds → offscreen layer), night blanket · renders/previews/Storyboard v1.jpg · awaiting approval
