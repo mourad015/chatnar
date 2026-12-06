@@ -1,4 +1,4 @@
 # PROGRESS – Tunisia Horror Ep.4 "الحمّام" (2 minutes)
-Phase: v2 720p delivered (renders/final/Hammam v2 - 720p.mp4); full 1080p on request
+Phase: v3 FINAL delivered (1080p upload copy + 720p)
 Format: 9:16, 1080x1920, 30 fps, ~2 min · Pipeline A (code-drawn, painted-face technique from ep3) · POV, second person, gender-neutral · Derja narration recorded by the user · Epidemic Sound music + SFX · choice ending
 Next step: recording → transcribe → plan/beats.json → shot list + TASTE lock → build → Storyboard v1 → preview → final
