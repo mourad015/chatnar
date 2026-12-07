@@ -1,5 +1,5 @@
 {
- "duration": 13,
+ "duration": 15,
  "fps": 30,
  "out": "../renders/audio/teaser",
  "cues": [
@@ -15,7 +15,7 @@
    "file": "../assets/sfx/drone-deep.mp3",
    "gain": -24,
    "align": "start",
-   "dur": 13,
+   "dur": 15,
    "fadein": 0.2,
    "fadeout": 1.0
   },
@@ -100,8 +100,8 @@
    "gain": -17,
    "align": "start",
    "rate": 1.15,
-   "dur": 3.8,
-   "fadeout": 0.8
+   "dur": 2.0,
+   "fadeout": 0.2
   },
   {
    "t": 10.4,
@@ -116,9 +116,29 @@
    "gain": -22,
    "align": "start",
    "skip": 128,
-   "dur": 13,
+   "dur": 15,
    "fadein": 0.5,
-   "fadeout": 1.2
+   "fadeout": 1.5
+  },
+  {
+   "t": 11.0,
+   "file": "../assets/sfx/dark-thud.mp3",
+   "gain": -10,
+   "align": "peak"
+  },
+  {
+   "t": 11.0,
+   "file": "../assets/sfx/whoosh-reverse.mp3",
+   "gain": -22,
+   "align": "end",
+   "fadeout": 0.05
+  },
+  {
+   "t": 12.6,
+   "file": "../assets/sfx/snake-hiss.mp3",
+   "gain": -20,
+   "align": "start",
+   "fadeout": 0.3
   }
  ]
 }
