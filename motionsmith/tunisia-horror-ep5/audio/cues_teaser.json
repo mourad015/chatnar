@@ -1,0 +1,124 @@
+{
+ "duration": 13,
+ "fps": 30,
+ "out": "../renders/audio/teaser",
+ "cues": [
+  {
+   "t": 0.05,
+   "file": "../assets/sfx/js-bell.mp3",
+   "gain": -10,
+   "align": "peak",
+   "fadeout": 1.5
+  },
+  {
+   "t": 0.0,
+   "file": "../assets/sfx/drone-deep.mp3",
+   "gain": -24,
+   "align": "start",
+   "dur": 13,
+   "fadein": 0.2,
+   "fadeout": 1.0
+  },
+  {
+   "t": 0.8,
+   "file": "../assets/sfx/heartbeat.mp3",
+   "gain": -17,
+   "align": "start",
+   "dur": 5.0,
+   "fadeout": 0.4
+  },
+  {
+   "t": 2.6,
+   "file": "../assets/sfx/whoosh-reverse.mp3",
+   "gain": -22,
+   "align": "end",
+   "fadeout": 0.05
+  },
+  {
+   "t": 2.7,
+   "file": "../assets/sfx/ghost-whispers.mp3",
+   "gain": -23,
+   "align": "start",
+   "skip": 5,
+   "dur": 3.0,
+   "fadein": 0.3,
+   "fadeout": 0.5
+  },
+  {
+   "t": 3.3,
+   "file": "../assets/sfx/snake-hiss.mp3",
+   "gain": -18,
+   "align": "start",
+   "fadeout": 0.3
+  },
+  {
+   "t": 4.7,
+   "file": "../assets/sfx/snake-hiss.mp3",
+   "gain": -12,
+   "align": "start",
+   "rate": 0.85,
+   "fadeout": 0.3
+  },
+  {
+   "t": 6.15,
+   "file": "../assets/sfx/candle-out.mp3",
+   "gain": -14,
+   "align": "onset"
+  },
+  {
+   "t": 6.45,
+   "file": "../assets/sfx/candle-out.mp3",
+   "gain": -17,
+   "align": "onset",
+   "rate": 0.9
+  },
+  {
+   "t": 6.9,
+   "file": "../assets/sfx/demon-growl.mp3",
+   "gain": -16,
+   "align": "start",
+   "rate": 0.85,
+   "fadeout": 0.5
+  },
+  {
+   "t": 8.3,
+   "file": "../assets/sfx/js-powerful.mp3",
+   "gain": -9,
+   "align": "peak",
+   "fadeout": 0.6
+  },
+  {
+   "t": 9.0,
+   "file": "../assets/sfx/js-evil.mp3",
+   "gain": -16,
+   "align": "peak",
+   "fadeout": 2.0
+  },
+  {
+   "t": 9.2,
+   "file": "../assets/sfx/heartbeat.mp3",
+   "gain": -17,
+   "align": "start",
+   "rate": 1.15,
+   "dur": 3.8,
+   "fadeout": 0.8
+  },
+  {
+   "t": 10.4,
+   "file": "../assets/sfx/snake-hiss.mp3",
+   "gain": -22,
+   "align": "start",
+   "fadeout": 0.3
+  },
+  {
+   "t": 0.0,
+   "file": "../assets/music/ancient-spells_ruiqi-zhao.mp3",
+   "gain": -22,
+   "align": "start",
+   "skip": 128,
+   "dur": 13,
+   "fadein": 0.5,
+   "fadeout": 1.2
+  }
+ ]
+}
