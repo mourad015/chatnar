@@ -1,0 +1,1049 @@
+[
+ {
+  "id": "marketing_studio_v2_reference2video",
+  "name": "Marketing Studio Reference Video",
+  "provider": "Higgsfield",
+  "duration_quoted": 8,
+  "resolution": "n/a",
+  "credits": 77.68,
+  "credits_per_second": 9.71,
+  "low_res": null,
+  "high_res": null,
+  "notes": "Quoted without reference media; price may depend on inputs."
+ },
+ {
+  "id": "marketing_studio_video",
+  "name": "Marketing Studio",
+  "provider": "Higgsfield",
+  "duration_quoted": 12,
+  "resolution": "720p",
+  "credits": 60,
+  "credits_per_second": 5.0,
+  "low_res": {
+   "res": "480p",
+   "credits": 42
+  },
+  "high_res": {
+   "res": "1080p",
+   "credits": 156
+  },
+  "notes": "Duration clamped 8 -> 12 (range 12-15)."
+ },
+ {
+  "id": "seedance_2_5",
+  "name": "Seedance 2.5",
+  "provider": "Bytedance",
+  "duration_quoted": 8,
+  "resolution": "720p",
+  "credits": 56,
+  "credits_per_second": 7.0,
+  "low_res": {
+   "res": "480p",
+   "credits": 24
+  },
+  "high_res": {
+   "res": "4k",
+   "credits": 224
+  },
+  "notes": "Default model (auto)."
+ },
+ {
+  "id": "cinematic_studio_video_4_0",
+  "name": "Cinema Studio 4.0",
+  "provider": "Higgsfield",
+  "duration_quoted": 8,
+  "resolution": "720p",
+  "credits": 56,
+  "credits_per_second": 7.0,
+  "low_res": {
+   "res": "480p",
+   "credits": 24
+  },
+  "high_res": {
+   "res": "1080p",
+   "credits": 128
+  },
+  "notes": ""
+ },
+ {
+  "id": "ad_multiplier",
+  "name": "Ad Multiplier",
+  "provider": "Higgsfield",
+  "duration_quoted": 8,
+  "resolution": "720p",
+  "credits": 56,
+  "credits_per_second": 7.0,
+  "low_res": {
+   "res": "480p",
+   "credits": 24
+  },
+  "high_res": {
+   "res": "1080p",
+   "credits": 128
+  },
+  "notes": "t2v quote (no media)."
+ },
+ {
+  "id": "realtor_studio_video",
+  "name": "Property Studio video",
+  "provider": "Higgsfield",
+  "duration_quoted": 8,
+  "resolution": "720p",
+  "credits": 56,
+  "credits_per_second": 7.0,
+  "low_res": {
+   "res": "480p",
+   "credits": 24
+  },
+  "high_res": {
+   "res": "4k",
+   "credits": 224
+  },
+  "notes": "Property Studio."
+ },
+ {
+  "id": "marketing_studio_v2_video",
+  "name": "Marketing Studio Video",
+  "provider": "Higgsfield",
+  "duration_quoted": 8,
+  "resolution": "default (unspecified)",
+  "credits": 56,
+  "credits_per_second": 7.0,
+  "low_res": {
+   "res": "480p",
+   "credits": 24
+  },
+  "high_res": {
+   "res": "1080p",
+   "credits": 128
+  },
+  "notes": "type=video_mode (required)."
+ },
+ {
+  "id": "flux_3_video",
+  "name": "FLUX 3 Video",
+  "provider": "Black Forest Labs",
+  "duration_quoted": 8,
+  "resolution": "720p",
+  "credits": 48,
+  "credits_per_second": 6.0,
+  "low_res": {
+   "res": "720p",
+   "credits": 48
+  },
+  "high_res": {
+   "res": "4k",
+   "credits": 104
+  },
+  "notes": "Default is also lowest res."
+ },
+ {
+  "id": "seedance_2_5_flash",
+  "name": "Seedance 2.5 Flash",
+  "provider": "Bytedance",
+  "duration_quoted": 8,
+  "resolution": "720p",
+  "credits": 40,
+  "credits_per_second": 5.0,
+  "low_res": {
+   "res": "480p",
+   "credits": 16
+  },
+  "high_res": {
+   "res": "720p",
+   "credits": 40
+  },
+  "notes": ""
+ },
+ {
+  "id": "cinematic_studio_3_0",
+  "name": "Cinema Studio Video 3.0",
+  "provider": "Higgsfield",
+  "duration_quoted": 8,
+  "resolution": "720p",
+  "credits": 40,
+  "credits_per_second": 5.0,
+  "low_res": {
+   "res": "480p",
+   "credits": 28
+  },
+  "high_res": {
+   "res": "4k",
+   "credits": 192
+  },
+  "notes": "No duration in schema; 8 accepted without adjustment. generate_audio defaults false."
+ },
+ {
+  "id": "cinematic_studio_video_3_5",
+  "name": "Cinematic Studio Video 3.5",
+  "provider": "",
+  "duration_quoted": 8,
+  "resolution": "720p",
+  "credits": 40,
+  "credits_per_second": 5.0,
+  "low_res": {
+   "res": "480p",
+   "credits": 28
+  },
+  "high_res": {
+   "res": "1080p",
+   "credits": 104
+  },
+  "notes": "Schema default duration 15s; quoted 8s."
+ },
+ {
+  "id": "reframe",
+  "name": "Reframe",
+  "provider": "",
+  "duration_quoted": 8,
+  "resolution": "720p",
+  "credits": 39.75,
+  "credits_per_second": 4.969,
+  "low_res": {
+   "res": "480p",
+   "credits": 27.75
+  },
+  "high_res": {
+   "res": "1080p",
+   "credits": 99.75
+  },
+  "notes": "Utility; duration = source length; resolution required."
+ },
+ {
+  "id": "draw_to_video",
+  "name": "Draw To Video",
+  "provider": "",
+  "duration_quoted": 8,
+  "resolution": "720p",
+  "credits": 39.5,
+  "credits_per_second": 4.938,
+  "low_res": {
+   "res": "480p",
+   "credits": 27.5
+  },
+  "high_res": {
+   "res": "1080p",
+   "credits": 99.5
+  },
+  "notes": "resolution is required by backend (failed without it)."
+ },
+ {
+  "id": "grok_video_v15",
+  "name": "Grok Video 1.5",
+  "provider": "xAI",
+  "duration_quoted": 8,
+  "resolution": "720p",
+  "credits": 36,
+  "credits_per_second": 4.5,
+  "low_res": {
+   "res": "480p",
+   "credits": 20
+  },
+  "high_res": {
+   "res": "1080p",
+   "credits": 64
+  },
+  "notes": ""
+ },
+ {
+  "id": "seedance_2_0",
+  "name": "Seedance 2.0",
+  "provider": "Bytedance",
+  "duration_quoted": 8,
+  "resolution": "720p",
+  "credits": 36,
+  "credits_per_second": 4.5,
+  "low_res": {
+   "res": "480p",
+   "credits": 24
+  },
+  "high_res": {
+   "res": "4k",
+   "credits": 176
+  },
+  "notes": "Default mode std."
+ },
+ {
+  "id": "veo3_1",
+  "name": "Google Veo 3.1",
+  "provider": "Google",
+  "duration_quoted": 8,
+  "resolution": "basic quality, veo-3-1-fast",
+  "credits": 32,
+  "credits_per_second": 4.0,
+  "low_res": {
+   "res": "basic",
+   "credits": 32
+  },
+  "high_res": {
+   "res": "ultra",
+   "credits": 72
+  },
+  "notes": "Resolution param is 'quality'. variant veo-3-1-preview: basic 80, ultra 120."
+ },
+ {
+  "id": "kling4_0",
+  "name": "Kling 4.0",
+  "provider": "Kling",
+  "duration_quoted": 8,
+  "resolution": "1080p",
+  "credits": 30,
+  "credits_per_second": 3.75,
+  "low_res": {
+   "res": "720p",
+   "credits": 20
+  },
+  "high_res": {
+   "res": "4k",
+   "credits": 72
+  },
+  "notes": "Default duration 10s; quoted 8s."
+ },
+ {
+  "id": "sync_so",
+  "name": "Sync Lipsync 3",
+  "provider": "",
+  "duration_quoted": 8,
+  "resolution": "n/a",
+  "credits": 28.8,
+  "credits_per_second": 3.6,
+  "low_res": null,
+  "high_res": null,
+  "notes": "Sync Lipsync 3; no media given."
+ },
+ {
+  "id": "gemini_omni_flash_1_1",
+  "name": "Gemini Omni Flash 1.1",
+  "provider": "Google",
+  "duration_quoted": 8,
+  "resolution": "720p",
+  "credits": 24,
+  "credits_per_second": 3.0,
+  "low_res": {
+   "res": "360p",
+   "credits": 8
+  },
+  "high_res": {
+   "res": "4k",
+   "credits": 72
+  },
+  "notes": "mode=text-to-video (required)."
+ },
+ {
+  "id": "happy_wan_prime",
+  "name": "Happy Wan Prime",
+  "provider": "Falcon",
+  "duration_quoted": 8,
+  "resolution": "720p",
+  "credits": 24,
+  "credits_per_second": 3.0,
+  "low_res": {
+   "res": "480p",
+   "credits": 12
+  },
+  "high_res": {
+   "res": "1080p",
+   "credits": 52
+  },
+  "notes": ""
+ },
+ {
+  "id": "dubbing",
+  "name": "dubbing",
+  "provider": "",
+  "duration_quoted": 8,
+  "resolution": "n/a",
+  "credits": 24,
+  "credits_per_second": 3.0,
+  "low_res": null,
+  "high_res": null,
+  "notes": "Utility; target_language rejected in cost params; no media given."
+ },
+ {
+  "id": "wan3_0_prime",
+  "name": "Wan 3.0 Prime",
+  "provider": "Wan",
+  "duration_quoted": 8,
+  "resolution": "720p",
+  "credits": 22,
+  "credits_per_second": 2.75,
+  "low_res": {
+   "res": "480p",
+   "credits": 10
+  },
+  "high_res": {
+   "res": "1080p",
+   "credits": 44
+  },
+  "notes": ""
+ },
+ {
+  "id": "magi_2",
+  "name": "MAGI-2",
+  "provider": "Sand AI",
+  "duration_quoted": 8,
+  "resolution": "1080p",
+  "credits": 20,
+  "credits_per_second": 2.5,
+  "low_res": null,
+  "high_res": null,
+  "notes": "Only 1080p offered."
+ },
+ {
+  "id": "minimax_h3_max",
+  "name": "MiniMax H3 Max",
+  "provider": "MiniMax",
+  "duration_quoted": 8,
+  "resolution": "768p",
+  "credits": 20,
+  "credits_per_second": 2.5,
+  "low_res": {
+   "res": "480p",
+   "credits": 12
+  },
+  "high_res": {
+   "res": "768p",
+   "credits": 20
+  },
+  "notes": ""
+ },
+ {
+  "id": "kling2_6",
+  "name": "Kling 2.6 Video",
+  "provider": "Kling",
+  "duration_quoted": 10,
+  "resolution": "default (no res param)",
+  "credits": 20,
+  "credits_per_second": 2.0,
+  "low_res": null,
+  "high_res": null,
+  "notes": "Durations 5/10; quoted 10s. Sound on by default."
+ },
+ {
+  "id": "happy_horse_video",
+  "name": "Happy Horse Video",
+  "provider": "Happy Horse",
+  "duration_quoted": 8,
+  "resolution": "720p",
+  "credits": 20,
+  "credits_per_second": 2.5,
+  "low_res": {
+   "res": "720p",
+   "credits": 20
+  },
+  "high_res": {
+   "res": "1080p",
+   "credits": 36
+  },
+  "notes": ""
+ },
+ {
+  "id": "realtor_studio_video_lite",
+  "name": "Property Studio video",
+  "provider": "Higgsfield",
+  "duration_quoted": 8,
+  "resolution": "1080p",
+  "credits": 20,
+  "credits_per_second": 2.5,
+  "low_res": null,
+  "high_res": null,
+  "notes": "Property Studio lite; only 1080p."
+ },
+ {
+  "id": "cameo",
+  "name": "Higgsfield Isekai",
+  "provider": "Higgsfield",
+  "duration_quoted": 8,
+  "resolution": "n/a",
+  "credits": 20,
+  "credits_per_second": 2.5,
+  "low_res": null,
+  "high_res": null,
+  "notes": "Higgsfield Isekai; no duration param, quoted without preset/slots."
+ },
+ {
+  "id": "gemini_omni_flash_1_2",
+  "name": "Gemini Omni Flash 1.2",
+  "provider": "Google",
+  "duration_quoted": 8,
+  "resolution": "720p",
+  "credits": 18,
+  "credits_per_second": 2.25,
+  "low_res": {
+   "res": "360p",
+   "credits": 6
+  },
+  "high_res": {
+   "res": "4k",
+   "credits": 54
+  },
+  "notes": "mode=text-to-video (required)."
+ },
+ {
+  "id": "cinematic_studio_video",
+  "name": "Cinema Studio Video",
+  "provider": "Higgsfield",
+  "duration_quoted": 10,
+  "resolution": "default (no res param)",
+  "credits": 18,
+  "credits_per_second": 1.8,
+  "low_res": null,
+  "high_res": null,
+  "notes": "Duration adjusted 8 -> 10 (allowed 5/10)."
+ },
+ {
+  "id": "minimax_h3",
+  "name": "MiniMax H3",
+  "provider": "MiniMax",
+  "duration_quoted": 8,
+  "resolution": "2K",
+  "credits": 16,
+  "credits_per_second": 2.0,
+  "low_res": null,
+  "high_res": null,
+  "notes": "Only 2K offered."
+ },
+ {
+  "id": "kling3_0",
+  "name": "Kling v3.0",
+  "provider": "Kling",
+  "duration_quoted": 8,
+  "resolution": "std (mode)",
+  "credits": 16,
+  "credits_per_second": 2.0,
+  "low_res": {
+   "res": "std",
+   "credits": 16
+  },
+  "high_res": {
+   "res": "4k",
+   "credits": 48
+  },
+  "notes": "mode pro = 20. Sound on by default."
+ },
+ {
+  "id": "happy_wan",
+  "name": "Happy Wan",
+  "provider": "Falcon",
+  "duration_quoted": 8,
+  "resolution": "720p",
+  "credits": 16,
+  "credits_per_second": 2.0,
+  "low_res": {
+   "res": "480p",
+   "credits": 8
+  },
+  "high_res": {
+   "res": "1080p",
+   "credits": 32
+  },
+  "notes": ""
+ },
+ {
+  "id": "kling_video_edit",
+  "name": "Kling 3.0 Omni Edit",
+  "provider": "Kling",
+  "duration_quoted": 8,
+  "resolution": "pro (mode)",
+  "credits": 16,
+  "credits_per_second": 2.0,
+  "low_res": null,
+  "high_res": null,
+  "notes": "Edit model; quoted without source video."
+ },
+ {
+  "id": "wan2_6",
+  "name": "Wan 2.6 Video",
+  "provider": "Wan",
+  "duration_quoted": 10,
+  "resolution": "720p (quality)",
+  "credits": 15,
+  "credits_per_second": 1.5,
+  "low_res": {
+   "res": "720p",
+   "credits": 15
+  },
+  "high_res": {
+   "res": "1080p",
+   "credits": 20
+  },
+  "notes": "Durations 5/10/15; quoted 10s. Resolution param is 'quality'."
+ },
+ {
+  "id": "kling3_0_motion_control",
+  "name": "Kling 3.0 Motion Control",
+  "provider": "",
+  "duration_quoted": 8,
+  "resolution": "std (mode)",
+  "credits": 14,
+  "credits_per_second": 1.75,
+  "low_res": null,
+  "high_res": null,
+  "notes": "Quoted without the motion reference video; real price likely depends on source."
+ },
+ {
+  "id": "grok_video",
+  "name": "Grok Video",
+  "provider": "xAI",
+  "duration_quoted": 8,
+  "resolution": "default (no res param)",
+  "credits": 12,
+  "credits_per_second": 1.5,
+  "low_res": null,
+  "high_res": null,
+  "notes": "No resolution parameter."
+ },
+ {
+  "id": "kling3_0_turbo",
+  "name": "Kling 3.0 Turbo",
+  "provider": "Kling",
+  "duration_quoted": 8,
+  "resolution": "720p",
+  "credits": 12,
+  "credits_per_second": 1.5,
+  "low_res": {
+   "res": "720p",
+   "credits": 12
+  },
+  "high_res": {
+   "res": "1080p",
+   "credits": 16
+  },
+  "notes": ""
+ },
+ {
+  "id": "kling_4_0_flash",
+  "name": "Kling 4.0 Flash",
+  "provider": "Kling",
+  "duration_quoted": 8,
+  "resolution": "720p",
+  "credits": 12,
+  "credits_per_second": 1.5,
+  "low_res": null,
+  "high_res": null,
+  "notes": "Only 720p offered."
+ },
+ {
+  "id": "wan2_7",
+  "name": "Wan 2.7",
+  "provider": "Wan",
+  "duration_quoted": 8,
+  "resolution": "720p",
+  "credits": 12,
+  "credits_per_second": 1.5,
+  "low_res": {
+   "res": "720p",
+   "credits": 12
+  },
+  "high_res": {
+   "res": "1080p",
+   "credits": 20
+  },
+  "notes": ""
+ },
+ {
+  "id": "wan3_0",
+  "name": "Wan 3.0",
+  "provider": "Wan",
+  "duration_quoted": 8,
+  "resolution": "720p",
+  "credits": 12,
+  "credits_per_second": 1.5,
+  "low_res": {
+   "res": "480p",
+   "credits": 6
+  },
+  "high_res": {
+   "res": "1080p",
+   "credits": 24
+  },
+  "notes": ""
+ },
+ {
+  "id": "veo3_1_lite",
+  "name": "Google Veo 3.1 Lite",
+  "provider": "Google",
+  "duration_quoted": 8,
+  "resolution": "default (no res param)",
+  "credits": 12,
+  "credits_per_second": 1.5,
+  "low_res": null,
+  "high_res": null,
+  "notes": ""
+ },
+ {
+  "id": "cinematic_studio_video_v2",
+  "name": "Cinema Studio Video",
+  "provider": "Higgsfield",
+  "duration_quoted": 8,
+  "resolution": "std (mode)",
+  "credits": 12,
+  "credits_per_second": 1.5,
+  "low_res": {
+   "res": "std",
+   "credits": 12
+  },
+  "high_res": {
+   "res": "pro",
+   "credits": 16
+  },
+  "notes": ""
+ },
+ {
+  "id": "kling_o3_image_reference",
+  "name": "Kling 3.0 Omni",
+  "provider": "Kling",
+  "duration_quoted": 8,
+  "resolution": "std (mode)",
+  "credits": 10,
+  "credits_per_second": 1.25,
+  "low_res": {
+   "res": "std",
+   "credits": 10
+  },
+  "high_res": {
+   "res": "4k",
+   "credits": 48
+  },
+  "notes": "Quoted without reference image (quote succeeded)."
+ },
+ {
+  "id": "kling_o3_flf",
+  "name": "Kling 3.0 Omni (Frames)",
+  "provider": "Kling",
+  "duration_quoted": 8,
+  "resolution": "std (mode)",
+  "credits": 10,
+  "credits_per_second": 1.25,
+  "low_res": {
+   "res": "std",
+   "credits": 10
+  },
+  "high_res": {
+   "res": "4k",
+   "credits": 48
+  },
+  "notes": "First/last-frame model; quoted without frames (quote succeeded)."
+ },
+ {
+  "id": "grok_video_v15_lite",
+  "name": "Grok Imagine Video 1.5 Lite",
+  "provider": "xAI",
+  "duration_quoted": 8,
+  "resolution": "720p",
+  "credits": 8,
+  "credits_per_second": 1.0,
+  "low_res": {
+   "res": "480p",
+   "credits": 8
+  },
+  "high_res": {
+   "res": "1080p",
+   "credits": 32
+  },
+  "notes": "480p and 720p quoted identically (8)."
+ },
+ {
+  "id": "seedance_2_0_mini",
+  "name": "Seedance 2.0 Mini",
+  "provider": "Bytedance",
+  "duration_quoted": 8,
+  "resolution": "720p",
+  "credits": 8,
+  "credits_per_second": 1.0,
+  "low_res": {
+   "res": "480p",
+   "credits": 4
+  },
+  "high_res": {
+   "res": "720p",
+   "credits": 8
+  },
+  "notes": ""
+ },
+ {
+  "id": "flux_3_video_edit",
+  "name": "FLUX 3 Video Edit",
+  "provider": "Black Forest Labs",
+  "duration_quoted": 8,
+  "resolution": "n/a",
+  "credits": 8,
+  "credits_per_second": 1.0,
+  "low_res": null,
+  "high_res": null,
+  "notes": "Edit model; quoted without source video."
+ },
+ {
+  "id": "minimax_hailuo",
+  "name": "Minimax Hailuo",
+  "provider": "Hailuo",
+  "duration_quoted": 6,
+  "resolution": "768",
+  "credits": 6,
+  "credits_per_second": 1.0,
+  "low_res": null,
+  "high_res": {
+   "res": "1080",
+   "credits": 10
+  },
+  "notes": "Durations 6/10 only; quoted 6s (default). 512 quote returned HTTP 500 twice. Default variant minimax-2.3."
+ },
+ {
+  "id": "bytedance_video_upscale",
+  "name": "Bytedance Video Upscale",
+  "provider": "",
+  "duration_quoted": 8,
+  "resolution": "2k",
+  "credits": 3.2,
+  "credits_per_second": 0.4,
+  "low_res": {
+   "res": "1080p",
+   "credits": 1.6
+  },
+  "high_res": {
+   "res": "4k",
+   "credits": 6.4
+  },
+  "notes": "Utility; quoted without source video."
+ },
+ {
+  "id": "video_upscale",
+  "name": "Video Upscale",
+  "provider": "",
+  "duration_quoted": 8,
+  "resolution": "n/a",
+  "credits": 2,
+  "credits_per_second": 0.25,
+  "low_res": null,
+  "high_res": null,
+  "notes": "Utility; duration = source length; no media given."
+ },
+ {
+  "id": "video_deflicker",
+  "name": "Video Deflicker",
+  "provider": "",
+  "duration_quoted": 8,
+  "resolution": "n/a",
+  "credits": 2,
+  "credits_per_second": 0.25,
+  "low_res": null,
+  "high_res": null,
+  "notes": "Utility; no media given."
+ },
+ {
+  "id": "sam_3_video",
+  "name": "Remove Background",
+  "provider": "",
+  "duration_quoted": 8,
+  "resolution": "n/a",
+  "credits": 1.8,
+  "credits_per_second": 0.225,
+  "low_res": null,
+  "high_res": null,
+  "notes": "Remove Background (SAM 3); no media given."
+ },
+ {
+  "id": "video_background_remover",
+  "name": "Video Background Remover",
+  "provider": "",
+  "duration_quoted": 8,
+  "resolution": "n/a",
+  "credits": 1,
+  "credits_per_second": 0.125,
+  "low_res": null,
+  "high_res": null,
+  "notes": "Utility; no media given - likely a floor, not representative."
+ },
+ {
+  "id": "voice_change",
+  "name": "voice_change",
+  "provider": "",
+  "duration_quoted": 8,
+  "resolution": "n/a",
+  "credits": 1,
+  "credits_per_second": 0.125,
+  "low_res": null,
+  "high_res": null,
+  "notes": "Utility; voice_id rejected in cost params; no media given."
+ },
+ {
+  "id": "hf_mult_motion_control",
+  "name": "Genjutsu",
+  "provider": "Higgsfield",
+  "duration_quoted": null,
+  "resolution": null,
+  "credits": null,
+  "credits_per_second": null,
+  "low_res": null,
+  "high_res": null,
+  "notes": "Genjutsu: requires input media (image + video); quote returned input_check missing_roles [image, video], no price."
+ },
+ {
+  "id": "hf_mult_motion_control_flash",
+  "name": "Genjutsu Lite",
+  "provider": "Higgsfield",
+  "duration_quoted": null,
+  "resolution": null,
+  "credits": null,
+  "credits_per_second": null,
+  "low_res": null,
+  "high_res": null,
+  "notes": "Genjutsu Lite: requires input media (image + video); no price."
+ },
+ {
+  "id": "hf_mult_replace_object",
+  "name": "Genjutsu",
+  "provider": "Higgsfield",
+  "duration_quoted": null,
+  "resolution": null,
+  "credits": null,
+  "credits_per_second": null,
+  "low_res": null,
+  "high_res": null,
+  "notes": "Genjutsu replace: requires input media (image + video); no price."
+ },
+ {
+  "id": "hf_mult_replace_object_flash",
+  "name": "Genjutsu Lite",
+  "provider": "Higgsfield",
+  "duration_quoted": null,
+  "resolution": null,
+  "credits": null,
+  "credits_per_second": null,
+  "low_res": null,
+  "high_res": null,
+  "notes": "Genjutsu Lite replace: requires input media (image + video); no price."
+ },
+ {
+  "id": "intone",
+  "name": "Higgsfield Intone",
+  "provider": "Higgsfield",
+  "duration_quoted": null,
+  "resolution": null,
+  "credits": null,
+  "credits_per_second": null,
+  "low_res": null,
+  "high_res": null,
+  "notes": "requires input media (audio_references); not quotable without upload."
+ },
+ {
+  "id": "ad_multiplier_v2",
+  "name": "Ad Multiplier Recreate",
+  "provider": "Higgsfield",
+  "duration_quoted": null,
+  "resolution": null,
+  "credits": null,
+  "credits_per_second": null,
+  "low_res": null,
+  "high_res": null,
+  "notes": "requires input media (video_references min 1); not quotable without upload."
+ },
+ {
+  "id": "topaz_hyperion_2_5",
+  "name": "Topaz Hyperion 2.5",
+  "provider": "topaz",
+  "duration_quoted": null,
+  "resolution": null,
+  "credits": null,
+  "credits_per_second": null,
+  "low_res": null,
+  "high_res": null,
+  "notes": "requires input media (video_references); not quotable without upload."
+ },
+ {
+  "id": "topaz_video",
+  "name": "Topaz",
+  "provider": "",
+  "duration_quoted": null,
+  "resolution": null,
+  "credits": null,
+  "credits_per_second": null,
+  "low_res": null,
+  "high_res": null,
+  "notes": "backend: job_type 'topaz_video' does not support alpha v2 cost estimation."
+ },
+ {
+  "id": "depth_anything_video",
+  "name": "Depth Anything Video",
+  "provider": "Depth Anything",
+  "duration_quoted": null,
+  "resolution": null,
+  "credits": null,
+  "credits_per_second": null,
+  "low_res": null,
+  "high_res": null,
+  "notes": "requires input media (video; frames_count, frame_rate); not quotable without upload."
+ },
+ {
+  "id": "fps_boost",
+  "name": "FPS Boost",
+  "provider": "",
+  "duration_quoted": null,
+  "resolution": null,
+  "credits": null,
+  "credits_per_second": null,
+  "low_res": null,
+  "high_res": null,
+  "notes": "requires input media (video; width, height, frame_rate); not quotable without upload."
+ },
+ {
+  "id": "videoshop_edit",
+  "name": "Editing Room Edit",
+  "provider": "Higgsfield",
+  "duration_quoted": null,
+  "resolution": null,
+  "credits": null,
+  "credits_per_second": null,
+  "low_res": null,
+  "high_res": null,
+  "notes": "Editing Room: requires medias; duration not accepted; not quotable without upload."
+ },
+ {
+  "id": "videoshop_relight",
+  "name": "Editing Room Relight",
+  "provider": "Higgsfield",
+  "duration_quoted": null,
+  "resolution": null,
+  "credits": null,
+  "credits_per_second": null,
+  "low_res": null,
+  "high_res": null,
+  "notes": "Editing Room: requires medias; not quotable without upload."
+ },
+ {
+  "id": "videoshop_camera_move",
+  "name": "Editing Room Camera Move",
+  "provider": "Higgsfield",
+  "duration_quoted": null,
+  "resolution": null,
+  "credits": null,
+  "credits_per_second": null,
+  "low_res": null,
+  "high_res": null,
+  "notes": "Editing Room: requires medias; not quotable without upload."
+ },
+ {
+  "id": "videoshop_genjutsu",
+  "name": "Editing Room Genjutsu",
+  "provider": "Higgsfield",
+  "duration_quoted": null,
+  "resolution": null,
+  "credits": null,
+  "credits_per_second": null,
+  "low_res": null,
+  "high_res": null,
+  "notes": "Editing Room: requires medias + resolution; not quotable without upload."
+ },
+ {
+  "id": "higgsfield_preset",
+  "name": "Higgsfield Preset",
+  "provider": "Higgsfield",
+  "duration_quoted": null,
+  "resolution": null,
+  "credits": null,
+  "credits_per_second": null,
+  "low_res": null,
+  "high_res": null,
+  "notes": "Cost preflight is not supported for Higgsfield presets."
+ }
+]

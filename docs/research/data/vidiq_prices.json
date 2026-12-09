@@ -1,0 +1,11 @@
+[
+{"name":"Veo 3.1","default_res":"720p","credits":640,"high":["1080p",640],"durations":"4/6/8 s","notes":"Highest-fidelity Veo, audio"},
+{"name":"Seedance 2","default_res":"720p","credits":280,"high":["1080p",720],"durations":"4-15 s","notes":"Subject consistency, up to 9 refs"},
+{"name":"Seedance 2.5","default_res":"720p","credits":360,"high":null,"durations":"4-30 s","notes":"Newest Seedance, 720p only"},
+{"name":"Seedance 2 Fast","default_res":"720p","credits":240,"high":null,"durations":"4-15 s","notes":"720p only"},
+{"name":"Veo 3.1 Fast","default_res":"720p","credits":240,"high":["1080p",240],"durations":"4/6/8 s","notes":""},
+{"name":"MiniMax H3","default_res":"768p","credits":48,"high":["2k",200],"durations":"4-15 s","notes":"vidIQ default model; 2K = 200"},
+{"name":"Gemini Omni Flash","default_res":"720p","credits":160,"high":null,"durations":"3-10 s","notes":"720p only"},
+{"name":"HappyWan","default_res":"720p","credits":112,"high":["1080p",224],"low":["480p",56],"durations":"2-30 s","notes":"Alibaba"},
+{"name":"Veo 3.1 Lite","default_res":"720p","credits":80,"high":["1080p",120],"durations":"4/6/8 s","notes":"Cheapest Veo"}
+]
