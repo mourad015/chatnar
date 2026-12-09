@@ -1,0 +1,4 @@
+# LOG – Ep.6 «الشوّافة»
+- 2026-12-09: project created from the part 3 renderer and kit. Script v1 written and recorded by the user.
+- 2026-12-09: voice 3:01 was too slow for a reel; tightened to 2:27 (×1.18, pauses capped). Aligned to beats.
+- 2026-12-09: new kit (fortune teller, cup and grounds, cat, door, shadow wall, suitor, salon, hand). Storyboard v1 rendered (39 frames).
