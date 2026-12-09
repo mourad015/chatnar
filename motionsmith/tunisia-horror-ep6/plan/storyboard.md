@@ -1,5 +1,6 @@
-# Ep.6 «الشوّافة» — shot list v1 (times follow plan/beats.json; voice tightened to 2:27)
+# Ep.6 «الشوّافة» — shot list v2 (times follow plan/beats.json; voice tightened to 2:27)
 Look: deep blue night, one warm candle, cold rim light, grain (same as the hammam series). Scares: 3.6 s «أهربي», 88.98 s «وراك», 133.0 s «حقّي».
+v2 (user feedback: everything looked like the earlier episodes): only the fortune teller's face is kept. New cast drawn with a new portrait rig (src/cast.js): Yosra (curls, hoops, denim), Ines (hijab, glasses, trench), mum (takrita scarf, floral robe), the aunt (blonde chignon, blue eyeshadow, emerald kaftan). New places (src/places.js): wedding hall, home with jelliz tiles and iron-work window, the medina with moon / minaret / arched passage, the run past the doorways (he stands in each one), her den with things hanging from the ceiling, the «بلاش» gag (phone live vs stamped cup). Match cut: the nailed eye of the khamsa → her white eye. Zaghrouta spelled «ويريريريريي».
 Cuts: a short push-in with blur on every cut (seam.js). Each shot starts on the first word of its script line.
 
 | # | time | VO line | hero frame | camera | becomes |
