@@ -1,1 +1,56 @@
-[]
+[
+ {
+  "file": "assets/music/dont-look_belladonna-strings.mp3",
+  "title": "Don't Look – Belladonna Strings",
+  "source": "Epidemic Sound",
+  "licence": "Epidemic Sound subscription (user's account)"
+ },
+ {
+  "file": "assets/music/come-closer_belladonna-strings.mp3",
+  "title": "Come Closer – Belladonna Strings",
+  "source": "Epidemic Sound",
+  "licence": "Epidemic Sound subscription (user's account)"
+ },
+ {
+  "file": "assets/music/unhinged_eoin-mantell.mp3",
+  "title": "Unhinged – Eoin Mantell",
+  "source": "Epidemic Sound",
+  "licence": "Epidemic Sound subscription (user's account)"
+ },
+ {
+  "file": "assets/sfx/cat-hiss.mp3",
+  "title": "Cat Domestic, Hiss, Angry",
+  "source": "Epidemic Sound",
+  "licence": "Epidemic Sound subscription (user's account)"
+ },
+ {
+  "file": "assets/sfx/coffee-pour.mp3",
+  "title": "Coffee, Pour Into Cup",
+  "source": "Epidemic Sound",
+  "licence": "Epidemic Sound subscription (user's account)"
+ },
+ {
+  "file": "assets/sfx/cup-saucer.mp3",
+  "title": "Cup, Placed On Saucer 02",
+  "source": "Epidemic Sound",
+  "licence": "Epidemic Sound subscription (user's account)"
+ },
+ {
+  "file": "assets/sfx/wedding-cheer.mp3",
+  "title": "Wedding Applause, Cheering",
+  "source": "Epidemic Sound",
+  "licence": "Epidemic Sound subscription (user's account)"
+ },
+ {
+  "file": "assets/sfx/js-evil-impact.mp3",
+  "title": "Jump Scare, Evil Impact",
+  "source": "Epidemic Sound",
+  "licence": "Epidemic Sound subscription (user's account)"
+ },
+ {
+  "file": "assets/sfx/js-distorted.mp3",
+  "title": "Distorted Hit, Jump Scare",
+  "source": "Epidemic Sound",
+  "licence": "Epidemic Sound subscription (user's account)"
+ }
+]
