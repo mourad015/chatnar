@@ -17,7 +17,7 @@ the fortune teller (low, slow, amused).
 تتفكّري العريس اللي جاك من الفنجان؟
 إنتي عطيتو نومرو يسرى.
 جمعة برك… ويسرى تبعثلك:
-«عرسي نهار السبت! وإنتي تقعدي بحذايا في الكوشة!»
+«عرسي نهار السبت! وإنتي تقعدي بحذايا على الكرسي!»
 
 وأمّك تبكي:
 «شفتي؟ في جمعة عرّست…
@@ -28,7 +28,7 @@ the fortune teller (low, slow, amused).
 والعمّة جات تجري:
 «وإنتي؟ وقتاش؟»
 
-العريس في الكوشة.
+العريس قاعد على الكرسي.
 كبّوط أكحل… وما عندوش وجه.
 وحتى حد ما تقلّق.
 خالتها تقول: «باهي… رزين، ما يتكلّمش برشا.»
@@ -47,7 +47,7 @@ the fortune teller (low, slow, amused).
 «قلتلك الحق يخلّصو العريس…
 أما ما قلتلكش شكون يخلّص على العروسة.»
 
-يسرى تناديلك من الكوشة:
+يسرى تناديلك من الكرسي:
 «إيجا تصوّري معانا!»
 تقربي…
 يسرى تتبسّملك…
@@ -68,7 +68,7 @@ the fortune teller (low, slow, amused).
 ## Scare and laugh map (approximate)
 | beat | type |
 |---|---|
-| the faceless groom on the wedding throne, «ما تمشيش للعرس… حتى كان العشاء بلاش» | hook + laugh |
+| the faceless groom on the wedding chair (الكرسي), «ما تمشيش للعرس… حتى كان العشاء بلاش» | hook + laugh |
 | recap, Yosra's wedding in one week, mum crying | recap + laugh |
 | the hall, the mezoued, the aunt again: «وإنتي؟ وقتاش؟» | laugh |
 | nobody minds he has no face; «تبسّم يا عريس!» …and he smiles | laugh that turns creepy |
