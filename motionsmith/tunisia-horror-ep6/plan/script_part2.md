@@ -1,84 +1,79 @@
-# Ep.6 «الشوّافة» part 2 — script v1 (female narrator, second person, recorded by the user)
-Viewers chose 2: you gave Yosra's number to the faceless suitor. Part 2 follows what that costs you.
-Must stand alone: the recap is inside the first 6 seconds, so someone who never saw part 1 still follows.
-Same formula: warning hook, relatable joke (mum: «حتى يسرى سبقتك»), folklore line, two jump scares, a funny 1/2 choice.
-The fortune teller's line «الأولى عليّ… الحق يخلّصو العريس» comes back from Yosra's mouth: «الحق تخلّصو إنتي».
-Choice 2 betrays Ines (she laughed at him in part 1), and the CTA asks viewers to tag their Ines.
+# Ep.6 «الشوّافة» part 2 — script v2 «عرس يسرى» (female narrator, second person, recorded by the user)
+v1 (the phone messages and Yosra possessed, plan/script_part2_v1_phone.md) was rejected. v2 changes the setting and the tone:
+a Tunisian wedding, more comedy, the fortune teller is back on screen.
+Viewers chose 2: you gave Yosra's number to the faceless suitor. One week later, she marries him, and you are invited.
+Stands alone: the recap is in lines 4-5. Relatable for women 18-28: the friend who marries first, mum crying about it,
+the aunt's «وإنتي وقتاش؟», the photographer, the mezoued, the big screen in the hall, being called «غيرانة».
+Callbacks to part 1: «بلاش», the aunt, «الحق يخلّصو العريس».
 
-Voices: narration · Yosra's voice note (whisper, then a laugh that isn't hers) · mum (fast, teasing) ·
-Yosra at the end in a low, flat voice (like the fortune teller).
+Voices: narration · Yosra (excited) · mum (crying, dramatic) · the aunt (teasing) · the photographer (loud) ·
+the fortune teller (low, slow, amused).
 
 --- RECORD THIS (pause at each line break, longer pause at each empty line) ---
-كان صاحبتك تبعثلك فوطو متاع فنجان مقلوب في الثلاثة متاع الليل…
-ما تحلّهاش.
+كان صاحبتك تعرّس براجل ما عندوش وجه…
+ما تمشيش للعرس.
+حتى كان العشاء بلاش.
 
-تتفكّري الراجل اللي ما عندوش وجه؟
-اللي جا يخطبك؟
+تتفكّري العريس اللي جاك من الفنجان؟
 إنتي عطيتو نومرو يسرى.
-وقلتي في قلبك: «يسرى تحب تعرّس… يا ربّي يتهنّاو.»
+جمعة برك… ويسرى تبعثلك:
+«عرسي نهار السبت! وإنتي تقعدي بحذايا في الكوشة!»
 
-الصباح، يسرى بدّلت فوطو البروفايل.
-خاتم في صبعها.
-والكومنتارات: «مبروك يا عروسة!»
-وأمّك: «شفتي؟ حتى يسرى سبقتك!»
+وأمّك تبكي:
+«شفتي؟ في جمعة عرّست…
+وإنتي أربعة وعشرين سنة وما زلتي!»
 
-في الليل… يسرى تبعثلك فوكال.
-توشوش:
-«قاللي ما يحبّش الضوء…
-وما نشوفش وجهو… كان نهار العرس.»
-وفي اللخر تضحك…
-أما موش ضحكتها.
+ليلة العرس.
+القاعة تشعل بالأضواء، المزود يضرب،
+والعمّة جات تجري:
+«وإنتي؟ وقتاش؟»
 
-الثلاثة متاع الليل.
-ميساج من نومرو ما تعرفوش.
-فوطو: فنجان مقلوب… على الطاولة متاع بيتك.
-وتحتها: «يعيشك على النومرو.»
+العريس في الكوشة.
+كبّوط أكحل… وما عندوش وجه.
+وحتى حد ما تقلّق.
+خالتها تقول: «باهي… رزين، ما يتكلّمش برشا.»
+والمصوّر يعيّط: «تبسّم يا عريس!»
+…والعريس يتبسّم.
+ما تعرفيش كيفاش.
 
-تتلفّتي للطاولة…
-الفنجان هوني.
-ومازال سخون.
+تثبّتي في الشاشة الكبيرة متاع القاعة.
+المعازيم يشطحو…
+وفي الشاشة… وجوههم تتفسّخ.
+واحد… بواحد.
 
-تجري لدار يسرى.
-الباب محلول.
-ريحة بخور… وقهوة.
-في الصالون، يسرى قاعدة في الظلمة، بالروبة البيضاء،
-والحنّة في يديها… مازالت تقطّر.
+وفي وسط الشطيح… الشوّافة.
+لابسة قفطان، وتاكل في الحلو.
+تغمزلك وتقول:
+«قلتلك الحق يخلّصو العريس…
+أما ما قلتلكش شكون يخلّص على العروسة.»
 
-تقلّك بصوت موش صوتها:
-«جيتي في وقتك… هو يحب يشكرك.»
-وترفع راسها…
-عينيها بيض.
-ما فيهمش نني.
+يسرى تناديلك من الكوشة:
+«إيجا تصوّري معانا!»
+تقربي…
+يسرى تتبسّملك…
+وفمّها… يتفسّخ.
+تحب تقلّك حاجة… وما تنجّمش.
 
-تتفكّري كلمة جدّتك:
-«العريس اللي يجي من الفنجان…
-ما يجيش وحدو.»
-
-يسرى تمدّلك فنجان:
-«الأولى عليّ يا صاحبتي…
-الحق… تخلّصو إنتي.»
-
-ووراها، على الحيط…
-ظلّ طويل…
-يمدّ يدّو… لكتفك.
+والعريس يمدّلك يدّو.
+وفي كفّو… خاتم ثاني.
 
 قدّامك زوز حلول:
-واحد: تشربي الفنجان… وتعرفي شكون العريس متاعك.
-زوز: تقلّو «إيناس هي اللي ضحكت عليك»… وتعطيه النومرو متاعها.
+واحد: تاخو المايكرو وتقولي للمعازيم الحقيقة… والكل يقولو: «غيرانة!»
+زوز: تلبسي الخاتم… تاكلي الحلو… وتسكتي.
 
 واحد ولّا زوز؟ قوليلي في الكومنتار…
-وتاڨي إيناس متاعك.
+وتاڨي الصاحبة اللي بش تعرّس قبلك.
 --- END ---
 
 ## Scare and laugh map (approximate)
 | beat | type |
 |---|---|
-| upside-down cup photo on a phone at 3:00, «ما تحلّهاش» | hook image |
-| recap: the faceless man, Yosra's number sent | recap (first 6 s) |
-| Yosra's ring on Instagram, «حتى يسرى سبقتك!» | laugh |
-| the voice note, the laugh that isn't hers | creep |
-| «يعيشك على النومرو», the cup is on your table, still warm | SCARE 1 |
-| Yosra in white, henna still dripping, white eyes | SCARE 2 |
-| grandmother's line | folklore |
-| «الحق تخلّصو إنتي», the shadow's hand reaches your shoulder | JUMP SCARE |
-| choice 1 / 2, tag Ines | CTA |
+| the faceless groom on the wedding throne, «ما تمشيش للعرس… حتى كان العشاء بلاش» | hook + laugh |
+| recap, Yosra's wedding in one week, mum crying | recap + laugh |
+| the hall, the mezoued, the aunt again: «وإنتي؟ وقتاش؟» | laugh |
+| nobody minds he has no face; «تبسّم يا عريس!» …and he smiles | laugh that turns creepy |
+| on the big screen the guests' faces are erased one by one | SCARE 1 |
+| the fortune teller in a kaftan eating sweets, her line | laugh + chill |
+| Yosra smiles and her mouth is erased | JUMP SCARE |
+| a second ring in his palm | final chill |
+| choice 1 / 2 («غيرانة!» vs the ring and the sweets), tag the friend who'll marry first | CTA |
