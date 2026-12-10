@@ -1,3 +1,4 @@
 # LOG – Ep.6 part 2 «عرس يسرى»
 - 2026-12-10: project created from part 1. Voice recorded by the user, tightened to 1:43, aligned. New kit for the wedding. Storyboard v1 (32 frames).
 - 2026-12-10: user approved the look with more detail and transitions asked. Added: detailed hall (drapes, tables, mezwed band, varied dancers), photographer's camera view, push into the big screen, better hand, transitions (whip, spin, flash, glitch, push), extra scares (grin flash on the screen, the fortune teller's snap-in, lights dip). Sound built with the user's mezwed and Epidemic Sound. Preview v1 (540p) rendered.
+- 2026-12-10: user notes on the preview done (heroine's face in the eye-roll shot, quieter hits at 0:52, full-figure blood-red kaftan shot). Final v1 rendered on CPU (12 min), muxed, -14.3 LUFS / -1.0 dBFS peak. Contact sheet checked.

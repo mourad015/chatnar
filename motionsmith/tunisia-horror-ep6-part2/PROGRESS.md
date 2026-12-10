@@ -1,5 +1,5 @@
 # PROGRESS – Ep.6 part 2 «عرس يسرى»
-Phase: preview v1 sent (renders/previews/Part2 preview v1.mp4, 540x960, with sound). Waiting for feedback before the 1080p final.
+Phase: FINAL v1 delivered (renders/final/Yosra wedding v1 - 1080p.mp4 and - 720p.mp4), waiting for the user's feedback.
 - Script: ../tunisia-horror-ep6/plan/script_part2.md; as recorded: plan/script_recorded.txt (user's own wording: «خليقة», «اقعدي بايرة», «اوووه عليّا…», «إيكران», «قفطان أحمر دم», «ملا مغيارة»).
 - Voice: assets/vo/vo_raw.wav (2:07) → assets/vo/vo_v1.wav (pauses capped at 0.65 s, tempo ×1.15 → 1:43). Map in cache/vo_map.json.
 - Beats: plan/beats.json. Code: src/wedding2.js (hall, chairs, big screen, phone, dinner, kaftan, palm and ring), src/film_w.js (18 shots), src/data.js, src/overlay.js. Shares cast.js / shawafa.js / places.js with part 1 (copied).
