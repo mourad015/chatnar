@@ -250,7 +250,7 @@
   {
    "t": 47.561,
    "file": "../assets/sfx/tinnitus.mp3",
-   "gain": -34,
+   "gain": -38,
    "align": "start",
    "dur": 2.0,
    "fadein": 0.5,
@@ -259,14 +259,14 @@
   {
    "t": 53.093,
    "file": "../assets/sfx/whoosh-reverse.mp3",
-   "gain": -20,
+   "gain": -26,
    "align": "end",
    "fadeout": 0.05
   },
   {
    "t": 53.113,
    "file": "../assets/sfx/js-evil-impact.mp3",
-   "gain": 3,
+   "gain": -5,
    "align": "start",
    "dur": 3.0,
    "fadeout": 1.2
@@ -274,13 +274,13 @@
   {
    "t": 54.397,
    "file": "../assets/sfx/scream-distorted.mp3",
-   "gain": -8,
+   "gain": -14,
    "align": "start"
   },
   {
    "t": 54.397,
    "file": "../assets/sfx/js-powerful.mp3",
-   "gain": -3,
+   "gain": -9,
    "align": "start",
    "dur": 2.0,
    "fadeout": 0.8
@@ -305,6 +305,21 @@
    "gain": -10,
    "align": "peak",
    "fadeout": 1.2
+  },
+  {
+   "t": 58.991,
+   "file": "../assets/sfx/js-bell.mp3",
+   "gain": -11,
+   "align": "peak",
+   "fadeout": 1.2
+  },
+  {
+   "t": 59.340999999999994,
+   "file": "../assets/sfx/drips.mp3",
+   "gain": -22,
+   "align": "start",
+   "dur": 2.6,
+   "fadeout": 0.5
   },
   {
    "t": 62.355,
