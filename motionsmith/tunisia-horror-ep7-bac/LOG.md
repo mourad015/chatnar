@@ -6,3 +6,4 @@
   cursor moves, battery/wifi in the header, black frames before both scares, new full-frame scare face. Sound built and levelled.
   First full render stalled at 0.3 frames/s on the end card (blur filter on the whole call) -> cached; re-rendered in three parallel parts.
   Final v1 delivered.
+- 2026-12-11: v2 — redrew the fifth-camera shot after the user's note ("this scene is not clear, in the end also"). Sound unchanged.

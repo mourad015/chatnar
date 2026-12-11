@@ -1,5 +1,8 @@
 # PROGRESS – Ep.7 «سهرية الباك» part 1 (screen-life)
-Phase: FINAL v1 delivered (renders/final/Sahriyet el Bac v1 - 1080p.mp4 and - 720p.mp4, 1:37.5). Waiting for the user's notes.
+Phase: FINAL v2 delivered (renders/final/Sahriyet el Bac v2 - 1080p.mp4 and - 720p.mp4, 1:37.5). Waiting for the user's notes.
+- v2: the user said the "camera behind you" shot (hook and ending) was not clear -> `behindYou` in src/bac.js redrawn: lit room,
+  you from behind (brown hair, pink hoodie, white headphones), the girl with a full pale face (cast portrait) at your shoulder, bigger paper.
+  render.js refuses to overwrite an existing output name: render parts under a new name (segA2, segC2).
 - Script: plan/script.md (v1). plan/script_recorded.txt is my transcription of the user's recording (a few Derja words are my reading).
 - Voice: assets/vo/vo_v1.wav (pauses capped 0.6 s, tempo x1.12) -> vo_v1_padded.wav (-18 LUFS, padded to 97.5 s).
 - Picture: src/film_b.js (14 shots + close-ups, cursor moves, black frames, full-frame scare face `scare()` at b(39), 0.46 s),
