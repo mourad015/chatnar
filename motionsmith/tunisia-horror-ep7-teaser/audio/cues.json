@@ -1,5 +1,5 @@
 {
- "duration": 24.8,
+ "duration": 27.0,
  "fps": 30,
  "out": "../renders/audio",
  "voice": "../renders/audio/vo_teaser.wav",
@@ -16,14 +16,14 @@
   },
   {
    "t": 0.08,
-   "file": "../assets/sfx/dark-thud.mp3",
-   "gain": -3,
+   "file": "../assets/sfx/tr-boom-deep.mp3",
+   "gain": -6,
    "align": "start"
   },
   {
    "t": 0.1,
    "file": "../assets/sfx/js-bell.mp3",
-   "gain": -10,
+   "gain": -12,
    "align": "start",
    "dur": 3.2,
    "fadeout": 1.6
@@ -77,8 +77,8 @@
   },
   {
    "t": 7.1,
-   "file": "../assets/sfx/dark-thud.mp3",
-   "gain": -4,
+   "file": "../assets/sfx/tr-boom-deep.mp3",
+   "gain": -7,
    "align": "start"
   },
   {
@@ -114,17 +114,17 @@
   },
   {
    "t": 10.6,
-   "file": "../assets/sfx/dark-thud.mp3",
-   "gain": -3,
+   "file": "../assets/sfx/tr-boom-deep.mp3",
+   "gain": -6,
    "align": "start"
   },
   {
-   "t": 10.62,
-   "file": "../assets/sfx/js-bell.mp3",
-   "gain": -12,
+   "t": 10.6,
+   "file": "../assets/sfx/tr-boom-dark.mp3",
+   "gain": -9,
    "align": "start",
-   "dur": 2.2,
-   "fadeout": 1.0
+   "dur": 2.4,
+   "fadeout": 1.2
   },
   {
    "t": 11.8,
@@ -152,10 +152,10 @@
   },
   {
    "t": 13.8,
-   "file": "../assets/sfx/js-evil-impact.mp3",
-   "gain": -5,
+   "file": "../assets/sfx/js-sudden.mp3",
+   "gain": -3,
    "align": "start",
-   "dur": 0.9,
+   "dur": 0.95,
    "fadeout": 0.5
   },
   {
@@ -230,73 +230,110 @@
   },
   {
    "t": 18.6,
-   "file": "../assets/sfx/js-distorted.mp3",
+   "file": "../assets/sfx/js-suspense.mp3",
    "gain": 2,
    "align": "start",
-   "dur": 1.7,
-   "fadeout": 1.15
+   "skip": 2.72,
+   "dur": 0.95,
+   "fadeout": 0.3
   },
   {
    "t": 18.6,
-   "file": "../assets/sfx/js-evil.mp3",
-   "gain": -4,
+   "file": "../assets/sfx/tr-boom-deep.mp3",
+   "gain": 2,
+   "align": "start",
+   "dur": 0.95,
+   "fadeout": 0.35
+  },
+  {
+   "t": 18.6,
+   "file": "../assets/sfx/demon-screech.mp3",
+   "gain": -5,
+   "align": "start",
+   "dur": 0.5,
+   "fadeout": 0.1
+  },
+  {
+   "t": 18.6,
+   "file": "../assets/sfx/glitch.mp3",
+   "gain": -8,
+   "align": "start",
+   "dur": 0.6,
+   "fadeout": 0.2
+  },
+  {
+   "t": 18.61,
+   "file": "../assets/sfx/monster-scream.mp3",
+   "gain": -1,
+   "align": "start",
+   "dur": 0.85,
+   "fadeout": 0.25
+  },
+  {
+   "t": 19.9,
+   "file": "../assets/sfx/tr-boom-deep.mp3",
+   "gain": -2,
+   "align": "start"
+  },
+  {
+   "t": 19.9,
+   "file": "../assets/sfx/tr-boom-dark.mp3",
+   "gain": -6,
+   "align": "start",
+   "dur": 1.5,
+   "fadeout": 1.0
+  },
+  {
+   "t": 19.92,
+   "file": "../assets/sfx/braam-dark.mp3",
+   "gain": -9,
    "align": "start",
    "dur": 1.3,
    "fadeout": 0.9
   },
   {
-   "t": 18.6,
-   "file": "../assets/sfx/glitch.mp3",
-   "gain": -6,
-   "align": "start",
-   "dur": 0.7,
-   "fadeout": 0.2
-  },
-  {
-   "t": 18.61,
-   "file": "../assets/sfx/scream-distorted.mp3",
-   "gain": -4,
-   "align": "start",
-   "dur": 1.0,
-   "fadeout": 0.5
-  },
-  {
-   "t": 18.72,
-   "file": "../assets/sfx/demon-growl.mp3",
-   "gain": -12,
-   "align": "start",
-   "dur": 0.8,
-   "fadeout": 0.5
-  },
-  {
-   "t": 19.3,
-   "file": "../assets/sfx/dark-thud.mp3",
-   "gain": -3,
-   "align": "start"
-  },
-  {
-   "t": 19.32,
-   "file": "../assets/sfx/js-powerful.mp3",
-   "gain": -7,
-   "align": "start",
-   "dur": 1.6,
-   "fadeout": 1.1
-  },
-  {
-   "t": 19.6,
+   "t": 20.4,
    "file": "../assets/sfx/drone-deep.mp3",
    "gain": -17,
    "align": "start",
    "skip": 40,
-   "dur": 5.2,
-   "fadein": 0.5,
-   "fadeout": 1.6
+   "dur": 6.1,
+   "fadein": 0.6,
+   "fadeout": 0.2
   },
   {
-   "t": 22.2,
-   "file": "../assets/sfx/pops.mp3",
+   "t": 24.9,
+   "file": "../assets/sfx/tr-boom-dark.mp3",
    "gain": -14,
-   "align": "start"
+   "align": "start",
+   "dur": 1.6,
+   "fadeout": 1.0
+  },
+  {
+   "t": 26.3,
+   "file": "../assets/sfx/js-sudden.mp3",
+   "gain": 0,
+   "align": "start",
+   "skip": 3.68,
+   "dur": 0.5,
+   "fadeout": 0.2
+  },
+  {
+   "t": 26.3,
+   "file": "../assets/sfx/demon-screech.mp3",
+   "gain": -6,
+   "align": "start",
+   "skip": 1.25,
+   "dur": 0.3,
+   "fadeout": 0.08
+  },
+  {
+   "t": 26.3,
+   "file": "../assets/sfx/glitch.mp3",
+   "gain": -7,
+   "align": "start",
+   "dur": 0.25,
+   "fadeout": 0.05
   }
  ]
 }
