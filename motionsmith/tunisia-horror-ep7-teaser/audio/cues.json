@@ -1,0 +1,302 @@
+{
+ "duration": 24.8,
+ "fps": 30,
+ "out": "../renders/audio",
+ "voice": "../renders/audio/vo_teaser.wav",
+ "cues": [
+  {
+   "t": 0,
+   "file": "../assets/sfx/drone-deep.mp3",
+   "gain": -13,
+   "align": "start",
+   "skip": 10,
+   "dur": 17.0,
+   "fadein": 0.6,
+   "fadeout": 0.05
+  },
+  {
+   "t": 0.08,
+   "file": "../assets/sfx/dark-thud.mp3",
+   "gain": -3,
+   "align": "start"
+  },
+  {
+   "t": 0.1,
+   "file": "../assets/sfx/js-bell.mp3",
+   "gain": -10,
+   "align": "start",
+   "dur": 3.2,
+   "fadeout": 1.6
+  },
+  {
+   "t": 1.8,
+   "file": "../assets/music/bed1.wav",
+   "gain": -11,
+   "align": "start",
+   "dur": 5.3,
+   "fadein": 0.8,
+   "fadeout": 0.15
+  },
+  {
+   "t": 4.6,
+   "file": "../assets/sfx/pops.mp3",
+   "gain": -11,
+   "align": "start"
+  },
+  {
+   "t": 5.3,
+   "file": "../assets/sfx/pops.mp3",
+   "gain": -11,
+   "align": "start"
+  },
+  {
+   "t": 5.35,
+   "file": "../assets/sfx/crying.mp3",
+   "gain": -11,
+   "align": "start",
+   "skip": 1,
+   "dur": 0.65,
+   "fadein": 0.05,
+   "fadeout": 0.15
+  },
+  {
+   "t": 6.0,
+   "file": "../assets/sfx/pops.mp3",
+   "gain": -11,
+   "align": "start"
+  },
+  {
+   "t": 6.05,
+   "file": "../assets/sfx/snore.mp3",
+   "gain": -3,
+   "align": "start",
+   "skip": 11.3,
+   "dur": 1.05,
+   "fadein": 0.05,
+   "fadeout": 0.05
+  },
+  {
+   "t": 7.1,
+   "file": "../assets/sfx/dark-thud.mp3",
+   "gain": -4,
+   "align": "start"
+  },
+  {
+   "t": 8.3,
+   "file": "../assets/music/bed2.wav",
+   "gain": -12,
+   "align": "start",
+   "dur": 2.3,
+   "fadein": 0.3,
+   "fadeout": 0.1
+  },
+  {
+   "t": 8.49,
+   "file": "../assets/sfx/join-chime.mp3",
+   "gain": -9,
+   "align": "start"
+  },
+  {
+   "t": 8.62,
+   "file": "../assets/sfx/glitch.mp3",
+   "gain": -12,
+   "align": "start",
+   "dur": 0.8,
+   "fadeout": 0.3
+  },
+  {
+   "t": 9.68,
+   "file": "../assets/sfx/riser-strings.mp3",
+   "gain": -10,
+   "align": "start",
+   "fadein": 2.5,
+   "fadeout": 0.03
+  },
+  {
+   "t": 10.6,
+   "file": "../assets/sfx/dark-thud.mp3",
+   "gain": -3,
+   "align": "start"
+  },
+  {
+   "t": 10.62,
+   "file": "../assets/sfx/js-bell.mp3",
+   "gain": -12,
+   "align": "start",
+   "dur": 2.2,
+   "fadeout": 1.0
+  },
+  {
+   "t": 11.8,
+   "file": "../assets/sfx/dark-thud.mp3",
+   "gain": -11,
+   "align": "start"
+  },
+  {
+   "t": 11.83,
+   "file": "../assets/sfx/msg-tone.mp3",
+   "gain": -11,
+   "align": "start"
+  },
+  {
+   "t": 12.9,
+   "file": "../assets/sfx/dark-thud.mp3",
+   "gain": -10,
+   "align": "start"
+  },
+  {
+   "t": 13.15,
+   "file": "../assets/sfx/pops.mp3",
+   "gain": -9,
+   "align": "start"
+  },
+  {
+   "t": 13.8,
+   "file": "../assets/sfx/js-evil-impact.mp3",
+   "gain": -5,
+   "align": "start",
+   "dur": 0.9,
+   "fadeout": 0.5
+  },
+  {
+   "t": 13.8,
+   "file": "../assets/sfx/glitch.mp3",
+   "gain": -7,
+   "align": "start",
+   "dur": 0.7,
+   "fadeout": 0.2
+  },
+  {
+   "t": 14.5,
+   "file": "../assets/sfx/dark-thud.mp3",
+   "gain": -9,
+   "align": "start"
+  },
+  {
+   "t": 15.05,
+   "file": "../assets/sfx/dark-thud.mp3",
+   "gain": -9,
+   "align": "start"
+  },
+  {
+   "t": 15.08,
+   "file": "../assets/sfx/phone-vibrate.mp3",
+   "gain": -11,
+   "align": "start",
+   "skip": 0.2,
+   "dur": 0.45,
+   "fadeout": 0.05
+  },
+  {
+   "t": 15.55,
+   "file": "../assets/sfx/dark-thud.mp3",
+   "gain": -8,
+   "align": "start"
+  },
+  {
+   "t": 16.0,
+   "file": "../assets/sfx/dark-thud.mp3",
+   "gain": -7,
+   "align": "start"
+  },
+  {
+   "t": 16.4,
+   "file": "../assets/sfx/dark-thud.mp3",
+   "gain": -6,
+   "align": "start"
+  },
+  {
+   "t": 16.7,
+   "file": "../assets/sfx/dark-thud.mp3",
+   "gain": -5,
+   "align": "start"
+  },
+  {
+   "t": 16.7,
+   "file": "../assets/sfx/glitch.mp3",
+   "gain": -9,
+   "align": "start",
+   "dur": 0.3,
+   "fadeout": 0.05
+  },
+  {
+   "t": 17.02,
+   "file": "../assets/sfx/tinnitus.mp3",
+   "gain": -30,
+   "align": "start",
+   "dur": 1.5,
+   "fadein": 0.2,
+   "fadeout": 0.2
+  },
+  {
+   "t": 18.6,
+   "file": "../assets/sfx/js-distorted.mp3",
+   "gain": 2,
+   "align": "start",
+   "dur": 1.7,
+   "fadeout": 1.15
+  },
+  {
+   "t": 18.6,
+   "file": "../assets/sfx/js-evil.mp3",
+   "gain": -4,
+   "align": "start",
+   "dur": 1.3,
+   "fadeout": 0.9
+  },
+  {
+   "t": 18.6,
+   "file": "../assets/sfx/glitch.mp3",
+   "gain": -6,
+   "align": "start",
+   "dur": 0.7,
+   "fadeout": 0.2
+  },
+  {
+   "t": 18.61,
+   "file": "../assets/sfx/scream-distorted.mp3",
+   "gain": -4,
+   "align": "start",
+   "dur": 1.0,
+   "fadeout": 0.5
+  },
+  {
+   "t": 18.72,
+   "file": "../assets/sfx/demon-growl.mp3",
+   "gain": -12,
+   "align": "start",
+   "dur": 0.8,
+   "fadeout": 0.5
+  },
+  {
+   "t": 19.3,
+   "file": "../assets/sfx/dark-thud.mp3",
+   "gain": -3,
+   "align": "start"
+  },
+  {
+   "t": 19.32,
+   "file": "../assets/sfx/js-powerful.mp3",
+   "gain": -7,
+   "align": "start",
+   "dur": 1.6,
+   "fadeout": 1.1
+  },
+  {
+   "t": 19.6,
+   "file": "../assets/sfx/drone-deep.mp3",
+   "gain": -17,
+   "align": "start",
+   "skip": 40,
+   "dur": 5.2,
+   "fadein": 0.5,
+   "fadeout": 1.6
+  },
+  {
+   "t": 22.2,
+   "file": "../assets/sfx/pops.mp3",
+   "gain": -14,
+   "align": "start"
+  }
+ ]
+}
