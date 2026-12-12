@@ -1,5 +1,5 @@
-# Ep.7 «سهرية الباك» — part 2 «نهار الباك» (script v1, for ElevenLabs Eleven v4 with audio tags)
-Target: about 90–95 s after tightening · 185 spoken words (tags excluded) · estimate only.
+# Ep.7 «سهرية الباك» — part 2 «نهار الباك» (script v2, for ElevenLabs Eleven v4 with audio tags)
+Target: about 90–95 s after tightening · 189 spoken words (tags excluded) · estimate only.
 Works whichever choice won in part 1 (the paper is the same either way).
 
 --- PASTE INTO ELEVENLABS ---
@@ -21,15 +21,16 @@ Works whichever choice won in part 1 (the paper is the same either way).
 [slower, uneasy] أما ضياء… لابس التريكو متاعك.
 
 بلاصة إيناس… فارغة.
-[whispers] أما في ورقة الحضور… إيناس مصحّحة.
+[whispers] أما في ورقة الحضور… إيناس صحّحت.
 بستيلو أحمر.
 
 المراقبة تفرّق في الأوراق.
 تقلبي ورقتك…
 [stunned] نفس السوجي. كلمة بكلمة.
-[sarcastic] أول مرة في حياتك تعرفي الأجوبة… وتخافي.
+[uneasy] والغريب… الأجوبة تعرفهم الكل.
+[whispers] حتى اللي عمرك ما قريتهم.
 
-[uneasy] ترفعي راسك.
+ترفعي راسك.
 المراقبة ما ترمشش.
 وفي عينيها… ضو أخضر صغير.
 [whispers] كيما متاع الكاميرا.
@@ -65,7 +66,7 @@ Hook variant B:
 | Rahma's 14 highlighters; Diaa yawning, relaxed | laugh |
 | Diaa is wearing your sweater | creep (callback) |
 | Ines's seat empty, but she signed, in red pen | creep |
-| first time you know the answers… and you're scared | laugh |
+| you know every answer… even the ones you never studied | creep (works for choice 1 and 2) |
 | the proctor never blinks; a small green light in her eyes | SCARE 1 |
 | a pen writing at the empty seat → Ines sitting with the frozen face | JUMP SCARE |
 | «مازالك ما خلّصتيش» + the blank sheet: write the name of who pays | chill |
