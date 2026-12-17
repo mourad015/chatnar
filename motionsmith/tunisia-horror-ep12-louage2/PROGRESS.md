@@ -1,0 +1,14 @@
+# PROGRESS – Ep.12 «أمّ السفساري» (اللواج 2, the last part)
+
+Phase: FINAL v1. The user asked for the same characters as louage part 1 with richer drawings and scenes, Tunisian identity, depth, and above all the 2-second rule with strong transitions; final without approval steps.
+
+- Voice: `assets/vo/vo_raw.wav` (2:40) → `vo_v1.wav` (silences capped 0.4 s, tempo ×1.25 → 1:49) → `vo_v2.wav` (0.9 s of silence inserted before «الأبيض يرمش», the jump). Script as recorded: `plan/script_recorded.txt` (47 lines), timings in `plan/beats.json`.
+- Cast kept from part 1: you (long dark hair, rose jumper), the driver (grey cap, moustache, cigarette), khalti (navy hijab, purple jebba), the boy, the woman in the white safsari. Added from earlier episodes: mum (red takrita scarf), the henna woman, your friend.
+- New drawings, `src/l2a.js` (places): Bab Alioua at night (hangar, blue bilingual sign, red and white kerb, kiosk, flag, sodium lamps), a yellow Tunis taxi with a chéchia driver, the alley home (white walls, blue / green / ochre studded doors, bellied grilles, a blue box window, bougainvillea, washing, lantern, cat, minaret), the stairs with star tiles and wet prints, your blue door with the khamsa knocker, the hall, mum's salon (mergoum cushions, Nabeul plates, tea with pine nuts).
+- `src/l2b.js` (close shots): her bare feet on the cobbles, your trainers and the bag of olives, the single print on a tile, khalti's hand with henna and bangles, the lock and the key ring, the two «ماما» calls, the peephole from both sides (the white is her eye: it blinks, then the iris rolls down), her fist at your door, 1998 in sepia, the map (300 km), both choices.
+- `src/film_l2.js`: 92 shots in 111.4 s, longest 2.75 s, average 1.2 s. Every cut is a designed transition: whip pans in four directions, zoom-through, white flash, red flash, a white cloth wipe (the safsari), fog, glitch on the phone, dip to black, spin, slam, an iris for the peephole. Per-shot camera moves; a grade per place (night, sodium, bulb, hall, phone, warm, memory).
+- Checks: two full scans at 2 frames per second reviewed on contact sheets. Fixed after the first: her face too large and too dark, Arabic labels broken in the pill font, the title cut off, the "empty seat" shot still showing feet, the phone covering mum's face, a dull pan over the salon (now three gossiping neighbours), the map and chat framings.
+- Sound: `audio/build_cues.py` → `audio/cues.json` (209 cues): air per place, a swish on every transition, footsteps that stop and start with yours, two ringtones, knocks, near silence before the jump. New from Epidemic Sound: two swishes, key in a lock, incoming call, eerie wind. Mix −14.2 LUFS, peak −1.4 dBFS. Not listened to: balanced by measurement only.
+- Files (cloud container only): `renders/final/Louage 2 v1 - 1080p.mp4`, `- 720p.mp4`.
+
+Next step: the user's notes.
