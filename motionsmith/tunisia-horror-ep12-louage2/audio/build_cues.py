@@ -28,7 +28,6 @@ for s in SH[1:]:
     elif tr=='dip': cue(t-0.1,'dark-thud.mp3',-17)
     elif tr=='slam': cue(t-0.03,'tr-boom-dark.mp3',-13)
     elif tr=='iris': cue(t-0.25,'riser-metallic.mp3',-20)
-    elif tr=='cut': cue(t,'pops.mp3',-24)
 # --- the story
 cue(0.02,'tr-boom-deep.mp3',-11); cue(0.05,'js-bell.mp3',-14,dur=3.0,fadeout=1.4); cue(0.3,'steps-stone.mp3',-20,dur=1.4,fadeout=0.2)
 cue(wt(0,6),'steps-wet-tiles.mp3',-14,dur=1.6,fadeout=0.2); cue(b(1),'heartbeat.mp3',-14); cue(b(2),'ghost-whispers.mp3',-16,dur=1.5,fadeout=0.3)
@@ -60,6 +59,7 @@ cue(b(42),'ding.mp3',-18); cue(b(42)+0.2,'barefoot-run.mp3',-17,dur=1.5,fadeout=
 cue(b(43),'js-bell.mp3',-14,dur=1.6,fadeout=0.8); cue(wt(43,3),'msg-tone.mp3',-18); cue(wt(44,5)+0.1,'msg-tone.mp3',-17); cue(wt(44,8),'msg-tone.mp3',-17); cue(wt(44,9),'msg-tone.mp3',-17); cue(wt(44,9)+0.3,'snore.mp3',-20,dur=0.9,fadeout=0.2)
 cue(b(45),'van-engine.mp3',-18,skip=12,dur=1.8,fadein=0.2,fadeout=0.8); cue(wt(46,2),'door-knock.mp3',-9); cue(wt(46,6),'riser-strings.mp3',-18)
 tb=e(46)+0.25; cue(tb,'flesh-tear.mp3',-15,dur=0.4,fadeout=0.1); cue(tb+0.26,'js-evil-impact.mp3',-9); cue(tb+0.26,'tr-boom-deep.mp3',-8)
+for c in C: c['gain']-= (4 if ('scream' in c['file'] or 'js-evil' in c['file'] or 'tr-boom-deep' in c['file']) else 6)  # v2: the user asked for quieter effects
 C.sort(key=lambda c:c['t'])
 json.dump(dict(duration=111.4,fps=30,out='../renders/audio',voice='../assets/vo/vo_v2_padded.wav',cues=C),open('cues.json','w'),ensure_ascii=False,indent=0)
 print(len(C),'cues')
