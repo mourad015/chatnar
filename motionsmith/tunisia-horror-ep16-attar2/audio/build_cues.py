@@ -57,7 +57,7 @@ cue(J2,'es-hit-loud.mp3',-7,dur=2.0,fadeout=0.8); cue(J2,'es-bone-crack.mp3',-15
 cue(wt(36,1),'ding.mp3',-21); cue(b(37),'ding.mp3',-21); cue(b(38),'ding.mp3',-21); cue(wt(38,4),'es-lighter.mp3',-10); cue(wt(38,6),'es-fire.mp3',-18,dur=2.0,fadein=0.2,fadeout=0.4)
 cue(wt(38,9),'es-crowd-walla.mp3',-26,dur=2.0,fadein=0.3,fadeout=0.5); cue(e(40)+0.3,'es-hit-scary.mp3',-14,dur=1.6,fadeout=0.8)
 import os
-EXTRA=float(os.environ.get('EXTRA','5'))
+EXTRA=float(os.environ.get('EXTRA','8'))
 for c in C:
     if '/music/' not in c['file'] and any(j-0.1<=c['t']<=j+0.3 for j in [FL,J1,J0,J2]): c['gain']-=EXTRA  # keep the scare word audible over its hit
 for c in C:  # QA pass 2

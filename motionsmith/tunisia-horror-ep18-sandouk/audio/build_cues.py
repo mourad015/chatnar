@@ -64,13 +64,14 @@ cue(wt(38,5),'wind-eerie.mp3',-26,dur=2.4,fadein=0.3,fadeout=0.6); cue(wt(39,1),
 cue(wt(40,1),'wedding-cheer.mp3',-23,dur=1.8,fadein=0.1,fadeout=0.6); cue(wt(40,6),'pops.mp3',-18)
 cue(e(42)+0.3,'es-hit-scary.mp3',-14,dur=1.6,fadeout=0.8)
 import os
-EXTRA=float(os.environ.get('EXTRA','5'))
+EXTRA=float(os.environ.get('EXTRA','8'))
 for c in C:
     if '/music/' not in c['file'] and any(j-0.1<=c['t']<=j+0.3 for j in [FL,J0,JL,J1,J2]): c['gain']-=EXTRA  # keep the scare word audible over its hit
 for c in C:  # QA pass 2
     f=c['file']
     if 'es-hit-loud' in f and abs(c['t']-FL)<0.1: c['gain']-=3; c['dur']=0.6; c['fadeout']=0.3
     if 'es-hit-scary' in f and abs(c['t']-wt(17,3))<0.1: c['gain']-=4
+    if abs(c['t']-J2)<0.1 and ('es-hit-loud' in f or 'scream' in f or 'bone' in f): c['gain']-=3; c['dur']=min(c.get('dur') or 9,1.0); c['fadeout']=0.5
 if len(sys.argv)>1: C=[c for c in C if '/music/' in c['file'] or 'drone' in c['file']]
 C.sort(key=lambda c:c['t'])
 d=dict(duration=D,fps=30,out='../renders/audio' if len(sys.argv)<2 else '../cache/mus',cues=C)
