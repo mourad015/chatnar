@@ -60,6 +60,11 @@ import os
 EXTRA=float(os.environ.get('EXTRA','5'))
 for c in C:
     if '/music/' not in c['file'] and any(j-0.1<=c['t']<=j+0.3 for j in [FL,J1,J0,J2]): c['gain']-=EXTRA  # keep the scare word audible over its hit
+for c in C:  # QA pass 2
+    f=c['file']
+    if 'es-hit-loud' in f and abs(c['t']-FL)<0.1: c['gain']-=4; c['dur']=0.6; c['fadeout']=0.3
+    if 'es-hit-loud' in f and (abs(c['t']-J1)<0.1 or abs(c['t']-J2)<0.1): c['gain']-=3
+    if 'tr-boom-deep' in f and abs(c['t']-FL)<0.1: c['gain']-=5
 if len(sys.argv)>1: C=[c for c in C if '/music/' in c['file'] or 'drone' in c['file']]
 C.sort(key=lambda c:c['t'])
 d=dict(duration=D,fps=30,out='../renders/audio' if len(sys.argv)<2 else '../cache/mus',cues=C)

@@ -33,10 +33,10 @@
 {
 "t": 2.21,
 "file": "../assets/sfx/es-hit-loud.mp3",
-"gain": -14.0,
+"gain": -18.0,
 "align": "start",
-"dur": 0.9,
-"fadeout": 0.4
+"dur": 0.6,
+"fadeout": 0.3
 },
 {
 "t": 2.23,
@@ -49,7 +49,7 @@
 {
 "t": 2.23,
 "file": "../assets/sfx/tr-boom-deep.mp3",
-"gain": -21.0,
+"gain": -26.0,
 "align": "start"
 },
 {
@@ -273,7 +273,7 @@
 {
 "t": 45.926,
 "file": "../assets/sfx/es-hit-loud.mp3",
-"gain": -13.0,
+"gain": -16.0,
 "align": "start",
 "dur": 1.6,
 "fadeout": 0.6
@@ -580,7 +580,7 @@
 {
 "t": 123.409,
 "file": "../assets/sfx/es-hit-loud.mp3",
-"gain": -12.0,
+"gain": -15.0,
 "align": "start",
 "dur": 2.0,
 "fadeout": 0.8
