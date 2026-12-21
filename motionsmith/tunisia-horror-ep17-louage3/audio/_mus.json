@@ -1,0 +1,87 @@
+{
+"duration": 152.684,
+"fps": 30,
+"out": "../cache/mus",
+"cues": [
+{
+"t": 0,
+"file": "../assets/music/es-miasma.mp3",
+"gain": -20,
+"align": "start",
+"skip": 120,
+"dur": 8.55,
+"fadein": 0.3,
+"fadeout": 0.4
+},
+{
+"t": 8.65,
+"file": "../assets/music/es-spiral.mp3",
+"gain": -9.5,
+"align": "start",
+"skip": 15,
+"dur": 11.63,
+"fadein": 0.5,
+"fadeout": 0.8
+},
+{
+"t": 20.28,
+"file": "../assets/music/es-i-cant-see.mp3",
+"gain": -6,
+"align": "start",
+"skip": 0,
+"dur": 30.564,
+"fadein": 1.0,
+"fadeout": 0.6
+},
+{
+"t": 50.844,
+"file": "../assets/music/es-miasma.mp3",
+"gain": -16,
+"align": "start",
+"skip": 30,
+"dur": 25.16599999999999,
+"fadein": 0.8,
+"fadeout": 0.08
+},
+{
+"t": 50.844,
+"file": "../assets/sfx/drone-deep.mp3",
+"gain": -27,
+"align": "start",
+"skip": 20,
+"dur": 25.16599999999999,
+"fadein": 1.5,
+"fadeout": 0.08
+},
+{
+"t": 77.436,
+"file": "../assets/music/es-sleep-forever.mp3",
+"gain": -23,
+"align": "start",
+"skip": 40,
+"dur": 24.633999999999986,
+"fadein": 1.2,
+"fadeout": 1.0
+},
+{
+"t": 102.07,
+"file": "../assets/music/es-i-cant-see.mp3",
+"gain": -8,
+"align": "start",
+"skip": 95,
+"dur": 18.795,
+"fadein": 0.8,
+"fadeout": 0.12
+},
+{
+"t": 122.765,
+"file": "../assets/music/es-sleep-forever.mp3",
+"gain": -19,
+"align": "start",
+"skip": 10,
+"dur": 29.918999999999997,
+"fadein": 1.5,
+"fadeout": 1.8
+}
+]
+}

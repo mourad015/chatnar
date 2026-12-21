@@ -1,0 +1,107 @@
+{
+"duration": 160.22,
+"fps": 30,
+"out": "../cache/mus",
+"cues": [
+{
+"t": 0,
+"file": "../assets/music/es-miasma.mp3",
+"gain": -20,
+"align": "start",
+"skip": 120,
+"dur": 7.981,
+"fadein": 0.3,
+"fadeout": 0.4
+},
+{
+"t": 8.081,
+"file": "../assets/music/es-spiral.mp3",
+"gain": -15,
+"align": "start",
+"skip": 15,
+"dur": 21.046,
+"fadein": 0.5,
+"fadeout": 0.8
+},
+{
+"t": 29.127,
+"file": "../assets/music/es-i-cant-see.mp3",
+"gain": -1,
+"align": "start",
+"skip": 0,
+"dur": 10.209000000000007,
+"fadein": 1.0,
+"fadeout": 0.12
+},
+{
+"t": 40.576,
+"file": "../assets/music/es-miasma.mp3",
+"gain": -15,
+"align": "start",
+"skip": 30,
+"dur": 24.871999999999993,
+"fadein": 0.8,
+"fadeout": 0.3
+},
+{
+"t": 40.576,
+"file": "../assets/sfx/drone-deep.mp3",
+"gain": -27,
+"align": "start",
+"skip": 20,
+"dur": 24.871999999999993,
+"fadein": 1.5,
+"fadeout": 0.3
+},
+{
+"t": 66.248,
+"file": "../assets/music/es-i-cant-see.mp3",
+"gain": -9,
+"align": "start",
+"skip": 95,
+"dur": 9.263,
+"fadein": 0.8,
+"fadeout": 0.12
+},
+{
+"t": 77.364,
+"file": "../assets/music/es-sleep-forever.mp3",
+"gain": -23,
+"align": "start",
+"skip": 40,
+"dur": 24.75,
+"fadein": 1.2,
+"fadeout": 1.0
+},
+{
+"t": 102.114,
+"file": "../assets/music/es-miasma.mp3",
+"gain": -14,
+"align": "start",
+"skip": 60,
+"dur": 9.888999999999996,
+"fadein": 0.8,
+"fadeout": 0.12
+},
+{
+"t": 113.803,
+"file": "../assets/music/es-i-cant-see.mp3",
+"gain": -22,
+"align": "start",
+"skip": 140,
+"dur": 10.96499999999999,
+"fadein": 0.8,
+"fadeout": 0.6
+},
+{
+"t": 124.768,
+"file": "../assets/music/es-sleep-forever.mp3",
+"gain": -19,
+"align": "start",
+"skip": 10,
+"dur": 35.452,
+"fadein": 1.5,
+"fadeout": 1.8
+}
+]
+}
