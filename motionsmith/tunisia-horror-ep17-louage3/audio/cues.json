@@ -179,7 +179,7 @@
 "fadeout": 0.3
 },
 {
-"t": 34.763,
+"t": 35.06,
 "file": "../assets/sfx/swish-bright.mp3",
 "gain": -26,
 "align": "start"
@@ -490,7 +490,7 @@
 "align": "start"
 },
 {
-"t": 131.93,
+"t": 132.3,
 "file": "../assets/sfx/ding.mp3",
 "gain": -21,
 "align": "start"
@@ -518,12 +518,6 @@
 "dur": 1.6,
 "fadein": 0.3,
 "fadeout": 0.4
-},
-{
-"t": 143.026,
-"file": "../assets/sfx/dark-thud.mp3",
-"gain": -25,
-"align": "start"
 },
 {
 "t": 149.969,

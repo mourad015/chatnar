@@ -33,10 +33,10 @@
 {
 "t": 2.649,
 "file": "../assets/sfx/es-hit-loud.mp3",
-"gain": -14.0,
+"gain": -17.0,
 "align": "start",
-"dur": 0.9,
-"fadeout": 0.4
+"dur": 0.6,
+"fadeout": 0.3
 },
 {
 "t": 2.669,
@@ -344,7 +344,7 @@
 {
 "t": 58.825,
 "file": "../assets/sfx/es-hit-scary.mp3",
-"gain": -15,
+"gain": -19,
 "align": "start",
 "dur": 1.2,
 "fadeout": 0.5
