@@ -29,7 +29,7 @@ for s in SH[1:]:
     elif tr=='slam': cue(t-0.03,'tr-boom-dark.mp3',-20)
 # ---- the hook
 cue(0.0,'es-hit-scary.mp3',-16,dur=1.4,fadeout=0.6); cue(0.6,'es-chest-creak.mp3',-18,dur=FL-0.6,fadein=0.2,fadeout=0.1)
-cue(FL-0.02,'es-hit-loud.mp3',-3,dur=0.9,fadeout=0.4); cue(FL,'es-whisper-f.mp3',-18,dur=0.6,fadeout=0.2); cue(FL,'tr-boom-deep.mp3',-13)
+cue(FL-0.02,'es-hit-loud.mp3',-9,dur=0.9,fadeout=0.4); cue(FL,'es-whisper-f.mp3',-18,dur=0.6,fadeout=0.2); cue(FL,'tr-boom-deep.mp3',-16)
 cue(FL+0.2,'door-slam.mp3',-15,dur=1.0,fadeout=0.4); cue(b(1)+0.3,'coins-drop.mp3',-22,dur=1.2,fadeout=0.4); cue(b(2),'es-whisper-swell.mp3',-26,dur=1.2,fadeout=0.3)
 # ---- the post, your brain
 cue(b(3),'msg-tone.mp3',-18); cue(wt(4,6),'es-bells-small.mp3',-22,dur=1.2,fadeout=0.4); cue(wt(4,8),'pops.mp3',-19); cue(wt(4,12),'wind-eerie.mp3',-28,dur=1.6,fadein=0.3,fadeout=0.5)
@@ -37,7 +37,7 @@ cue(b(7),'record-scratch.mp3',-19); cue(wt(7,1),'pen-scribble.mp3',-23,dur=e(7)-
 # ---- 11 pm, the medina
 cue(b(8),'clock-tick.mp3',-24,dur=2.0,fadeout=0.3); cue(b(8),'wind-eerie.mp3',-27,dur=b(10)-b(8),fadein=0.5,fadeout=0.5); cue(wt(8,3),'steps-stone.mp3',-22,dur=1.6,fadeout=0.3)
 cue(b(9)-0.1,'es-knock-wood.mp3',-18,dur=1.2,fadeout=0.3); cue(wt(9,1),'door-creak.mp3',-16,dur=1.6,fadeout=0.4)
-cue(J0,'es-hit-scary.mp3',-9,dur=1.4,fadeout=0.5); cue(J0,'tr-boom-deep.mp3',-14); cue(J0+0.1,'es-whisper-swell.mp3',-22,dur=1.2,fadeout=0.4)
+cue(J0,'es-hit-scary.mp3',-9,dur=1.4,fadeout=0.5); cue(J0,'tr-boom-deep.mp3',-17); cue(J0+0.1,'es-whisper-swell.mp3',-22,dur=1.2,fadeout=0.4)
 # ---- the chest, the anklet
 cue(wt(13,2),'key-lock.mp3',-15); cue(b(14),'es-chest-creak.mp3',-14,dur=2.0,fadeout=0.5); cue(b(15),'es-whisper-swell.mp3',-26,dur=1.4,fadeout=0.3)
 cue(wt(15,2),'es-fire.mp3',-17,dur=e(15)-wt(15,2)+0.6,fadein=0.1,fadeout=0.4)
@@ -50,19 +50,23 @@ t=b(21)
 while t<e(21)+0.8: cue(t,'es-bells-small.mp3',-21,dur=0.5,fadeout=0.15); t+=0.62
 cue(b(21),'steps-stone.mp3',-27,dur=e(21)-b(21)+0.8,fadeout=0.3); cue(b(22),'heartbeat.mp3',-22,dur=J1-b(22),fadein=0.3,fadeout=0.05)
 cue(wt(23,2),'es-bells-small.mp3',-17,dur=0.5,fadeout=0.15); cue(wt(23,3),'es-bells-small.mp3',-14,dur=0.5,fadeout=0.15)
-cue(J1,'es-hit-loud.mp3',-2,dur=1.6,fadeout=0.6); cue(J1+0.02,'js-evil-impact.mp3',-11); cue(J1,'es-bells-small.mp3',-10,dur=0.8,fadeout=0.3)
+cue(J1,'es-hit-loud.mp3',-8,dur=1.6,fadeout=0.6); cue(J1+0.02,'js-evil-impact.mp3',-15); cue(J1,'es-bells-small.mp3',-10,dur=0.8,fadeout=0.3)
 # ---- morning, mum
 cue(wt(24,1),'whoosh-reverse.mp3',-24); cue(b(26),'msg-tone.mp3',-18); cue(b(27),'ringtone.mp3',-21,dur=1.6,fadeout=0.4)
 cue(wt(29,3),'es-fire.mp3',-18,dur=2.6,fadein=0.2,fadeout=0.6); cue(wt(29,7),'tr-boom-dark.mp3',-16); cue(b(30),'wind-eerie.mp3',-26,dur=b(31)-b(30),fadein=0.4,fadeout=0.4)
 # ---- the mirror
 cue(b(31),'cup-saucer.mp3',-24); cue(b(33),'heartbeat.mp3',-22,dur=J2-b(33),fadein=0.3,fadeout=0.05)
-cue(J2,'es-hit-loud.mp3',-1,dur=2.0,fadeout=0.8); cue(J2,'es-bone-crack.mp3',-11,dur=0.9,fadeout=0.3); cue(J2+0.03,'scream-distorted.mp3',-15)
+cue(J2,'es-hit-loud.mp3',-7,dur=2.0,fadeout=0.8); cue(J2,'es-bone-crack.mp3',-15,dur=0.9,fadeout=0.3); cue(J2+0.03,'scream-distorted.mp3',-19)
 cue(b(35),'es-fire.mp3',-18,dur=e(35)-b(35)+0.5,fadein=0.1,fadeout=0.4); cue(b(36),'es-whisper-f.mp3',-25,skip=3,dur=e(36)-b(36),fadein=0.2,fadeout=0.3)
 # ---- the choice
 cue(wt(37,1),'ding.mp3',-21); cue(b(38),'ding.mp3',-21); cue(b(39),'ding.mp3',-21); cue(b(40),'ding.mp3',-21)
 cue(wt(38,5),'wind-eerie.mp3',-26,dur=2.4,fadein=0.3,fadeout=0.6); cue(wt(39,1),'msg-tone.mp3',-20); cue(wt(39,7),'es-knock-wood.mp3',-21,dur=1.0,fadeout=0.3)
 cue(wt(40,1),'wedding-cheer.mp3',-23,dur=1.8,fadein=0.1,fadeout=0.6); cue(wt(40,6),'pops.mp3',-18)
 cue(e(42)+0.3,'es-hit-scary.mp3',-14,dur=1.6,fadeout=0.8)
+import os
+EXTRA=float(os.environ.get('EXTRA','5'))
+for c in C:
+    if '/music/' not in c['file'] and any(j-0.1<=c['t']<=j+0.3 for j in [FL,J0,JL,J1,J2]): c['gain']-=EXTRA  # keep the scare word audible over its hit
 if len(sys.argv)>1: C=[c for c in C if '/music/' in c['file'] or 'drone' in c['file']]
 C.sort(key=lambda c:c['t'])
 d=dict(duration=D,fps=30,out='../renders/audio' if len(sys.argv)<2 else '../cache/mus',cues=C)

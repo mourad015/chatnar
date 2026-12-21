@@ -27,7 +27,7 @@ for s in SH[1:]:
     elif tr=='slam': cue(t-0.03,'tr-boom-dark.mp3',-20)
 # ---- the hook
 cue(0.0,'es-hit-scary.mp3',-16,dur=1.4,fadeout=0.6); cue(0.0,'drips.mp3',-24,dur=FL,fadein=0.2,fadeout=0.1)
-cue(FL-0.02,'es-hit-loud.mp3',-3,dur=0.9,fadeout=0.4); cue(FL,'es-whisper-f.mp3',-18,dur=0.6,fadeout=0.2); cue(FL,'tr-boom-deep.mp3',-13)
+cue(FL-0.02,'es-hit-loud.mp3',-9,dur=0.9,fadeout=0.4); cue(FL,'es-whisper-f.mp3',-18,dur=0.6,fadeout=0.2); cue(FL,'tr-boom-deep.mp3',-16)
 cue(b(1),'tr-boom-dark.mp3',-18); cue(b(2),'es-whisper-swell.mp3',-26,dur=1.2,fadeout=0.3)
 # ---- recap
 cue(b(3),'van-engine.mp3',-27,dur=wt(3,7)-b(3),fadein=0.3,fadeout=0.4); cue(wt(3,7),'steps-wet-tiles.mp3',-22,dur=b(4)-wt(3,7),fadeout=0.3)
@@ -44,16 +44,20 @@ cue(b(18),'heartbeat.mp3',-21,dur=e(19)+0.1-b(18),fadein=0.3,fadeout=0.08)
 cue(b(20)-0.15,'tinnitus.mp3',-31,dur=1.4,fadeout=0.6)
 # ---- her face, her daughter
 cue(b(21)+0.25,'whoosh-reverse.mp3',-22); cue(wt(22,6),'crying.mp3',-33,dur=b(23)-wt(22,6),fadein=0.4,fadeout=0.6)
-cue(wt(23,8),'es-splash-big.mp3',-8,dur=2.4,fadeout=0.8); cue(wt(23,8),'tr-boom-deep.mp3',-17)
+cue(wt(23,8),'es-splash-big.mp3',-8,dur=2.4,fadeout=0.8); cue(wt(23,8),'tr-boom-deep.mp3',-20)
 cue(b(25),'skin-rub.mp3',-24,dur=1.4,fadeout=0.4); cue(b(26),'es-whisper-swell.mp3',-22,dur=1.6,fadein=0.2,fadeout=0.4)
 # ---- morning, two mothers
 cue(b(28),'cup-saucer.mp3',-22); cue(wt(28,4),'pour-bowl.mp3',-26,dur=1.0,fadeout=0.3); cue(b(29),'door-creak.mp3',-22,dur=1.0,fadeout=0.3)
 cue(b(30),'tr-boom-dark.mp3',-15); cue(b(31),'es-whisper-f.mp3',-25,skip=3,dur=e(31)-b(31),fadein=0.2,fadeout=0.3)
-cue(wt(32,2),'cup-saucer.mp3',-19); cue(J1,'es-hit-loud.mp3',-2,dur=1.6,fadeout=0.6); cue(J1+0.02,'js-evil-impact.mp3',-11); cue(J1,'drips.mp3',-12,dur=1.8,fadeout=0.6)
+cue(wt(32,2),'cup-saucer.mp3',-19); cue(J1,'es-hit-loud.mp3',-8,dur=1.6,fadeout=0.6); cue(J1+0.02,'js-evil-impact.mp3',-15); cue(J1,'drips.mp3',-12,dur=1.8,fadeout=0.6)
 # ---- the choice
 cue(wt(34,0),'ding.mp3',-21); cue(b(35),'ding.mp3',-21); cue(b(36),'ding.mp3',-21)
 cue(wt(35,2),'van-engine.mp3',-27,dur=2.4,fadein=0.3,fadeout=0.6); cue(wt(36,2),'es-whisper-swell.mp3',-24,dur=1.6,fadein=0.3,fadeout=0.4)
 cue(e(38)+0.3,'es-hit-scary.mp3',-14,dur=1.6,fadeout=0.8)
+import os
+EXTRA=float(os.environ.get('EXTRA','5'))
+for c in C:
+    if '/music/' not in c['file'] and any(j-0.1<=c['t']<=j+0.3 for j in [FL,J1]): c['gain']-=EXTRA  # keep the scare word audible over its hit
 if len(sys.argv)>1: C=[c for c in C if '/music/' in c['file'] or 'drone' in c['file']]
 C.sort(key=lambda c:c['t'])
 d=dict(duration=D,fps=30,out='../renders/audio' if len(sys.argv)<2 else '../cache/mus',cues=C)

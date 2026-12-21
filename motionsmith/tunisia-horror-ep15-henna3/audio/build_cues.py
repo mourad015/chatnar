@@ -28,7 +28,7 @@ for s in SH[1:]:
     elif tr=='slam': cue(t-0.03,'tr-boom-dark.mp3',-20)
 # ---- the hook
 cue(0.0,'es-hit-scary.mp3',-16,dur=1.4,fadeout=0.6); cue(0.0,'es-typewriter.mp3',-26,dur=1.2,fadeout=0.3)
-cue(FL-0.02,'es-hit-loud.mp3',-3,dur=0.9,fadeout=0.4); cue(FL,'es-gavel-x3.mp3',-8,dur=0.45,fadeout=0.1); cue(FL,'tr-boom-deep.mp3',-13)
+cue(FL-0.02,'es-hit-loud.mp3',-9,dur=0.9,fadeout=0.4); cue(FL,'es-gavel-x3.mp3',-14,dur=0.45,fadeout=0.1); cue(FL,'tr-boom-deep.mp3',-16)
 cue(b(1),'tr-boom-dark.mp3',-16); cue(b(1),'wind-eerie.mp3',-24,dur=1.0,fadeout=0.4)
 cue(b(2),'es-whisper-swell.mp3',-22,dur=e(2)-b(2),fadein=0.2,fadeout=0.3)
 # ---- recap
@@ -51,23 +51,27 @@ cue(b(18),'newspaper.mp3',-19,dur=1.0,fadeout=0.3); cue(wt(18,2),'hooves-stone.m
 cue(b(19),'drips.mp3',-20,skip=1,dur=e(19)-b(19),fadeout=0.3); cue(wt(19,4),'es-whisper-f.mp3',-26,skip=1,dur=2.0,fadeout=0.4)
 cue(b(20),'es-typewriter.mp3',-17,dur=e(20)-b(20)+0.3,fadeout=0.2)
 # ---- the stitched eyes: silence, hit
-cue(J1,'es-hit-loud.mp3',-2,dur=1.6,fadeout=0.6); cue(J1,'es-bone-crack.mp3',-11,dur=0.8,fadeout=0.3); cue(J1+0.02,'js-evil-impact.mp3',-12)
+cue(J1,'es-hit-loud.mp3',-8,dur=1.6,fadeout=0.6); cue(J1,'es-bone-crack.mp3',-15,dur=0.8,fadeout=0.3); cue(J1+0.02,'js-evil-impact.mp3',-16)
 cue(b(22),'paper-flip.mp3',-18); cue(wt(22,3),'es-typewriter.mp3',-26,skip=3,dur=2.0,fadeout=0.4)
 cue(b(27),'clock-tick.mp3',-16,skip=2,dur=e(27)-b(27),fadeout=0.2); cue(b(27),'tr-boom-dark.mp3',-18); cue(b(28),'heartbeat.mp3',-16)
 cue(b(29),'heartbeat.mp3',-15); cue(b(30),'paper-flip.mp3',-18); cue(wt(30,4),'dark-thud.mp3',-13); cue(wt(30,4),'es-hit-scary.mp3',-14,dur=1.2,fadeout=0.5)
 # ---- the court
 cue(b(31),'es-crowd-walla.mp3',-27,skip=20,dur=J2-0.4-b(31),fadein=0.4,fadeout=0.3); cue(wt(31,2),'es-gavel-x3.mp3',-14,dur=1.9)
 cue(wt(32,7),'cup-saucer.mp3',-22)
-cue(J2,'es-hit-loud.mp3',-2,dur=1.8,fadeout=0.7); cue(J2,'js-evil-impact.mp3',-10); cue(J2+0.04,'female-laugh.mp3',-20,dur=1.6,fadeout=0.5)
-cue(wt(34,1)-0.02,'es-gavel-x3.mp3',-5,dur=0.45,fadeout=0.1); cue(wt(34,1),'tr-boom-deep.mp3',-12); cue(e(35)-0.12,'es-gavel-x3.mp3',-5,dur=0.45,fadeout=0.1); cue(e(35)-0.1,'tr-boom-deep.mp3',-12)
+cue(J2,'es-hit-loud.mp3',-8,dur=1.8,fadeout=0.7); cue(J2,'js-evil-impact.mp3',-14); cue(J2+0.04,'female-laugh.mp3',-20,dur=1.6,fadeout=0.5)
+cue(wt(34,1)-0.02,'es-gavel-x3.mp3',-5,dur=0.45,fadeout=0.1); cue(wt(34,1),'tr-boom-deep.mp3',-15); cue(e(35)-0.12,'es-gavel-x3.mp3',-5,dur=0.45,fadeout=0.1); cue(e(35)-0.1,'tr-boom-deep.mp3',-15)
 # ---- the belly, the palm
 cue(b(36),'heartbeat.mp3',-14); cue(b(36)+0.9,'heartbeat.mp3',-13); cue(wt(36,2),'es-hit-scary.mp3',-12,dur=1.4,fadeout=0.6); cue(wt(36,2),'skin-rub.mp3',-18,dur=0.8,fadeout=0.2)
 cue(b(37),'es-whisper-swell.mp3',-22,dur=e(37)-b(37),fadein=0.3,fadeout=0.1); cue(wt(37,2),'skin-rub.mp3',-20,dur=1.0,fadeout=0.3)
-cue(J3,'es-hit-loud.mp3',-1,dur=2.0,fadeout=0.8); cue(J3,'es-bone-crack.mp3',-11,dur=0.9,fadeout=0.3); cue(J3+0.04,'scream-distorted.mp3',-15)
+cue(J3,'es-hit-loud.mp3',-7,dur=2.0,fadeout=0.8); cue(J3,'es-bone-crack.mp3',-15,dur=0.9,fadeout=0.3); cue(J3+0.04,'scream-distorted.mp3',-19)
 # ---- the choice
 cue(b(39),'ding.mp3',-21); cue(b(40),'ding.mp3',-21); cue(b(41),'ding.mp3',-21); cue(b(42),'ding.mp3',-21)
 cue(wt(41,7),'es-gavel-x3.mp3',-12,dur=0.45,fadeout=0.1); cue(wt(42,7),'skin-rub.mp3',-22,dur=0.8,fadeout=0.2)
 cue(b(44),'crowd-gasp.mp3',-28,dur=1.0,fadeout=0.4); cue(e(44)+0.3,'es-hit-scary.mp3',-14,dur=1.6,fadeout=0.8)
+import os
+EXTRA=float(os.environ.get('EXTRA','5'))
+for c in C:
+    if '/music/' not in c['file'] and any(j-0.1<=c['t']<=j+0.3 for j in [FL,J1,J3]): c['gain']-=EXTRA  # keep the scare word audible over its hit
 if len(sys.argv)>1: C=[c for c in C if '/music/' in c['file'] or 'drone' in c['file']]
 C.sort(key=lambda c:c['t'])
 d=dict(duration=D,fps=30,out='../renders/audio' if len(sys.argv)<2 else '../cache/mus',cues=C)

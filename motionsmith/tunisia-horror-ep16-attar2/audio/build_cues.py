@@ -27,7 +27,7 @@ for s in SH[1:]:
     elif tr=='slam': cue(t-0.03,'tr-boom-dark.mp3',-20)
 # ---- the hook
 cue(0.0,'es-hit-scary.mp3',-16,dur=1.4,fadeout=0.6); cue(0.0,'es-fire.mp3',-28,dur=FL,fadein=0.2,fadeout=0.1)
-cue(FL-0.02,'es-hit-loud.mp3',-3,dur=0.9,fadeout=0.4); cue(FL,'es-whisper-f.mp3',-18,dur=0.6,fadeout=0.2); cue(FL,'tr-boom-deep.mp3',-13)
+cue(FL-0.02,'es-hit-loud.mp3',-9,dur=0.9,fadeout=0.4); cue(FL,'es-whisper-f.mp3',-18,dur=0.6,fadeout=0.2); cue(FL,'tr-boom-deep.mp3',-16)
 cue(b(1),'tr-boom-dark.mp3',-16); cue(b(2),'ding.mp3',-18); cue(b(2)+0.2,'pops.mp3',-20)
 # ---- recap
 cue(b(3),'es-lighter.mp3',-12); cue(b(3)+0.1,'es-fire.mp3',-20,skip=3,dur=b(4)-b(3),fadein=0.3,fadeout=0.4)
@@ -38,7 +38,7 @@ cue(b(6),'door-creak.mp3',-18,dur=1.4,fadeout=0.4); cue(b(7),'brake-stop.mp3',-2
 cue(b(8),'steps-stone.mp3',-22,dur=1.2,fadeout=0.3); cue(b(9),'clock-tick.mp3',-28,dur=b(12)-b(9),fadein=0.4,fadeout=0.2)
 cue(b(10),'typing.mp3',-23,dur=e(10)-b(10),fadeout=0.2)
 cue(b(11),'coffee-pour.mp3',-20,dur=1.2,fadeout=0.3); cue(wt(11,2),'pour-bowl.mp3',-24,dur=1.0,fadeout=0.3); cue(wt(11,3),'es-hit-scary.mp3',-17,dur=1.0,fadeout=0.4)
-cue(J1,'es-hit-loud.mp3',-2,dur=1.6,fadeout=0.6); cue(J1+0.02,'js-evil-impact.mp3',-11); cue(J1,'es-bone-crack.mp3',-12,dur=0.6,fadeout=0.2)
+cue(J1,'es-hit-loud.mp3',-8,dur=1.6,fadeout=0.6); cue(J1+0.02,'js-evil-impact.mp3',-15); cue(J1,'es-bone-crack.mp3',-16,dur=0.6,fadeout=0.2)
 # ---- the morning, the souk
 cue(b(13),'es-crowd-walla.mp3',-30,skip=10,dur=b(15)-b(13),fadein=0.4,fadeout=0.4); cue(b(14),'msg-tone.mp3',-17)
 cue(b(15),'cafe-walla.mp3',-26,dur=b(17)-b(15),fadein=0.5,fadeout=0.4); cue(b(15),'steps-stone.mp3',-24,dur=1.6,fadeout=0.3)
@@ -48,14 +48,18 @@ cue(b(17),'newspaper.mp3',-18,dur=1.0,fadeout=0.3); cue(b(17),'es-fire.mp3',-30,
 cue(wt(18,8),'tr-boom-dark.mp3',-17); cue(b(22),'newspaper.mp3',-16,skip=0.5,dur=0.9,fadeout=0.3); cue(wt(22,2),'es-hit-scary.mp3',-14,dur=1.2,fadeout=0.5)
 cue(wt(25,3),'es-fire.mp3',-18,dur=1.6,fadein=0.2,fadeout=0.4); cue(wt(25,8),'es-lighter.mp3',-8)
 cue(b(26),'female-laugh.mp3',-30,dur=1.4,fadeout=0.4); cue(b(27),'es-whisper-swell.mp3',-24,dur=1.4,fadein=0.3,fadeout=0.3)
-cue(J0,'es-hit-loud.mp3',-4,dur=1.4,fadeout=0.6); cue(J0,'tr-boom-deep.mp3',-12)
+cue(J0,'es-hit-loud.mp3',-10,dur=1.4,fadeout=0.6); cue(J0,'tr-boom-deep.mp3',-15)
 # ---- home, the mirror
 cue(b(30),'steps-stone.mp3',-22,dur=1.2,fadeout=0.3); cue(b(31),'wind-eerie.mp3',-24,dur=e(31)-b(31),fadein=0.3,fadeout=0.4)
 cue(b(32),'es-fire.mp3',-28,skip=20,dur=J2-0.6-b(32),fadein=0.6,fadeout=0.1); cue(wt(33,2),'skin-rub.mp3',-18,dur=e(33)-wt(33,2)+1.0,fadeout=0.3); cue(b(34),'es-whisper-f.mp3',-22,skip=3,dur=e(34)-b(34),fadein=0.2,fadeout=0.3)
-cue(J2,'es-hit-loud.mp3',-1,dur=2.0,fadeout=0.8); cue(J2,'es-bone-crack.mp3',-11,dur=0.9,fadeout=0.3); cue(J2+0.03,'scream-distorted.mp3',-15)
+cue(J2,'es-hit-loud.mp3',-7,dur=2.0,fadeout=0.8); cue(J2,'es-bone-crack.mp3',-15,dur=0.9,fadeout=0.3); cue(J2+0.03,'scream-distorted.mp3',-19)
 # ---- the choice
 cue(wt(36,1),'ding.mp3',-21); cue(b(37),'ding.mp3',-21); cue(b(38),'ding.mp3',-21); cue(wt(38,4),'es-lighter.mp3',-10); cue(wt(38,6),'es-fire.mp3',-18,dur=2.0,fadein=0.2,fadeout=0.4)
 cue(wt(38,9),'es-crowd-walla.mp3',-26,dur=2.0,fadein=0.3,fadeout=0.5); cue(e(40)+0.3,'es-hit-scary.mp3',-14,dur=1.6,fadeout=0.8)
+import os
+EXTRA=float(os.environ.get('EXTRA','5'))
+for c in C:
+    if '/music/' not in c['file'] and any(j-0.1<=c['t']<=j+0.3 for j in [FL,J1,J0,J2]): c['gain']-=EXTRA  # keep the scare word audible over its hit
 if len(sys.argv)>1: C=[c for c in C if '/music/' in c['file'] or 'drone' in c['file']]
 C.sort(key=lambda c:c['t'])
 d=dict(duration=D,fps=30,out='../renders/audio' if len(sys.argv)<2 else '../cache/mus',cues=C)

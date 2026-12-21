@@ -9,7 +9,7 @@
 "gain": -20,
 "align": "start",
 "skip": 120,
-"dur": 7.703,
+"dur": 8.14,
 "fadein": 0.3,
 "fadeout": 0.4
 },
@@ -32,7 +32,7 @@
 {
 "t": 2.13,
 "file": "../assets/sfx/es-hit-loud.mp3",
-"gain": -3,
+"gain": -14.0,
 "align": "start",
 "dur": 0.9,
 "fadeout": 0.4
@@ -40,7 +40,7 @@
 {
 "t": 2.15,
 "file": "../assets/sfx/es-gavel-x3.mp3",
-"gain": -8,
+"gain": -19.0,
 "align": "start",
 "dur": 0.45,
 "fadeout": 0.1
@@ -48,7 +48,7 @@
 {
 "t": 2.15,
 "file": "../assets/sfx/tr-boom-deep.mp3",
-"gain": -13,
+"gain": -21.0,
 "align": "start"
 },
 {
@@ -82,23 +82,23 @@
 "file": "../assets/sfx/es-whisper-swell.mp3",
 "gain": -22,
 "align": "start",
-"dur": 3.5269999999999997,
+"dur": 4.327999999999999,
 "fadein": 0.2,
 "fadeout": 0.3
 },
 {
-"t": 7.703,
+"t": 8.14,
 "file": "../assets/sfx/dark-thud.mp3",
 "gain": -25,
 "align": "start"
 },
 {
-"t": 7.803,
+"t": 8.24,
 "file": "../assets/music/es-spiral.mp3",
 "gain": -10,
 "align": "start",
 "skip": 15,
-"dur": 11.209,
+"dur": 10.772,
 "fadein": 0.5,
 "fadeout": 0.8
 },
@@ -109,12 +109,6 @@
 "align": "start",
 "dur": 3.428,
 "fadeout": 0.2
-},
-{
-"t": 12.45,
-"file": "../assets/sfx/swish-bright.mp3",
-"gain": -26,
-"align": "start"
 },
 {
 "t": 14.722,
@@ -440,7 +434,7 @@
 {
 "t": 75.639,
 "file": "../assets/sfx/es-hit-loud.mp3",
-"gain": -2,
+"gain": -13.0,
 "align": "start",
 "dur": 1.6,
 "fadeout": 0.6
@@ -448,7 +442,7 @@
 {
 "t": 75.639,
 "file": "../assets/sfx/es-bone-crack.mp3",
-"gain": -11,
+"gain": -20.0,
 "align": "start",
 "dur": 0.8,
 "fadeout": 0.3
@@ -456,7 +450,7 @@
 {
 "t": 75.659,
 "file": "../assets/sfx/js-evil-impact.mp3",
-"gain": -12,
+"gain": -21.0,
 "align": "start"
 },
 {
@@ -465,7 +459,7 @@
 "gain": -8,
 "align": "start",
 "skip": 95,
-"dur": 35.14,
+"dur": 34.37100000000001,
 "fadein": 0.8,
 "fadeout": 0.12
 },
@@ -567,7 +561,7 @@
 "gain": -27,
 "align": "start",
 "skip": 20,
-"dur": 8.936999999999983,
+"dur": 8.167999999999992,
 "fadein": 0.4,
 "fadeout": 0.3
 },
@@ -585,21 +579,21 @@
 "align": "start"
 },
 {
-"t": 112.579,
+"t": 111.81,
 "file": "../assets/sfx/es-hit-loud.mp3",
-"gain": -2,
+"gain": -8,
 "align": "start",
 "dur": 1.8,
 "fadeout": 0.7
 },
 {
-"t": 112.579,
+"t": 111.81,
 "file": "../assets/sfx/js-evil-impact.mp3",
-"gain": -10,
+"gain": -14,
 "align": "start"
 },
 {
-"t": 112.619,
+"t": 111.85,
 "file": "../assets/sfx/female-laugh.mp3",
 "gain": -20,
 "align": "start",
@@ -607,7 +601,17 @@
 "fadeout": 0.5
 },
 {
-"t": 113.853,
+"t": 113.21,
+"file": "../assets/music/es-miasma.mp3",
+"gain": -15,
+"align": "start",
+"skip": 112,
+"dur": 11.401999999999987,
+"fadein": 0.6,
+"fadeout": 0.1
+},
+{
+"t": 113.55,
 "file": "../assets/sfx/es-gavel-x3.mp3",
 "gain": -5,
 "align": "start",
@@ -615,20 +619,10 @@
 "fadeout": 0.1
 },
 {
-"t": 113.873,
+"t": 113.57,
 "file": "../assets/sfx/tr-boom-deep.mp3",
-"gain": -12,
-"align": "start"
-},
-{
-"t": 113.979,
-"file": "../assets/music/es-miasma.mp3",
 "gain": -15,
-"align": "start",
-"skip": 112,
-"dur": 10.632999999999996,
-"fadein": 0.6,
-"fadeout": 0.1
+"align": "start"
 },
 {
 "t": 118.024,
@@ -647,7 +641,7 @@
 {
 "t": 118.044,
 "file": "../assets/sfx/tr-boom-deep.mp3",
-"gain": -12,
+"gain": -15,
 "align": "start"
 },
 {
@@ -698,7 +692,7 @@
 {
 "t": 125.262,
 "file": "../assets/sfx/es-hit-loud.mp3",
-"gain": -1,
+"gain": -12.0,
 "align": "start",
 "dur": 2.0,
 "fadeout": 0.8
@@ -706,7 +700,7 @@
 {
 "t": 125.262,
 "file": "../assets/sfx/es-bone-crack.mp3",
-"gain": -11,
+"gain": -20.0,
 "align": "start",
 "dur": 0.9,
 "fadeout": 0.3
@@ -714,7 +708,7 @@
 {
 "t": 125.302,
 "file": "../assets/sfx/scream-distorted.mp3",
-"gain": -15,
+"gain": -24.0,
 "align": "start"
 },
 {
@@ -740,21 +734,9 @@
 "fadeout": 1.8
 },
 {
-"t": 128.566,
-"file": "../assets/sfx/swish-bright.mp3",
-"gain": -26,
-"align": "start"
-},
-{
 "t": 128.766,
 "file": "../assets/sfx/ding.mp3",
 "gain": -21,
-"align": "start"
-},
-{
-"t": 136.223,
-"file": "../assets/sfx/swish-bright.mp3",
-"gain": -26,
 "align": "start"
 },
 {
@@ -770,12 +752,6 @@
 "align": "start",
 "dur": 0.45,
 "fadeout": 0.1
-},
-{
-"t": 143.963,
-"file": "../assets/sfx/swish-bright.mp3",
-"gain": -26,
-"align": "start"
 },
 {
 "t": 144.163,
