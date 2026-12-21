@@ -490,15 +490,15 @@
 "fadeout": 1.8
 },
 {
-"t": 124.198,
+"t": 123.898,
 "file": "../assets/sfx/ding.mp3",
-"gain": -21,
+"gain": -24,
 "align": "start"
 },
 {
-"t": 132.3,
+"t": 132.0,
 "file": "../assets/sfx/ding.mp3",
-"gain": -21,
+"gain": -24,
 "align": "start"
 },
 {
@@ -511,9 +511,9 @@
 "fadeout": 0.6
 },
 {
-"t": 138.12,
+"t": 137.77,
 "file": "../assets/sfx/ding.mp3",
-"gain": -21,
+"gain": -24,
 "align": "start"
 },
 {

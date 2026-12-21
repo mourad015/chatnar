@@ -51,7 +51,7 @@ cue(b(28),'cup-saucer.mp3',-22); cue(wt(28,4),'pour-bowl.mp3',-26,dur=1.0,fadeou
 cue(b(30),'tr-boom-dark.mp3',-15); cue(b(31),'es-whisper-f.mp3',-25,skip=3,dur=e(31)-b(31),fadein=0.2,fadeout=0.3)
 cue(wt(32,2),'cup-saucer.mp3',-19); cue(J1,'es-hit-loud.mp3',-8,dur=1.6,fadeout=0.6); cue(J1+0.02,'js-evil-impact.mp3',-15); cue(J1,'drips.mp3',-12,dur=1.8,fadeout=0.6)
 # ---- the choice
-cue(wt(34,0),'ding.mp3',-21); cue(b(35),'ding.mp3',-21); cue(b(36),'ding.mp3',-21)
+cue(wt(34,0)-0.3,'ding.mp3',-24); cue(b(35)-0.3,'ding.mp3',-24); cue(b(36)-0.35,'ding.mp3',-24)
 cue(wt(35,2),'van-engine.mp3',-27,dur=2.4,fadein=0.3,fadeout=0.6); cue(wt(36,2),'es-whisper-swell.mp3',-24,dur=1.6,fadein=0.3,fadeout=0.4)
 cue(e(38)+0.3,'es-hit-scary.mp3',-14,dur=1.6,fadeout=0.8)
 import os
