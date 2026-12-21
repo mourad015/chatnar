@@ -334,6 +334,12 @@
 "align": "start"
 },
 {
+"t": 78.246,
+"file": "../assets/sfx/whoosh-reverse.mp3",
+"gain": -27,
+"align": "start"
+},
+{
 "t": 84.655,
 "file": "../assets/sfx/crying.mp3",
 "gain": -33,
