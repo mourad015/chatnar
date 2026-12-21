@@ -72,6 +72,12 @@ import os
 EXTRA=float(os.environ.get('EXTRA','5'))
 for c in C:
     if '/music/' not in c['file'] and any(j-0.1<=c['t']<=j+0.3 for j in [FL,J1,J3]): c['gain']-=EXTRA  # keep the scare word audible over its hit
+for c in C:  # QA pass 2: hit tails must not cover the next word
+    f=c['file']
+    if 'es-hit-loud' in f and abs(c['t']-J1)<0.15: c['dur']=0.75; c['fadeout']=0.35; c['gain']-=3
+    if 'es-hit-loud' in f and abs(c['t']-J2)<0.1: c['gain']-=4; c['dur']=0.9; c['fadeout']=0.4
+    if 'es-hit-loud' in f and abs(c['t']-FL)<0.1: c['gain']-=3
+    if 'es-gavel' in f and abs(c['t']-wt(34,1))<0.2: c['gain']=-10
 if len(sys.argv)>1: C=[c for c in C if '/music/' in c['file'] or 'drone' in c['file']]
 C.sort(key=lambda c:c['t'])
 d=dict(duration=D,fps=30,out='../renders/audio' if len(sys.argv)<2 else '../cache/mus',cues=C)

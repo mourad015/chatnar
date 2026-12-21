@@ -32,7 +32,7 @@
 {
 "t": 2.13,
 "file": "../assets/sfx/es-hit-loud.mp3",
-"gain": -14.0,
+"gain": -17.0,
 "align": "start",
 "dur": 0.9,
 "fadeout": 0.4
@@ -434,10 +434,10 @@
 {
 "t": 75.639,
 "file": "../assets/sfx/es-hit-loud.mp3",
-"gain": -13.0,
+"gain": -16.0,
 "align": "start",
-"dur": 1.6,
-"fadeout": 0.6
+"dur": 0.75,
+"fadeout": 0.35
 },
 {
 "t": 75.639,
@@ -581,10 +581,10 @@
 {
 "t": 111.81,
 "file": "../assets/sfx/es-hit-loud.mp3",
-"gain": -8,
+"gain": -12,
 "align": "start",
-"dur": 1.8,
-"fadeout": 0.7
+"dur": 0.9,
+"fadeout": 0.4
 },
 {
 "t": 111.81,
@@ -613,7 +613,7 @@
 {
 "t": 113.55,
 "file": "../assets/sfx/es-gavel-x3.mp3",
-"gain": -5,
+"gain": -10,
 "align": "start",
 "dur": 0.45,
 "fadeout": 0.1
