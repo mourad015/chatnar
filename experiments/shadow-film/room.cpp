@@ -1,5 +1,6 @@
 // The family room: summer evening, one lamp on the floor in front of the table. Everything is modelled and painted in code.
 #include "sets.h"
+float (*gSunMask)(V3 p) = nullptr;                                          // lets a shot draw a shadow across the painted window light
 namespace {
 // ============================================================ state the painters need (set by buildRoom / lightRoom)
 float gDim = 0; bool gOud = true;
@@ -51,6 +52,7 @@ V3 sunOn(V3 p, V3 n, bool oudShadow = true) {
     float c = -dot(n, norm(SUND)); if (c <= 0 || p.z > 3.7f) return {}; float k = WZ - p.z; float x = p.x - SUND.x * k, y = p.y - SUND.y * k; const float s = .022f; if (x < WX0 - s || x > WX1 + s || y < WY0 - s || y > WY1 + s) return {};
     auto in = [&](float a, float b, float v) { return smooth(a - s, a + s, v) * smooth(b + s, b - s, v); }; float m = 0; const float mx = (WX0 + WX1) / 2, h = (WY1 - WY0) / 3; for (int i = 0; i < 2; i++) for (int j = 0; j < 3; j++) m += in(i ? mx + .024f : WX0, i ? WX1 : mx - .024f, x) * in(WY0 + h * j + .018f, WY0 + h * (j + 1) - .018f, y);
     if (p.z < .1f && oudShadow && gOud) { float dz = .155f - p.z; m *= smooth(-.006f, .008f, oudSd(p.x + .5f * dz, p.y + .155f * dz)); }
+    if (gSunMask && m > 0) m *= gSunMask(p);
     return sunCol() * (m * c / PI); }
 
 // ============================================================ painters

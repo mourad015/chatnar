@@ -120,7 +120,7 @@ struct Look {
 struct World {
     std::vector<Mesh> fixed, moving;                                    // fixed: built once per shot (setup). moving: cleared and refilled every frame.
     std::vector<Light> lights; Camera cam, cam1; bool blur = false;     // set cam1 + blur=true for camera motion blur (cam -> cam1 over the shutter)
-    Look look; V3 (*sky)(V3 dir, float t) = nullptr; float skyLight = 1;  // skyLight scales the sky's contribution to lighting only
+    Look look; V3 (*sky)(V3 dir, float t) = nullptr; float skyLight = 1, keyLeak = .22f;  // skyLight scales the sky's contribution to lighting only
     float t = 0;                                                        // film time in seconds, for shaders that need it: use World::now
     static inline float now = 0;
     void clear() { *this = World(); }

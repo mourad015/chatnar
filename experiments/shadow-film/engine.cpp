@@ -178,7 +178,7 @@ void renderFrame(World& w, int W, int H, int spp, int frame, std::vector<uint8_t
             { float m = std::max({bounce.x, bounce.y, bounce.z}); if (m > 6) bounce = bounce * (6 / m); }
             if (q.toon) { // anime: step the key lights, keep everything else soft
                 V3 amb = bounce + tr.direct(q.p, q.n, q.gn, a, b, c, q.sbias, true, true, SELF) , keyE; float rimv = 0;
-                for (auto& L : w.lights) if (L.key) { V3 ld; float D; V3 E = Tracer::toLight(L, q.p, a, b, ld, D) * (1 / PI); if (lum(E) < 1e-5f) continue; float nl = dot(q.n, ld) + q.bias, k = smooth(-q.edge, q.edge, nl); if (k > 0 && tr.blocked(go, ld, q.sbias, D - 2e-3f, SELF)) k = 0; keyE += E * k; I += E * q.shade * ((1 - k) * .22f);
+                for (auto& L : w.lights) if (L.key) { V3 ld; float D; V3 E = Tracer::toLight(L, q.p, a, b, ld, D) * (1 / PI); if (lum(E) < 1e-5f) continue; float nl = dot(q.n, ld) + q.bias, k = smooth(-q.edge, q.edge, nl); if (k > 0 && tr.blocked(go, ld, q.sbias, D - 2e-3f, SELF)) k = 0; keyE += E * k; I += E * q.shade * ((1 - k) * w.keyLeak);
                     if (q.rim > 0) { float fr = std::pow(1 - std::fabs(dot(q.n, d)), 3.f) * smooth(-.25f, .55f, dot(d, ld)); if (fr > .02f && !tr.blocked(go, ld, q.sbias, D - 2e-3f, SELF)) rimv += fr, sp += E * (fr * q.rim); } }
                 I += keyE + amb * mix(q.shade, V3{1, 1, 1}, .45f);
             } else { I = bounce + tr.direct(q.p, q.n, q.gn, a, b, c, q.sbias, true);              // fills share one ray; every key light gets its own, so cast shadows stay crisp
