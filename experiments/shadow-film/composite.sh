@@ -2,7 +2,7 @@
 # Letterbox, titles, sound, H.264.
 #   composite.sh <framesDir> <overlayDir> <audio.wav | -> <out.mp4>
 # framesDir: f0000.ppm.. (24 fps, aspect 2.4; any size, scaled to 1920x800). overlayDir: output of titles.mjs (reads overlays.tsv). "-" = silent track.
-# Optional environment: START=<s> END=<s> (film time, default 0 and 40) previews a range; PRESET (slow), CRF (15), THREADS (0 = all).
+# Optional environment: START=<s> END=<s> (film time, default 0 and 40) previews a range; PRESET (slow), CRF (15), THREADS (0 = all), HEIGHT (1080).
 set -euo pipefail
 [ $# -eq 4 ] || { sed -n 2,5p "$0" >&2; exit 2; }
 FR=$1 OV=$2 WAV=$3 OUT=$4 START=${START:-0} END=${END:-40} FPS=24
@@ -28,7 +28,7 @@ while IFS=$'\t' read -r name file t0 t1 fin fout; do
   g+=";[v$n][o$n]overlay=format=gbrp:eof_action=pass:repeatlast=0[v$((n + 1))]"
   k=$((k + 1)) n=$((n + 1))
 done < "$OV/overlays.tsv"
-g+=";[v$n]scale=out_color_matrix=bt709:out_range=tv:flags=lanczos+accurate_rnd+full_chroma_int,format=yuv420p,setparams=range=tv:color_primaries=bt709:color_trc=bt709:colorspace=bt709[v]"
+g+=";[v$n]scale=-2:${HEIGHT:-1080}:out_color_matrix=bt709:out_range=tv:flags=lanczos+accurate_rnd+full_chroma_int,format=yuv420p,setparams=range=tv:color_primaries=bt709:color_trc=bt709:colorspace=bt709[v]"
 g+=";[1:a]aresample=48000,aformat=channel_layouts=stereo,apad[a]"
 ffmpeg -hide_banner -loglevel error -y "${in[@]}" -filter_complex "$g" -map "[v]" -map "[a]" -t "$DUR" -r $FPS \
   -c:v libx264 -profile:v high -preset "${PRESET:-slow}" -crf "${CRF:-15}" -threads "${THREADS:-0}" -pix_fmt yuv420p -color_range tv -colorspace bt709 -color_primaries bt709 -color_trc bt709 \
