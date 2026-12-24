@@ -6,7 +6,7 @@ Finals are local renders in each project's `renders/final/` (not committed). Cov
 |---|---|---|---|---|
 | البيت بلاش ج1 | tunisia-horror-ep19-bit, v3 | — | 1 تهربي / 2 تدخلي للبيت / 3 تقعدي | posted by the owner |
 | الكوافيرة بلاش ج1 | tunisia-horror-ep21-coiffeuse, v5 | 1:56 | 1 تسرقي قرطاسك / 2 تقصّي شعرك / 3 تخلّيه | passed review, sent |
-| التاكسي بلاش ج1 | tunisia-horror-ep20-taxi, v7 | 1:49 | 1 تنقزي / 2 أمّ السفساري / 3 تقعدي | v6 passed on picture, captions and story; v7 = radio cut-off, splash and one caption word; needs a short re-check before sending |
+| التاكسي بلاش ج1 | tunisia-horror-ep20-taxi, v7 | 1:49 | 1 تنقزي / 2 أمّ السفساري / 3 تقعدي | passed review, sent |
 
 ## Rules from the owner
 - Never send a reel before its review is finished and its fixes are rendered.
