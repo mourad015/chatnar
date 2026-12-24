@@ -49,7 +49,7 @@ cue(0.0,'es-hit-scary.mp3',-15,dur=1.3,fadeout=0.6); cue(0.1,'wind-eerie.mp3',-2
 cue(TURN,'es-bone-crack.mp3',-16,dur=0.6,fadeout=0.2); cue(wt(1,2),'cup-saucer.mp3',-22,dur=0.7,fadeout=0.2); cue(wt(2,2),'pot-boil.mp3',-24,dur=1.6,fadein=0.1,fadeout=0.4)
 # part two, solution one
 cue(wt(3,5),'es-fist-knocks.mp3',-16,dur=1.0,fadeout=0.2); cue(wt(3,8),'es-creak-long.mp3',-21,dur=1.3,fadeout=0.3); cue(wt(3,12),'es-old-ringtone.mp3',-25,dur=1.0,fadeout=0.3)
-cue(wt(4,4)-0.12,'es-knock-wood.mp3',-15); cue(wt(4,5),'es-key-turn.mp3',-18,dur=0.8,fadeout=0.2)
+cue(wt(4,3)-0.1,'es-knock-wood.mp3',-15); cue(wt(4,5),'es-key-turn.mp3',-18,dur=0.8,fadeout=0.2)
 cue(b(5),'barefoot-run.mp3',-18,dur=wt(5,1)-b(5),fadeout=0.1); cue(wt(5,1),'door-creak.mp3',-16,dur=1.2,fadeout=0.3)
 cue(b(6),'tr-boom-deep.mp3',-18); cue(b(7),'panic-breath.mp3',-22,dur=1.2,fadeout=0.2); cue(wt(7,4),'scream.mp3',-24,dur=0.8,fadeout=0.35)
 # the brain wants the bowl
