@@ -1,0 +1,77 @@
+{
+"duration": 116.36,
+"fps": 30,
+"out": "../cache/mus",
+"cues": [
+{
+"t": 0,
+"file": "../assets/music/es-miasma.mp3",
+"gain": -20.1,
+"align": "start",
+"skip": 120,
+"dur": 7.996,
+"fadein": 0.3,
+"fadeout": 0.4
+},
+{
+"t": 8.096,
+"file": "../assets/music/es-spiral.mp3",
+"gain": -13.8,
+"align": "start",
+"skip": 15,
+"dur": 20.056,
+"fadein": 0.5,
+"fadeout": 0.8
+},
+{
+"t": 28.152,
+"file": "../assets/music/es-i-cant-see.mp3",
+"gain": -5.5,
+"align": "start",
+"skip": 0,
+"dur": 30.652,
+"fadein": 1.0,
+"fadeout": 0.12
+},
+{
+"t": 59.904,
+"file": "../assets/music/es-miasma.mp3",
+"gain": -19.8,
+"align": "start",
+"skip": 30,
+"dur": 8.954000000000008,
+"fadein": 0.5,
+"fadeout": 0.6
+},
+{
+"t": 68.858,
+"file": "../assets/music/es-sleep-forever.mp3",
+"gain": -21.0,
+"align": "start",
+"skip": 40,
+"dur": 8.929999999999993,
+"fadein": 1.0,
+"fadeout": 0.12
+},
+{
+"t": 79.288,
+"file": "../assets/music/es-miasma.mp3",
+"gain": -12.5,
+"align": "start",
+"skip": 60,
+"dur": 12.924999999999997,
+"fadein": 0.6,
+"fadeout": 0.5
+},
+{
+"t": 92.213,
+"file": "../assets/music/es-sleep-forever.mp3",
+"gain": -19.6,
+"align": "start",
+"skip": 10,
+"dur": 24.147000000000006,
+"fadein": 1.5,
+"fadeout": 1.8
+}
+]
+}
