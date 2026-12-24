@@ -1,4 +1,5 @@
 import json, sys, os
+from level_music import level
 # Reel 5 «البيت بلاش» sound: Epidemic score + effects. Times from plan/beats.json (final voice).
 BJ=json.load(open('../plan/beats.json')); B=BJ['phrases']; SH=json.load(open('../plan/shots.json'))
 b=lambda i:B[i]['start']; e=lambda i:B[i]['end']; wt=lambda i,k:B[i]['words'][min(k,len(B[i]['words'])-1)]['t']
@@ -31,8 +32,8 @@ cue(0.0,'es-hit-scary.mp3',-16,dur=1.4,fadeout=0.6); cue(1.0,'es-key-turn.mp3',-
 cue(FL-0.02,'es-hit-loud.mp3',-10,dur=0.6,fadeout=0.3); cue(FL,'es-whisper-f.mp3',-20,dur=0.6,fadeout=0.2); cue(FL,'tr-boom-deep.mp3',-18)
 cue(FL+0.2,'door-slam.mp3',-16,dur=1.0,fadeout=0.4); cue(b(2),'wind-eerie.mp3',-28,dur=e(2)-b(2),fadein=0.3,fadeout=0.4)
 # ---- the post, your brain
-cue(b(3),'msg-tone.mp3',-18); cue(wt(4,5),'pops.mp3',-19); cue(wt(4,12),'es-key-turn.mp3',-18); cue(wt(4,12),'es-whisper-swell.mp3',-26,dur=1.2,fadeout=0.3)
-cue(b(7),'record-scratch.mp3',-19); cue(wt(7,5),'coins-drop.mp3',-24,dur=1.0,fadeout=0.3)
+cue(b(3),'msg-tone.mp3',-18); cue(wt(4,5),'pops.mp3',-23); cue(wt(4,12),'es-key-turn.mp3',-18); cue(wt(4,12),'es-whisper-swell.mp3',-26,dur=1.2,fadeout=0.3)
+cue(b(7),'record-scratch.mp3',-19,dur=1.0,fadeout=0.2); cue(wt(7,5),'coins-drop.mp3',-24,dur=1.0,fadeout=0.3)
 # ---- the medina, the old man
 cue(b(8),'steps-stone.mp3',-22,dur=1.6,fadeout=0.3); cue(b(8),'wind-eerie.mp3',-27,dur=b(11)-b(8),fadein=0.5,fadeout=0.5)
 cue(b(10)-0.1,'door-creak.mp3',-16,dur=1.6,fadeout=0.4)
@@ -43,7 +44,7 @@ cue(wt(14,3),'coins-drop.mp3',-24,dur=0.8,fadeout=0.3); cue(wt(14,6),'es-key-tur
 cue(wt(16,3),'skin-rub.mp3',-19,dur=e(16)-wt(16,3)+0.8,fadeout=0.4)
 t=wt(17,3)
 while t<e(17)+0.8: cue(t,'es-bells-small.mp3',-21,dur=0.5,fadeout=0.15); t+=0.62
-cue(b(18),'heartbeat.mp3',-23,dur=e(19)-b(18),fadein=0.3,fadeout=0.3); cue(wt(18,3),'es-key-turn.mp3',-13); cue(b(19),'es-creak-long.mp3',-16,dur=e(19)-b(19)+0.6,fadeout=0.4)
+cue(b(18),'heartbeat.mp3',-23,dur=e(19)-b(18),fadein=0.3,fadeout=0.3); cue(62.818,'es-key-turn.mp3',-13); cue(b(19),'es-creak-long.mp3',-16,dur=e(19)-b(19)+0.6,fadeout=0.4)
 # ---- the room, the list
 cue(b(20),'es-fire.mp3',-27,skip=10,dur=J1-0.5-b(20),fadein=0.6,fadeout=0.1); cue(wt(21,5),'es-whisper-swell.mp3',-24,dur=1.4,fadeout=0.4)
 cue(b(22)+0.3,'pen-scribble.mp3',-21,dur=0.6,fadeout=0.2); cue(b(23)+0.3,'pen-scribble.mp3',-21,dur=0.6,fadeout=0.2); cue(b(24),'drips.mp3',-20,dur=e(24)-b(24),fadein=0.3,fadeout=0.1)
@@ -57,6 +58,7 @@ EXTRA=float(os.environ.get('EXTRA','6'))
 for c in C:
     if '/music/' not in c['file'] and any(j-0.1<=c['t']<=j+0.3 for j in [FL,J0,J1,J2]): c['gain']-=EXTRA  # keep the scare word audible over its hit
 if len(sys.argv)>1: C=[c for c in C if '/music/' in c['file'] or 'drone' in c['file']]
+C=[level(c) if '/music/' in c['file'] else c for c in C] # steady bed
 C.sort(key=lambda c:c['t'])
 d=dict(duration=D,fps=30,out='../renders/audio' if len(sys.argv)<2 else '../cache/mus',cues=C)
 if len(sys.argv)<2: d['voice']='../assets/vo/vo_mix.wav'

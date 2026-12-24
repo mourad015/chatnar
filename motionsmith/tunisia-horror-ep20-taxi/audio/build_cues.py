@@ -1,4 +1,5 @@
 import json, sys, os
+from level_music import level
 BJ=json.load(open("../plan/beats.json")); B=BJ["phrases"]; SH=json.load(open("../plan/shots.json"))
 b=lambda i:B[i]["start"]; e=lambda i:B[i]["end"]; wt=lambda i,k:B[i]["words"][min(k,len(B[i]["words"])-1)]["t"]
 D=float(open("../src/data.js").read().split("DURATION = ")[1].split(";")[0]); C=[]
@@ -22,6 +23,7 @@ def finish(SC):
     for c in C:
         if "/music/" not in c["file"] and any(j-0.1<=c["t"]<=j+0.3 for j in SC): c["gain"]-=EXTRA
     if len(sys.argv)>1: C=[c for c in C if "/music/" in c["file"] or "drone" in c["file"]]
+    C=[level(c) if "/music/" in c["file"] else c for c in C] # steady bed
     C.sort(key=lambda c:c["t"])
     d=dict(duration=D,fps=30,out="../renders/audio" if len(sys.argv)<2 else "../cache/mus",cues=C)
     if len(sys.argv)<2: d["voice"]="../assets/vo/vo_mix.wav"
@@ -41,11 +43,11 @@ transitions()
 # ambience: rain at the station, rain on the roof and the old engine inside
 cue(0.0,'es-rain-car.mp3',-32,dur=b(9),fadein=0.5,fadeout=0.5); cue(b(9),'es-rain-car.mp3',-25,skip=4,dur=b(22)-b(9),fadein=0.5,fadeout=0.8); cue(b(9),'es-engine-idle.mp3',-31,dur=min(18,b(22)-b(9)),fadein=0.8,fadeout=1.0); cue(b(9)+17.5,'es-engine-idle.mp3',-31,dur=max(1,b(22)-b(9)-17.5),fadein=0.5,fadeout=1.0)
 # hook
-cue(0.0,'es-hit-scary.mp3',-16,dur=1.4,fadeout=0.6); cue(0.8,'brake-stop.mp3',-22,dur=1.0,fadeout=0.3)
+cue(0.0,'es-hit-scary.mp3',-16,dur=1.4,fadeout=0.6); cue(0.8,'brake-stop.mp3',-30,skip=1.5,dur=1.2,fadein=0.1,fadeout=0.4)
 cue(FL-0.02,'es-hit-loud.mp3',-10,dur=0.6,fadeout=0.3); cue(FL,'es-whisper-f.mp3',-20,dur=0.6,fadeout=0.2); cue(FL,'tr-boom-deep.mp3',-18)
 # station
-cue(b(3),'clock-tick.mp3',-24,dur=2.0,fadeout=0.3); cue(b(3),'wind-eerie.mp3',-28,dur=b(5)-b(3),fadein=0.5,fadeout=0.5); cue(b(4),'brake-stop.mp3',-20,dur=1.0,fadeout=0.3); cue(wt(5,6),'pops.mp3',-20)
-cue(b(8),'record-scratch.mp3',-19); cue(wt(8,5),'coins-drop.mp3',-24,dur=1.0,fadeout=0.3); cue(wt(8,11),'glitch.mp3',-24)
+cue(b(3),'clock-tick.mp3',-24,dur=2.0,fadeout=0.3); cue(b(3),'wind-eerie.mp3',-28,dur=b(5)-b(3),fadein=0.5,fadeout=0.5); cue(b(4)+0.4,'brake-stop.mp3',-28,skip=1.5,dur=1.3,fadein=0.1,fadeout=0.4); cue(wt(5,6),'pops.mp3',-20)
+cue(b(8),'record-scratch.mp3',-19,dur=1.0,fadeout=0.2); cue(wt(8,5),'coins-drop.mp3',-24,dur=1.0,fadeout=0.3); cue(wt(8,11),'glitch.mp3',-24)
 # inside
 cue(b(9),'es-car-door.mp3',-14); cue(b(10),'drips.mp3',-24,dur=e(10)-b(10),fadeout=0.3); cue(b(11),'radio-tune.mp3',-20,dur=e(11)-b(11),fadein=0.1,fadeout=0.2); cue(wt(12,1),'light-off.mp3',-16)
 cue(J0,'es-hit-scary.mp3',-12,dur=1.0,fadeout=0.4); cue(J0,'heartbeat.mp3',-23,dur=e(15)-J0,fadein=0.2,fadeout=0.3)
