@@ -18,6 +18,14 @@ FX = {
   'driver': 'rubberband=pitch=0.8,lowpass=f=4800,aecho=0.8:0.4:18|34:0.25|0.15',            # the taxi driver, inside a closed car
   'girl':   'rubberband=pitch=1.3,highpass=f=220,aecho=0.8:0.6:60|130:0.3|0.18',            # the little girl
   'habiba': 'rubberband=pitch=1.07,highpass=f=120,aecho=0.8:0.4:28:0.22',                   # the sweet hairdresser
+  'friend': 'rubberband=pitch=1.06,highpass=f=360,lowpass=f=3300,acompressor=threshold=-22dB:ratio=4:attack=5:release=80',  # another girl on the phone
+  'mumtel': 'rubberband=pitch=0.92,highpass=f=300,lowpass=f=3600,acompressor=threshold=-22dB:ratio=4:attack=5:release=80',  # your mother on the phone
+  'packet': 'rubberband=pitch=1.12,highpass=f=500,chorus=0.6:0.9:40|58:0.4|0.3:0.3|0.5:2|1.5,aecho=0.8:0.7:70|140:0.4|0.25',  # whispering hair
+  'double': 'chorus=0.75:0.9:28|41:0.45|0.35:0.25|0.4:1.6|2.1,aecho=0.8:0.5:60:0.25',       # your own voice, twice
+  'buyer1': 'rubberband=pitch=0.84,highpass=f=300,lowpass=f=3800',                          # Marketplace buyers
+  'buyer2': 'rubberband=pitch=0.95,highpass=f=300,lowpass=f=3800',
+  'jinn':   'rubberband=pitch=0.76,lowpass=f=5200,chorus=0.7:0.9:45:0.3:0.25:1.8,aecho=0.8:0.6:70|150:0.3|0.18',  # the sad jinn
+  'hannana':'rubberband=pitch=0.88,lowpass=f=6200,aecho=0.8:0.5:55|110:0.28|0.16',          # the henna woman, close
   'phone':  'highpass=f=360,lowpass=f=3300,acompressor=threshold=-22dB:ratio=4:attack=5:release=80',  # on a phone speaker
 }
 G = P.get('gains', {}); R = sorted(P['ranges']); D = dur(VT); parts = []; p = 0.0
