@@ -32,3 +32,7 @@ Still open for التاكسي ج2: why the driver knows your name (said in the h
 ## Known tiny leftovers (accepted, fix only if re-rendering)
 - الكوافيرة: home-mirror top has a low neckline at 19.9–21.2 (high collar in the side view); the souk lantern's cord starts on bare wall.
 - Sound was checked by measurement only, never by ear.
+
+## Next: البيت بلاش ج2
+Script and voice text: `../novary-bit2/SCRIPT.md`, `VOICE_PANEL.md` (three openings, one per vote result). Waiting for the owner: which vote won on part 1 (the comments could not be read from here), then the voice recording.
+The last line changes from «tag your friend» to «tag her before she tags you»: tagging is the curse in this story.
