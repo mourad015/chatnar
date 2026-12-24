@@ -1,0 +1,3 @@
+import * as A from './attar.js'; import * as A2 from './attar2.js'; import * as N from './henna42.js'; import * as K from './linked.js'; import * as X from './taxi22.js';
+const TT=[c=>A.shop(c,1,1,{}),c=>A2.attarClose(c,1,1,{}),c=>A.qartas(c,1,1,{}),c=>A.brazier(c,1,1,{}),c=>A2.signMacro(c,1,1,{}),c=>A2.clioStreet(c,1,1,{}),c=>A2.mirrorFog(c,3,3,{}),c=>A2.lighterMacro(c,1,1,{}),c=>K.hallDoor(c,1,1,{}),c=>K.salonMirror(c,1,1,{}),c=>K.station(c,1,1,{taxi:1}),c=>N.doorHabiba(c,1,{}),c=>N.brain(c,1,540,800,1.45,{}),c=>N.girl(c,1,{}),c=>A.souk(c,1,1,{}),c=>A.street(c,1,1,{})];
+TT.forEach((f,i)=>S(i*2,(c,T,u)=>f(c)));
