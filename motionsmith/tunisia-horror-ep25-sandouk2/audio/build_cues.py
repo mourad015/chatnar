@@ -54,7 +54,7 @@ cue(wt(3,4),'es-chest-creak.mp3',-20,dur=1.1,fadeout=0.3); cue(wt(3,7),'pen-scri
 cue(wt(4,2),'camera-flash.mp3',-20); cue(b(5),'typing.mp3',-24,dur=wt(5,3)-b(5),fadeout=0.2); cue(wt(5,3),'typing.mp3',-24,skip=1.0,dur=0.9,fadeout=0.2)
 # the buyers: one tone for each message, faster and faster
 for i in (6,7,9,10): cue(b(i)-0.05,'msg-tone.mp3',-18)
-cue(b(8)-0.05,'pops.mp3',-20); cue(b(6)-0.3,'es-vibrate.mp3',-24,dur=0.5,fadeout=0.2); cue(b(9)-0.3,'es-vibrate.mp3',-24,dur=0.5,fadeout=0.2)
+cue(b(8)-0.05,'pops.mp3',-20); cue(b(6)-0.3,'phone-buzz.wav',-24,dur=0.5,fadeout=0.2); cue(b(9)-0.3,'es-vibrate.mp3',-24,dur=0.5,fadeout=0.2)
 cue(b(10)+0.45,'dark-thud.mp3',-17) # your forehead on the lid
 # eleven at night
 cue(wt(11,1)-0.03,'es-fist-knocks.mp3',-11,dur=min(1.2,J0-wt(11,1)-0.05),fadeout=0.05)
@@ -68,19 +68,19 @@ cue(b(16),'es-chest-creak.mp3',-18,dur=1.2,fadeout=0.3); cue(wt(16,2),'whoosh-re
 # three in the morning
 cue(b(17),'clock-tick.mp3',-22,dur=wt(17,3)-b(17),fadeout=0.1); cue(wt(17,3)-0.05,'anklet-steps.wav',-15,dur=min(3.0,J3-0.15-wt(17,3)),fadeout=0.12)
 cue(J3,'es-hit-scary.mp3',-7,dur=1.1,fadeout=0.5); cue(J3,'tr-boom-dark.mp3',-16); cue(wt(18,1),'es-fist-single.mp3',-14)
-cue(b(19),'heartbeat-phone.wav',-22,dur=e(19)-b(19),fadein=0.3,fadeout=0.3); cue(wt(19,2)+0.1,'key-lock.mp3',-14); cue(wt(19,4),'skin-rub.mp3',-22,dur=0.9,fadeout=0.3); cue(wt(19,6)+0.05,'es-bells-small.mp3',-20,dur=1.2,fadeout=0.5)
+cue(b(19),'heartbeat-phone.wav',-22,dur=e(19)-b(19),fadein=0.3,fadeout=0.3); cue(wt(19,2)+0.1,'key-lock.mp3',-14); cue(wt(19,4),'skin-rub.mp3',-22,dur=0.9,fadeout=0.3); cue(wt(19,6)+0.05,'es-bells-small.mp3',-20,skip=1.6,dur=1.2,fadeout=0.5)
 # 1987
 cue(wt(21,1),'wedding-cheer.mp3',-28,dur=e(21)-wt(21,1),fadein=0.4,fadeout=0.4); cue(wt(22,1)+0.35,'barefoot-run.mp3',-16,dur=max(0.6,wt(22,3)-wt(22,1)-0.3),fadeout=0.2)
 cue(wt(22,6),'es-whisper-swell.mp3',-24,dur=1.2,fadeout=0.4); cue(b(23)+0.2,'pen-scribble.mp3',-11,dur=0.7,fadeout=0.2); cue(wt(23,3),'pen-scribble.mp3',-9,dur=0.7,fadeout=0.2); cue(wt(23,5),'pen-scribble.mp3',-8,dur=0.7,fadeout=0.2)
 # the bill, the photo
 cue(wt(24,2),'ding.mp3',-25); cue(wt(24,3)+0.1,'paper-flip.mp3',-17); cue(wt(24,5),'coins-drop.mp3',-23,dur=0.9,fadeout=0.3)
-cue(b(25)+0.1,'skin-rub.mp3',-17,dur=1.0,fadeout=0.3); cue(b(25),'es-bells-small.mp3',-27,dur=1.4,fadeout=0.5); cue(wt(25,5),'heartbeat-phone.wav',-14,dur=max(0.4,J1-wt(25,5)-0.08),fadein=0.1,fadeout=0.05)
+cue(b(25)+0.1,'skin-rub.mp3',-17,dur=1.0,fadeout=0.3); cue(b(25),'es-bells-small.mp3',-27,skip=1.6,dur=1.4,fadeout=0.5); cue(wt(25,5),'heartbeat-phone.wav',-14,dur=max(0.4,J1-wt(25,5)-0.08),fadein=0.1,fadeout=0.05)
 cue(J1,'es-hit-loud.mp3',-6,dur=0.8,fadeout=0.4); cue(J1+0.02,'js-evil-impact.mp3',-15,dur=1.6,fadeout=0.6)
 cue(b(26),'es-fire.mp3',-20,skip=8,dur=J2-b(26),fadein=0.15,fadeout=0.05); cue(J2,'es-hit-scary.mp3',-8,dur=1.1,fadeout=0.5); cue(J2,'tr-boom-deep.mp3',-16)
 # the choice
 cue(b(28)-0.05,'ding.mp3',-24); cue(b(29)-0.05,'ding.mp3',-24); cue(b(30)-0.05,'ding.mp3',-24)
 cue(wt(28,1),'key-lock.mp3',-17); cue(wt(28,4),'es-fire.mp3',-22,skip=12,dur=e(28)-wt(28,4),fadein=0.3,fadeout=0.4)
-cue(wt(29,4)-0.2,'es-whisper-swell.mp3',-21,dur=1.5,fadeout=0.4); cue(wt(30,3),'tube-hum.mp3',-30,dur=e(30)-wt(30,3),fadein=0.2,fadeout=0.3); cue(wt(30,6),'es-bells-small.mp3',-22,dur=1.0,fadeout=0.4)
+cue(wt(29,4)-0.2,'es-whisper-swell.mp3',-21,dur=1.5,fadeout=0.4); cue(wt(30,3),'tube-hum.mp3',-30,dur=e(30)-wt(30,3),fadein=0.2,fadeout=0.3); cue(wt(30,6),'es-bells-small.mp3',-22,skip=1.6,dur=1.0,fadeout=0.4)
 cue(b(31),'es-whisper-f.mp3',-25,dur=0.9,fadeout=0.3); cue(wt(32,3),'typing.mp3',-22,dur=wt(32,6)-wt(32,3),fadeout=0.15); cue(wt(32,6),'es-whisper-swell.mp3',-22,dur=1.2,fadeout=0.4)
 cue(e(32)+0.3,'es-hit-scary.mp3',-14,dur=1.6,fadeout=0.8)
 finish([FL,J0,J1,J2,J3])

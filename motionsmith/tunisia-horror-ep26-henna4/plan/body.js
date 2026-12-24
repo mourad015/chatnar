@@ -12,7 +12,7 @@ const white = (c, T, t0) => { if (T < t0 + 0.04) { c.fillStyle = 'rgba(255,250,2
 // ---- hook
 S(0, (c, T, u) => cam(c, T, u, [540, 1010, 1.0], [540, 996, 1.1], () => K.palmMacro(c, T, { crawl: 0.9 * seg(T, 0.08, 1.0), swarm: 0.6, glow: 0.7 })), 'cut', 'hook');
 S(wt(0, 3), (c, T, u) => cam2(c, T, u, [540, 940, 1.0], [540, 932, 1.05], () => K.pointing(c, T, { mode: 'cloth', k: seg(T, wt(0, 3) - 0.1, wt(0, 3) + 0.35, enter), talk: talk(T, wt(0, 3), wt(0, 6)) })), 'cut', 'bkhour');
-S(wt(0, 6), (c, T, u) => cam(c, T, u, [500, 883, 1.45], [500, 883, 1.62], () => K.palmMacro(c, T, { crawl: 1, swarm: 1, glow: 1 })), 'cut', 'red');
+S(wt(0, 6) - 0.24, (c, T, u) => cam(c, T, u, [500, 883, 1.45], [500, 883, 1.62], () => K.palmMacro(c, T, { crawl: 1, swarm: 1, glow: 1 })), 'cut', 'red');
 S(FL, (c, T, u) => { cam(c, T, u, [540, 760, 1.0], [540, 760, 1.1], () => K.trayEyes(c, T), shake(T, FL, 26, 0.2)); white(c, T, FL); }, 'cut', 'red');
 S(FL + 0.17, (c, T, u) => cam2(c, T, u, [560, 1022, 1.14], [540, 1024, 1.1], () => K.prof(c, T, T, { fear: 0.9, open: 1.2, glow: '255,150,80', bg: () => K.roomBg(c, T, {}, 0.45) })), 'cut', 'hall');
 S(b(1), (c, T, u) => cam(c, T, u, [470, 936, 1.75], [560, 931, 1.85], () => K.palmMacro(c, T, { crawl: 0.5 + 0.5 * u, swarm: 0.4, glow: 0.6 })), 'cut', 'hook');
@@ -70,7 +70,7 @@ S(wt(23, 2), (c, T, u) => cam(c, T, u, [540, 950, 1.0], [520, 964, 1.12], () => 
 S(b(24), (c, T, u) => cam(c, T, u, [540, 960, 1.0], [540, 960, 1.15], () => K.palmMacro(c, T, { rub: 0.2 + 0.8 * seg(T, b(24), wt(24, 3)), glow: 0.2 })), 'cut', 'hall');
 S(wt(24, 3), (c, T, u) => cam2(c, T, u, [540, 910, 1.0], [560, 905, 1.08], () => K.nameStays(c, T, {}), shake(T, wt(24, 4), 9, 0.25)), 'cut', 'red');
 S(b(25), (c, T, u) => cam(c, T, u, [550, 941, 1.14], [560, 965, 1.3], () => K.palmMacro(c, T, { cy: 745, drop: seg(T, wt(25, 1), e(25), x => x), glow: 0.5 })), 'cut', 'hook');
-const W1 = (T, k, d = 0.3) => clamp((T - wt(26, k) + 0.06) / d), CS = e(26) + 0.1; // the couscous only if the voice leaves room after «حماتك»
+const W1 = (T, k, d = 0.3) => clamp((T - wt(26, k) + 0.06) / d), CS = b(27) - 1.2; // the couscous only if the voice leaves room after «حماتك»
 S(b(26), (c, T, u) => cam2(c, T, u, [540, 985, 1.02], [540, 975, 1.1], () => K.palmMacro(c, T, { cy: 745, dark: 1130, write: [W1(T, 0), W1(T, 1), W1(T, 2, 0.22), W1(T, 3)], glow: 0.6 })), 'cut', 'hook');
 if (b(27) - CS > 0.75) S(CS, (c, T, u) => cam(c, T, u, [540, 970, 1.0], [540, 949, 1.08], () => K.couscous(c, T, {})), 'cloth', 'bkhour');
 // ---- the three choices

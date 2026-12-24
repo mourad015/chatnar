@@ -53,7 +53,7 @@ cue(b(4),'steps-stone.mp3',-12,dur=wt(4,5)-b(4),fadeout=0.3); cue(wt(4,2)-0.05,'
 cue(b(5)+0.1,'es-creak-long.mp3',-16,dur=1.6,fadein=0.1,fadeout=0.4); cue(wt(5,2),'tube-hum.mp3',-30,dur=b(11)-wt(5,2),fadein=0.3,fadeout=0.4)
 cue(wt(6,6)-0.1,'ghost-whispers.mp3',-15,dur=b(8)-wt(6,6),fadein=0.3,fadeout=0.6)
 cue(wt(8,2),'paper-flip.mp3',-18); cue(wt(8,3),'tr-boom-dark.mp3',-21); cue(wt(9,5)-0.1,'es-whisper-swell.mp3',-17,dur=1.6,fadeout=0.4)
-cue(wt(9,7),'es-bells-small.mp3',-26,dur=1.3,fadein=0.1,fadeout=0.5); cue(b(10),'ghost-whispers.mp3',-21,skip=6,dur=e(10)-b(10),fadein=0.2,fadeout=0.4)
+cue(wt(9,7),'es-bells-small.mp3',-26,skip=1.6,dur=1.3,fadein=0.1,fadeout=0.5); cue(b(10),'ghost-whispers.mp3',-21,skip=6,dur=e(10)-b(10),fadein=0.2,fadeout=0.4)
 # Habiba
 cue(b(11),'steps-stone.mp3',-6,dur=J1-b(11),fadeout=0.05); cue(J1,'es-hit-scary.mp3',-8,dur=1.2,fadeout=0.5); cue(J1,'dark-thud.mp3',-18)
 cue(b(12),'heartbeat-phone.wav',-15,dur=min(2.4,e(12)-b(12)),fadein=0.2,fadeout=0.3); cue(b(13),'join-chime.mp3',-26,dur=1.4,fadeout=0.6)

@@ -88,7 +88,7 @@ cue(b(28),'skin-rub.mp3',-22,dur=1.0,fadein=0.1,fadeout=0.2); cue(J3,'es-hit-sca
 cue(wt(29,3),'pen-scribble.mp3',-13,dur=0.8,fadeout=0.1); cue(wt(29,5),'barefoot-run.mp3',-19,dur=wt(29,6)-wt(29,5),fadeout=0.15); cue(wt(29,6),'wind-eerie.mp3',-24,dur=b(30)-wt(29,6),fadein=0.2,fadeout=0.4)
 cue(b(30),'heartbeat-phone.wav',-20,dur=wt(30,3)-b(30),fadein=0.1,fadeout=0.2); cue(wt(30,8),'key-lock.mp3',-19,dur=0.9,fadeout=0.3); cue(wt(30,10),'drips.mp3',-16,skip=40,dur=1.0,fadeout=0.4)
 # ---- سارة, and the house that posts for you
-cue(wt(31,1),'es-vibrate.mp3',-20,dur=1.0,fadeout=0.2); cue(wt(31,2),'msg-tone.mp3',-18); cue(wt(33,1),'record-scratch.mp3',-24,dur=0.6,fadeout=0.2)
+cue(wt(31,1),'phone-buzz.wav',-20,dur=1.0,fadeout=0.2); cue(wt(31,2),'msg-tone.mp3',-18); cue(wt(33,1),'record-scratch.mp3',-24,dur=0.6,fadeout=0.2)
 cue(wt(34,2),'join-chime.mp3',-24,dur=0.9,fadeout=0.4); cue(wt(34,3),'pen-scribble.mp3',-16,skip=2,dur=1.6,fadeout=0.3); cue(wt(34,7),'es-whisper-f.mp3',-22,skip=2,dur=0.8,fadeout=0.3)
 # ---- the choice
 for i in (36,37,38): cue(b(i)-0.05,'ding.mp3',-24)

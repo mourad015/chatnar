@@ -70,7 +70,7 @@ cue(b(21),'es-whisper-swell.mp3',-22,dur=1.4,fadeout=0.4); cue(wt(21,2),'pen-scr
 # the family, the knees, the new line
 cue(b(22),'camera-flash.mp3',-20,dur=1.0,fadeout=0.4); cue(wt(22,2),'ding.mp3',-22); cue(wt(22,4),'ding.mp3',-22)
 cue(wt(23,2),'heartbeat-phone.wav',-14,dur=1.6,fadeout=0.4); cue(b(24),'skin-rub.mp3',-18,dur=wt(24,3)-b(24),fadeout=0.2); cue(wt(24,4),'tr-boom-deep.mp3',-19)
-cue(wt(25,1),'pen-scribble.mp3',0,dur=e(25)-wt(25,1),fadein=0.1,fadeout=0.2); cue(b(26),'pen-scribble.mp3',0,dur=wt(26,2)-b(26),fadeout=0.2); cue(wt(26,3),'es-bells-small.mp3',-22,dur=1.4,fadeout=0.6)
+cue(wt(25,1),'pen-scribble.mp3',0,dur=e(25)-wt(25,1),fadein=0.1,fadeout=0.2); cue(b(26),'pen-scribble.mp3',0,dur=wt(26,2)-b(26),fadeout=0.2); cue(wt(26,3),'es-bells-small.mp3',-22,skip=1.6,dur=1.4,fadeout=0.6)
 # the choice
 cue(b(28)-0.3,'ding.mp3',-24); cue(b(29)-0.3,'ding.mp3',-24); cue(b(30)-0.3,'ding.mp3',-24)
 cue(wt(28,4),'swish-harsh.mp3',-24); cue(wt(28,10),'es-hit-scary.mp3',-16,dur=1.0,fadeout=0.5); cue(wt(29,4),'clock-tick.mp3',-22,dur=wt(29,8)-wt(29,4),fadeout=0.2); cue(wt(29,8),'skin-rub.mp3',-20,dur=1.2,fadeout=0.3)

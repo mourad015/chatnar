@@ -68,7 +68,8 @@ S(wt(17, 3), (c, T, u) => cam(c, T, u, [540, 1130, 1.0], [540, 1190, 1.08], () =
 S(wt(17, 5) - 0.1, (c, T, u) => cam(c, T, u, [500, 1440, 1.35], [480, 1470, 1.45], () => anklets(c, T, T, { k: 0.75 + 0.25 * u })), 'cut', 'night');
 const J3 = b(18);
 S(J3, (c, T, u) => { cam(c, T, u, [540, 900, 1.05], [560, 740, 1.28], () => glassDoor(c, T, T, { her: 1, eyes: 0.3 + 0.7 * u, palm: seg(T, wt(18, 1), wt(18, 1) + 0.12) , smoke: 0.6 }), shake(T, wt(18, 1), 12, 0.35)); redWash(c, T, J3); }, 'cut', 'red');
-S(e(18) - 0.05, (c, T, u) => cam(c, T, u, [540, 860, 1.0], [540, 860, 1.12], () => eyeMacro(c, T, T, { open: seg(T, e(18) - 0.05, e(18) + 0.12, x => x), fear: 1, light: '150,170,255' })), 'cut', 'night');
+const EYE = b(19) - 0.62;
+S(EYE, (c, T, u) => cam(c, T, u, [540, 860, 1.0], [540, 860, 1.12], () => eyeMacro(c, T, T, { open: seg(T, EYE, EYE + 0.17, x => x), fear: 1, light: '150,170,255' })), 'cut', 'night');
 S(b(19), (c, T, u) => old(c, T, () => cam(c, T, u, [640, 860, 1.5], [650, 850, 1.72], () => ankleSnap(c, T, { lock: wt(19, 2) + 0.12 }), shake(T, wt(19, 2) + 0.12, 9, 0.25))), 'cut', 'memory');
 S(wt(19, 4) - 0.3, (c, T, u) => cam(c, T, u, [540, 1000, 1.0], [560, 960, 1.06], () => blanketAnkle(c, T, T, { k: seg(T, wt(19, 4), wt(19, 6) + 0.05, x => x) })), 'cut', 'night');
 S(wt(19, 6) + 0.1, (c, T, u) => cam(c, T, u, [640, 920, 1.55], [640, 910, 1.75], () => blanketAnkle(c, T, T, { k: 1 })), 'cut', 'night');
