@@ -37,9 +37,11 @@ S(b(6), (c, T, u) => cam(c, T, u, [540, 960, 1.0], [540, 900, 1.12], () => WALL(
 S(wt(6, 6) - 0.05, (c, T, u) => cam(c, T, u, [540, 900, 1.0], [540, 880, 1.14], () => INSIDE(c, T, { k: seg(T, wt(6, 6) - 0.05, wt(6, 7) + 0.3) }), shake(T, wt(6, 7), 7, 1.0)), 'cut', 'bkhour'); // from inside the shelf
 S(b(7), (c, T, u) => cam(c, T, u, [540, 880, 1.0], [540, 850, 1.12], () => FACEM(c, T, { k: seg(T, b(7) + 0.05, wt(7, 2) + 0.05), eye: seg(T, wt(7, 2) + 0.12, wt(7, 2) + 0.42) })), 'cut', 'night'); // the hair remembers a face
 S(b(8), (c, T, u) => cam(c, T, u, [540, 860, 1.0], [540, 850, 1.12], () => EMPTY(c, T, { open: seg(T, wt(8, 2), wt(8, 2) + 0.38) })), 'cut', 'bkhour');
+S(wt(8, 3) - 0.04, (c, T, u) => cam(c, T, u, [540, 900, 1.5], [540, 910, 1.66], () => EMPTY(c, T, { open: 1 }), shake(T, wt(8, 3), 9, 0.25)), 'cut', 'bkhour');
 S(b(9), (c, T, u) => cam(c, T, u, [540, 900, 1.06], [540, 910, 1.18], () => NAJ(c, T, { ghost: 0 })), 'cut', 'bkhour');
 S(wt(9, 5) - 0.05, (c, T, u) => cam(c, T, u, [540, 900, 1.0], [540, 880, 1.1], () => NAJ(c, T, { ghost: seg(T, wt(9, 5) - 0.05, wt(9, 6) + 0.1) })), 'cut', 'night');
 S(b(10), (c, T, u) => cam(c, T, u, [560, 900, 1.0], [600, 890, 1.24], () => whisperEar(c, T, T, { lean: 0.1 + 0.9 * seg(T, b(10), wt(10, 1) + 0.2) })), 'cut', 'bkhour');
+S(wt(10, 1) - 0.05, (c, T, u) => cam(c, T, u, [620, 880, 1.45], [640, 875, 1.62], () => whisperEar(c, T, T, { lean: 0.1 + 0.9 * seg(T, b(10), wt(10, 1) + 0.2) })), 'cut', 'bkhour');
 // ---------------- Habiba comes ----------------
 S(Math.min(b(11), wt(11, 1) - 0.6), (c, T, u) => cam(c, T, u, [560, 1000, 1.05], [560, 1000, 1.15], () => STEPS(c, T, { k: seg(T, wt(11, 1) - 0.6, wt(11, 1), decel) })), 'cut', 'night');
 S(wt(11, 1), (c, T, u) => cam(c, T, u, [540, 900, 1.0], [540, 870, 1.14], () => doorway(c, T, T), shake(T, wt(11, 1), 14, 0.3)), 'cut', 'red');
