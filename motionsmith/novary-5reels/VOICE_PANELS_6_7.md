@@ -1,4 +1,4 @@
-# 2 more NOVARY reels: voice panels (same voice as reels 2 to 5: Yasmin, ElevenLabs)
+# 2 more NOVARY reels: voice panels (Google AI Studio, one voice: Zali)
 
 One script = one file. Save under the given name in `motionsmith/novary-5reels/vo/` and push after EACH file.
 
