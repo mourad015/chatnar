@@ -6,7 +6,7 @@
 {
 "t": 0,
 "file": "../assets/music/lv/es-miasma_120_7.4_q.wav",
-"gain": -24.1,
+"gain": -25.7,
 "align": "start",
 "dur": 7.4,
 "fadein": 0.3,
@@ -80,13 +80,13 @@
 {
 "t": 7.3,
 "file": "../assets/sfx/swish-bright.mp3",
-"gain": -26,
+"gain": -14,
 "align": "start"
 },
 {
 "t": 7.5,
 "file": "../assets/music/lv/es-spiral_15_22.94_q.wav",
-"gain": -19.2,
+"gain": -19.4,
 "align": "start",
 "dur": 22.94,
 "fadein": 0.5,
@@ -133,7 +133,7 @@
 {
 "t": 19.77,
 "file": "../assets/sfx/swish-bright.mp3",
-"gain": -26,
+"gain": -14,
 "align": "start"
 },
 {
@@ -153,7 +153,7 @@
 {
 "t": 25.101,
 "file": "../assets/sfx/swish-bright.mp3",
-"gain": -26,
+"gain": -14,
 "align": "start"
 },
 {
@@ -173,7 +173,7 @@
 {
 "t": 30.44,
 "file": "../assets/music/lv/es-i-cant-see_0_6.5_q.wav",
-"gain": -23.4,
+"gain": -27.0,
 "align": "start",
 "dur": 6.495999999999999,
 "fadein": 1.0,
@@ -229,7 +229,7 @@
 {
 "t": 38.713,
 "file": "../assets/music/lv/es-miasma_30_29.89_q.wav",
-"gain": -22.7,
+"gain": -22.1,
 "align": "start",
 "dur": 29.886999999999993,
 "fadein": 0.8,
@@ -304,35 +304,10 @@
 },
 {
 "t": 57.723,
-"file": "../assets/sfx/es-bells-small.mp3",
-"gain": -21,
+"file": "../assets/sfx/anklet-steps.wav",
+"gain": -17,
 "align": "start",
-"dur": 0.5,
-"fadeout": 0.15
-},
-{
-"t": 58.343,
-"file": "../assets/sfx/es-bells-small.mp3",
-"gain": -21,
-"align": "start",
-"dur": 0.5,
-"fadeout": 0.15
-},
-{
-"t": 58.963,
-"file": "../assets/sfx/es-bells-small.mp3",
-"gain": -21,
-"align": "start",
-"dur": 0.5,
-"fadeout": 0.15
-},
-{
-"t": 59.583,
-"file": "../assets/sfx/es-bells-small.mp3",
-"gain": -21,
-"align": "start",
-"dur": 0.5,
-"fadeout": 0.15
+"fadeout": 0.2
 },
 {
 "t": 60.052,
@@ -343,14 +318,6 @@
 "fadein": 0.3,
 "fadeout": 0.04,
 "skip": 0
-},
-{
-"t": 60.203,
-"file": "../assets/sfx/es-bells-small.mp3",
-"gain": -21,
-"align": "start",
-"dur": 0.5,
-"fadeout": 0.15
 },
 {
 "t": 62.53,
@@ -399,7 +366,7 @@
 {
 "t": 68.8,
 "file": "../assets/music/lv/es-miasma_112_24.89_q.wav",
-"gain": -20.9,
+"gain": -21.9,
 "align": "start",
 "dur": 24.885000000000005,
 "fadein": 0.8,
@@ -424,7 +391,7 @@
 {
 "t": 80.343,
 "file": "../assets/sfx/swish-bright.mp3",
-"gain": -26,
+"gain": -14,
 "align": "start"
 },
 {
@@ -438,7 +405,7 @@
 {
 "t": 84.62,
 "file": "../assets/sfx/pen-scribble.mp3",
-"gain": -21,
+"gain": -8,
 "align": "start",
 "dur": 0.6,
 "fadeout": 0.2
@@ -446,7 +413,7 @@
 {
 "t": 86.89,
 "file": "../assets/sfx/pen-scribble.mp3",
-"gain": -21,
+"gain": -8,
 "align": "start",
 "dur": 0.6,
 "fadeout": 0.2
@@ -495,7 +462,7 @@
 {
 "t": 95.574,
 "file": "../assets/music/lv/es-i-cant-see_30_5.29_q.wav",
-"gain": -20.0,
+"gain": -20.6,
 "align": "start",
 "dur": 5.285999999999987,
 "fadein": 0.8,
@@ -524,7 +491,7 @@
 {
 "t": 100.86,
 "file": "../assets/music/lv/es-sleep-forever_10_25.88_q.wav",
-"gain": -19.5,
+"gain": -22.6,
 "align": "start",
 "dur": 25.879999999999995,
 "fadein": 1.5,

@@ -21,7 +21,7 @@ cue(b(27),'es-sleep-forever.mp3',g('vote',-19),skip=10,dur=D-b(27),fadein=1.5,fa
 # ---- transitions
 for s in SH[1:]:
     t,tr=s['t'],s['tr']
-    if tr.startswith('whip'): cue(t-0.2,'swish-bright.mp3',-26)
+    if tr.startswith('whip'): cue(t-0.2,'swish-bright.mp3',-14)
     elif tr=='zoom': cue(t-0.25,'swish-harsh.mp3',-27)
     elif tr=='flash': cue(t-0.05,'camera-flash.mp3',-26)
     elif tr in('cloth','fog'): cue(t-0.35,'whoosh-reverse.mp3',-27)
@@ -42,12 +42,11 @@ cue(wt(13,5),'es-fire.mp3',-18,dur=1.8,fadein=0.1,fadeout=0.5)
 # ---- the keys, three nights
 cue(wt(14,3),'coins-drop.mp3',-24,dur=0.8,fadeout=0.3); cue(wt(14,6),'es-key-turn.mp3',-18); cue(wt(15,3),'es-whisper-swell.mp3',-26,dur=1.2,fadeout=0.3)
 cue(wt(16,3),'skin-rub.mp3',-19,dur=2.1,fadeout=0.5)
-t=wt(17,3)
-while t<e(17)+0.8: cue(t,'es-bells-small.mp3',-21,dur=0.5,fadeout=0.15); t+=0.62
+cue(wt(17,3),'anklet-steps.wav',-17,fadeout=0.2) # anklets walking (make_anklet.py)
 cue(b(18),'heartbeat.mp3',-23,dur=e(19)-b(18),fadein=0.3,fadeout=0.3); cue(62.818,'es-key-turn.mp3',-13); cue(b(19),'es-creak-long.mp3',-16,dur=e(19)-b(19)+0.6,fadeout=0.4)
 # ---- the room, the list
 cue(b(20),'es-fire.mp3',-27,skip=10,dur=e(24)-0.1-b(20),fadein=0.6,fadeout=0.1); cue(wt(21,5),'es-whisper-swell.mp3',-24,dur=1.4,fadeout=0.4)
-cue(b(22)+0.3,'pen-scribble.mp3',-21,dur=0.6,fadeout=0.2); cue(b(23)+0.3,'pen-scribble.mp3',-21,dur=0.6,fadeout=0.2); cue(b(24),'drips.mp3',-20,dur=e(24)-b(24),fadein=0.3,fadeout=0.1)
+cue(b(22)+0.3,'pen-scribble.mp3',-8,dur=0.6,fadeout=0.2); cue(b(23)+0.3,'pen-scribble.mp3',-8,dur=0.6,fadeout=0.2); cue(b(24),'drips.mp3',-20,dur=e(24)-b(24),fadein=0.3,fadeout=0.1)
 cue(J1,'es-hit-loud.mp3',-6,dur=0.8,fadeout=0.4); cue(J1+0.02,'js-evil-impact.mp3',-15); cue(J1,'drips.mp3',-14,dur=1.4,fadeout=0.5)
 cue(J2,'es-hit-scary.mp3',-11,dur=1.0,fadeout=0.4); cue(J2,'tr-boom-dark.mp3',-15)
 # ---- the choice
