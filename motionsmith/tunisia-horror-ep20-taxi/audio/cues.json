@@ -5,8 +5,8 @@
 "cues": [
 {
 "t": 0,
-"file": "../assets/music/lv/es-miasma_120_8.86.wav",
-"gain": -23.5,
+"file": "../assets/music/lv/es-miasma_120_8.86_q.wav",
+"gain": -23.2,
 "align": "start",
 "dur": 8.855,
 "fadein": 0.3,
@@ -75,8 +75,8 @@
 },
 {
 "t": 8.955,
-"file": "../assets/music/lv/es-i-cant-see_0_12.37.wav",
-"gain": -24.1,
+"file": "../assets/music/lv/es-i-cant-see_0_12.37_q.wav",
+"gain": -24.3,
 "align": "start",
 "dur": 12.374,
 "fadein": 0.8,
@@ -95,7 +95,7 @@
 "file": "../assets/sfx/wind-eerie.mp3",
 "gain": -28,
 "align": "start",
-"dur": 7.386000000000001,
+"dur": 7.645000000000001,
 "fadein": 0.5,
 "fadeout": 0.5
 },
@@ -110,7 +110,7 @@
 "fadeout": 0.4
 },
 {
-"t": 16.141,
+"t": 16.4,
 "file": "../assets/sfx/swish-bright.mp3",
 "gain": -26,
 "align": "start"
@@ -135,8 +135,8 @@
 },
 {
 "t": 21.329,
-"file": "../assets/music/lv/es-spiral_15_10.25.wav",
-"gain": -23.7,
+"file": "../assets/music/lv/es-spiral_15_10.25_q.wav",
+"gain": -24.2,
 "align": "start",
 "dur": 10.251999999999999,
 "fadein": 0.5,
@@ -178,8 +178,8 @@
 },
 {
 "t": 31.581,
-"file": "../assets/music/lv/es-miasma_30_23.88.wav",
-"gain": -23.4,
+"file": "../assets/music/lv/es-miasma_30_23.88_q.wav",
+"gain": -23.7,
 "align": "start",
 "dur": 23.881000000000004,
 "fadein": 0.8,
@@ -201,9 +201,9 @@
 "gain": -25,
 "align": "start",
 "skip": 4,
-"dur": 52.405,
+"dur": 34.374,
 "fadein": 0.5,
-"fadeout": 0.8
+"fadeout": 0.9
 },
 {
 "t": 31.581,
@@ -268,18 +268,40 @@
 "file": "../assets/sfx/heartbeat.mp3",
 "gain": -32.0,
 "align": "start",
-"dur": 7.321000000000005,
+"dur": 2.518,
 "fadein": 0.2,
-"fadeout": 0.3
+"fadeout": 0.04,
+"skip": 0
+},
+{
+"t": 44.958,
+"file": "../assets/sfx/heartbeat.mp3",
+"gain": -32.0,
+"align": "start",
+"dur": 2.518,
+"fadein": 0.04,
+"fadeout": 0.04,
+"skip": 0
+},
+{
+"t": 47.436,
+"file": "../assets/sfx/heartbeat.mp3",
+"gain": -32.0,
+"align": "start",
+"dur": 2.365,
+"fadein": 0.04,
+"fadeout": 0.3,
+"skip": 0
 },
 {
 "t": 49.081,
 "file": "../assets/sfx/es-engine-idle.mp3",
 "gain": -31,
 "align": "start",
-"dur": 34.905,
+"dur": 18.022,
 "fadein": 0.5,
-"fadeout": 1.0
+"fadeout": 0.9,
+"skip": 0
 },
 {
 "t": 49.816,
@@ -294,6 +316,12 @@
 "align": "start",
 "dur": 1.2,
 "fadeout": 0.3
+},
+{
+"t": 53.521,
+"file": "../assets/sfx/swish-bright.mp3",
+"gain": -26,
+"align": "start"
 },
 {
 "t": 55.762,
@@ -319,12 +347,22 @@
 },
 {
 "t": 56.962,
-"file": "../assets/music/lv/es-i-cant-see_95_27.02.wav",
-"gain": -22.7,
+"file": "../assets/music/lv/es-miasma_112_27.02_q.wav",
+"gain": -21.7,
 "align": "start",
 "dur": 27.024,
 "fadein": 0.8,
 "fadeout": 0.6
+},
+{
+"t": 65.055,
+"file": "../assets/sfx/es-rain-car.mp3",
+"gain": -25,
+"align": "start",
+"skip": 1.0,
+"dur": 18.931,
+"fadein": 0.9,
+"fadeout": 0.8
 },
 {
 "t": 65.748,
@@ -340,6 +378,16 @@
 "dur": 1.6,
 "fadein": 0.2,
 "fadeout": 0.4
+},
+{
+"t": 66.203,
+"file": "../assets/sfx/es-engine-idle.mp3",
+"gain": -31,
+"align": "start",
+"dur": 17.022,
+"fadein": 0.9,
+"fadeout": 0.9,
+"skip": 1.0
 },
 {
 "t": 67.577,
@@ -403,6 +451,16 @@
 "fadeout": 0.4
 },
 {
+"t": 82.325,
+"file": "../assets/sfx/es-engine-idle.mp3",
+"gain": -31,
+"align": "start",
+"dur": 1.661,
+"fadein": 0.9,
+"fadeout": 1.0,
+"skip": 1.0
+},
+{
 "t": 83.886,
 "file": "../assets/sfx/dark-thud.mp3",
 "gain": -25,
@@ -410,8 +468,8 @@
 },
 {
 "t": 83.986,
-"file": "../assets/music/lv/es-sleep-forever_10_24.85.wav",
-"gain": -19.7,
+"file": "../assets/music/lv/es-sleep-forever_10_24.85_q.wav",
+"gain": -20.3,
 "align": "start",
 "dur": 24.854,
 "fadein": 1.5,

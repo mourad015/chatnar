@@ -1,5 +1,5 @@
 import json, sys, os
-from level_music import level
+from level_music import level, chain
 BJ=json.load(open("../plan/beats.json")); B=BJ["phrases"]; SH=json.load(open("../plan/shots.json"))
 b=lambda i:B[i]["start"]; e=lambda i:B[i]["end"]; wt=lambda i,k:B[i]["words"][min(k,len(B[i]["words"])-1)]["t"]
 D=float(open("../src/data.js").read().split("DURATION = ")[1].split(";")[0]); C=[]
@@ -23,6 +23,7 @@ def finish(SC):
     for c in C:
         if "/music/" not in c["file"] and any(j-0.1<=c["t"]<=j+0.3 for j in SC): c["gain"]-=EXTRA
     if len(sys.argv)>1: C=[c for c in C if "/music/" in c["file"] or "drone" in c["file"]]
+    C=chain(C)
     C=[level(c) if "/music/" in c["file"] else c for c in C] # steady bed
     C.sort(key=lambda c:c["t"])
     d=dict(duration=D,fps=30,out="../renders/audio" if len(sys.argv)<2 else "../cache/mus",cues=C)
@@ -37,7 +38,7 @@ cue(b(3),'es-i-cant-see.mp3',g('station',-6),skip=0,dur=b(6)-b(3),fadein=0.8,fad
 cue(b(6),'es-spiral.mp3',g('brain',-15),skip=15,dur=b(9)-b(6),fadein=0.5,fadeout=0.6)
 cue(b(9),'es-miasma.mp3',g('taxi',-15),skip=30,dur=J1-0.3-b(9),fadein=0.8,fadeout=0.12)
 cue(b(9),'drone-deep.mp3',-28,skip=20,dur=J1-0.3-b(9),fadein=1.5,fadeout=0.12)
-cue(J1+1.2,'es-i-cant-see.mp3',g('girl',-9),skip=95,dur=b(22)-(J1+1.2),fadein=0.8,fadeout=0.6)
+cue(J1+1.2,'es-miasma.mp3',g('girl',-9),skip=112,dur=b(22)-(J1+1.2),fadein=0.8,fadeout=0.6)
 cue(b(22),'es-sleep-forever.mp3',g('vote',-19),skip=10,dur=D-b(22),fadein=1.5,fadeout=1.8)
 transitions()
 # ambience: rain at the station, rain on the roof and the old engine inside

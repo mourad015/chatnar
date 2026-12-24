@@ -1,5 +1,5 @@
 import json, sys, os
-from level_music import level
+from level_music import level, chain
 BJ=json.load(open("../plan/beats.json")); B=BJ["phrases"]; SH=json.load(open("../plan/shots.json"))
 b=lambda i:B[i]["start"]; e=lambda i:B[i]["end"]; wt=lambda i,k:B[i]["words"][min(k,len(B[i]["words"])-1)]["t"]
 D=float(open("../src/data.js").read().split("DURATION = ")[1].split(";")[0]); C=[]
@@ -23,6 +23,7 @@ def finish(SC):
     for c in C:
         if "/music/" not in c["file"] and any(j-0.1<=c["t"]<=j+0.3 for j in SC): c["gain"]-=EXTRA
     if len(sys.argv)>1: C=[c for c in C if "/music/" in c["file"] or "drone" in c["file"]]
+    C=chain(C)
     C=[level(c) if "/music/" in c["file"] else c for c in C] # steady bed
     C.sort(key=lambda c:c["t"])
     d=dict(duration=D,fps=30,out="../renders/audio" if len(sys.argv)<2 else "../cache/mus",cues=C)

@@ -5,8 +5,8 @@
 "cues": [
 {
 "t": 0,
-"file": "../assets/music/lv/es-miasma_120_7.4.wav",
-"gain": -24.2,
+"file": "../assets/music/lv/es-miasma_120_7.4_q.wav",
+"gain": -24.1,
 "align": "start",
 "dur": 7.4,
 "fadein": 0.3,
@@ -85,8 +85,8 @@
 },
 {
 "t": 7.5,
-"file": "../assets/music/lv/es-spiral_15_22.94.wav",
-"gain": -18.4,
+"file": "../assets/music/lv/es-spiral_15_22.94_q.wav",
+"gain": -19.2,
 "align": "start",
 "dur": 22.94,
 "fadein": 0.5,
@@ -172,8 +172,8 @@
 },
 {
 "t": 30.44,
-"file": "../assets/music/lv/es-i-cant-see_0_6.5.wav",
-"gain": -23.3,
+"file": "../assets/music/lv/es-i-cant-see_0_6.5_q.wav",
+"gain": -23.4,
 "align": "start",
 "dur": 6.495999999999999,
 "fadein": 1.0,
@@ -228,8 +228,8 @@
 },
 {
 "t": 38.713,
-"file": "../assets/music/lv/es-miasma_30_29.89.wav",
-"gain": -22.4,
+"file": "../assets/music/lv/es-miasma_30_29.89_q.wav",
+"gain": -22.7,
 "align": "start",
 "dur": 29.886999999999993,
 "fadein": 0.8,
@@ -293,8 +293,8 @@
 "file": "../assets/sfx/skin-rub.mp3",
 "gain": -19,
 "align": "start",
-"dur": 2.9030000000000014,
-"fadeout": 0.4
+"dur": 2.1,
+"fadeout": 0.5
 },
 {
 "t": 55.69,
@@ -339,9 +339,10 @@
 "file": "../assets/sfx/heartbeat.mp3",
 "gain": -23,
 "align": "start",
-"dur": 8.155999999999999,
+"dur": 2.518,
 "fadein": 0.3,
-"fadeout": 0.3
+"fadeout": 0.04,
+"skip": 0
 },
 {
 "t": 60.203,
@@ -352,10 +353,30 @@
 "fadeout": 0.15
 },
 {
+"t": 62.53,
+"file": "../assets/sfx/heartbeat.mp3",
+"gain": -23,
+"align": "start",
+"dur": 2.518,
+"fadein": 0.04,
+"fadeout": 0.04,
+"skip": 0
+},
+{
 "t": 62.818,
 "file": "../assets/sfx/es-key-turn.mp3",
 "gain": -13,
 "align": "start"
+},
+{
+"t": 65.008,
+"file": "../assets/sfx/heartbeat.mp3",
+"gain": -23,
+"align": "start",
+"dur": 2.518,
+"fadein": 0.04,
+"fadeout": 0.04,
+"skip": 0
 },
 {
 "t": 66.251,
@@ -366,11 +387,21 @@
 "fadeout": 0.4
 },
 {
-"t": 68.8,
-"file": "../assets/music/lv/es-i-cant-see_95_25.17.wav",
-"gain": -22.0,
+"t": 67.486,
+"file": "../assets/sfx/heartbeat.mp3",
+"gain": -23,
 "align": "start",
-"dur": 25.174000000000007,
+"dur": 0.722,
+"fadein": 0.04,
+"fadeout": 0.3,
+"skip": 0
+},
+{
+"t": 68.8,
+"file": "../assets/music/lv/es-miasma_112_24.89_q.wav",
+"gain": -20.9,
+"align": "start",
+"dur": 24.885000000000005,
 "fadein": 0.8,
 "fadeout": 0.12
 },
@@ -380,9 +411,9 @@
 "gain": -27,
 "align": "start",
 "skip": 10,
-"dur": 25.174000000000007,
+"dur": 24.486,
 "fadein": 0.6,
-"fadeout": 0.1
+"fadeout": 0.9
 },
 {
 "t": 70.309,
@@ -430,7 +461,17 @@
 "fadeout": 0.1
 },
 {
-"t": 94.474,
+"t": 92.386,
+"file": "../assets/sfx/es-fire.mp3",
+"gain": -27,
+"align": "start",
+"skip": 1.0,
+"dur": 1.299,
+"fadein": 0.9,
+"fadeout": 0.1
+},
+{
+"t": 94.174,
 "file": "../assets/sfx/es-hit-loud.mp3",
 "gain": -12.0,
 "align": "start",
@@ -438,7 +479,7 @@
 "fadeout": 0.4
 },
 {
-"t": 94.474,
+"t": 94.174,
 "file": "../assets/sfx/drips.mp3",
 "gain": -20.0,
 "align": "start",
@@ -446,17 +487,17 @@
 "fadeout": 0.5
 },
 {
-"t": 94.494,
+"t": 94.194,
 "file": "../assets/sfx/js-evil-impact.mp3",
 "gain": -21.0,
 "align": "start"
 },
 {
-"t": 95.874,
-"file": "../assets/music/lv/es-i-cant-see_140_4.99.wav",
-"gain": -23.3,
+"t": 95.574,
+"file": "../assets/music/lv/es-i-cant-see_30_5.29_q.wav",
+"gain": -20.0,
 "align": "start",
-"dur": 4.98599999999999,
+"dur": 5.285999999999987,
 "fadein": 0.8,
 "fadeout": 0.6
 },
@@ -482,8 +523,8 @@
 },
 {
 "t": 100.86,
-"file": "../assets/music/lv/es-sleep-forever_10_25.88.wav",
-"gain": -18.9,
+"file": "../assets/music/lv/es-sleep-forever_10_25.88_q.wav",
+"gain": -19.5,
 "align": "start",
 "dur": 25.879999999999995,
 "fadein": 1.5,
