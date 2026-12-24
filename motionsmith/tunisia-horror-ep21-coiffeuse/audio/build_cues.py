@@ -11,7 +11,7 @@ g=lambda k,v:G.get(k,v)
 def transitions():
     for s in SH[1:]:
         t,tr=s["t"],s["tr"]
-        if tr.startswith("whip"): cue(t-0.2,"swish-bright.mp3",-26)
+        if tr.startswith("whip"): cue(t-0.2,"swish-bright.mp3",-14)
         elif tr=="zoom": cue(t-0.25,"swish-harsh.mp3",-27)
         elif tr=="flash": cue(t-0.05,"camera-flash.mp3",-26)
         elif tr in("cloth","fog"): cue(t-0.35,"whoosh-reverse.mp3",-27)
@@ -46,13 +46,13 @@ cue(0.0,'es-hit-scary.mp3',-16,dur=1.4,fadeout=0.6); cue(0.0,'es-hairdryer.mp3',
 cue(FL-0.02,'es-hit-loud.mp3',-10,dur=0.6,fadeout=0.3); cue(FL,'es-whisper-f.mp3',-20,dur=0.6,fadeout=0.2); cue(FL,'tr-boom-deep.mp3',-18)
 # story, brain
 cue(b(3),'cafe-walla.mp3',-30,dur=e(3)-b(3),fadein=0.3,fadeout=0.3); cue(b(4),'msg-tone.mp3',-18); cue(wt(4,8),'pops.mp3',-19)
-cue(b(7),'record-scratch.mp3',-19,dur=1.0,fadeout=0.2); cue(wt(7,5),'coins-drop.mp3',-24,dur=1.0,fadeout=0.3); cue(wt(7,9)+0.3,'goat.mp3',-20,dur=1.2,fadeout=0.4)
+cue(b(7),'record-scratch.mp3',-19,dur=1.0,fadeout=0.2); cue(wt(7,5),'coins-drop.mp3',-16,dur=1.0,fadeout=0.3); cue(wt(7,9)+0.3,'goat.mp3',-20,dur=1.2,fadeout=0.4)
 # salon
 cue(b(8),'steps-stone.mp3',-22,dur=1.4,fadeout=0.3); cue(wt(8,3),'es-whisper-swell.mp3',-17,dur=1.2,fadeout=0.3)
 cue(b(9),'es-hairdryer.mp3',-28,dur=e(11)-b(9),fadein=0.4,fadeout=0.5)
 cue(b(12),'es-scissors.mp3',-15,dur=3.0,fadeout=0.4); cue(wt(12,5),'paper-flip.mp3',-20)
-cue(b(15),'skin-rub.mp3',-22,dur=1.0,fadeout=0.3); cue(wt(15,4),'pen-scribble.mp3',-18,dur=e(15)-wt(15,4)+0.2,fadeout=0.2)
-cue(J0,'es-hit-scary.mp3',-12,dur=1.0,fadeout=0.4); cue(J0,'es-whisper-swell.mp3',-24,dur=1.2,fadeout=0.3)
+cue(b(15),'skin-rub.mp3',-22,dur=1.0,fadeout=0.3); cue(wt(15,4),'pen-scribble.mp3',-5,dur=e(15)-wt(15,4)+0.2,fadeout=0.2)
+cue(J0-0.2,'es-hit-scary.mp3',-9,dur=1.4,fadeout=0.5); cue(J0,'es-whisper-swell.mp3',-24,dur=1.2,fadeout=0.3)
 cue(J1,'es-hit-loud.mp3',-6,dur=0.8,fadeout=0.4); cue(J1+0.02,'js-evil-impact.mp3',-15)
 # souk, attar, smoke
 cue(b(18),'es-crowd-walla.mp3',-30,dur=b(20)-b(18),fadein=0.4,fadeout=0.3); cue(wt(19,5),'newspaper.mp3',-9,dur=0.8,fadeout=0.3)

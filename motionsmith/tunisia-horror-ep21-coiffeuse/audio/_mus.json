@@ -6,7 +6,7 @@
 {
 "t": 0,
 "file": "../assets/music/lv/es-miasma_120_8_q.wav",
-"gain": -23.2,
+"gain": -24.9,
 "align": "start",
 "dur": 7.996,
 "fadein": 0.3,
@@ -15,7 +15,7 @@
 {
 "t": 8.096,
 "file": "../assets/music/lv/es-spiral_15_20.06_q.wav",
-"gain": -18.9,
+"gain": -19.1,
 "align": "start",
 "dur": 20.056,
 "fadein": 0.5,
@@ -24,7 +24,7 @@
 {
 "t": 28.152,
 "file": "../assets/music/lv/es-i-cant-see_0_30.65_q.wav",
-"gain": -16.1,
+"gain": -20.0,
 "align": "start",
 "dur": 30.652,
 "fadein": 1.0,
@@ -33,7 +33,7 @@
 {
 "t": 59.904,
 "file": "../assets/music/lv/es-miasma_30_7.3_q.wav",
-"gain": -23.0,
+"gain": -23.4,
 "align": "start",
 "dur": 7.304000000000002,
 "fadein": 0.5,
@@ -42,7 +42,7 @@
 {
 "t": 68.858,
 "file": "../assets/music/lv/es-sleep-forever_40_8.93_q.wav",
-"gain": -21.7,
+"gain": -24.6,
 "align": "start",
 "dur": 8.929999999999993,
 "fadein": 1.0,
@@ -51,7 +51,7 @@
 {
 "t": 79.288,
 "file": "../assets/music/lv/es-miasma_60_12.92_q.wav",
-"gain": -19.4,
+"gain": -19.0,
 "align": "start",
 "dur": 12.924999999999997,
 "fadein": 0.6,
@@ -60,7 +60,7 @@
 {
 "t": 92.213,
 "file": "../assets/music/lv/es-sleep-forever_10_24.15_q.wav",
-"gain": -19.5,
+"gain": -22.5,
 "align": "start",
 "dur": 24.147000000000006,
 "fadein": 1.5,
