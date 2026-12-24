@@ -1,6 +1,6 @@
-# 5 NOVARY reels — voice panels (Google AI Studio, one voice: Zali)
+# 4 NOVARY reels — voice panels (Google AI Studio, one voice: Zali)
 
-One script = one generation. Paste the style of that script, then the whole script block, unchanged. Save the WAV under the given name in `motionsmith/novary-5reels/vo/`. Work in this order: 1, 2, 3, 4, 5 and push after EACH file.
+One script = one generation. Paste the style of that script, then the whole script block, unchanged. Save the WAV under the given name in `motionsmith/novary-5reels/vo/`. Work in this order: 1, 2, 4, 5 and push after EACH file. (Script 3, the taxi, is postponed: its text is kept in scripts/3_taxi2_voice.txt.)
 
 ## 1 — «البيت بلاش» ج2  →  save as `vo/1_bit2.wav`  (41 lines)
 
@@ -94,48 +94,6 @@ Script:
 ثْلَاثَة: تِخْدْمِي مْعَاهَا العُمْرْ الكُلّْ… عْلَى الأَقَلّْ البْرُوشِينْغْ بْلَاشْ.
 وَاحِدْ، زُوزْ وَلَّا ثْلَاثَة؟ قُولِيلِي فِي الكُومُنْتَارْ…
 وْتَاڨِي صَاحِبْتِكْ اللِّي تَحْلِفْ: «شَعْرِي طْبِيعِي.»
-```
-
-## 3 — «التاكسي بلاش» ج2  →  save as `vo/3_taxi2.wav`  (32 lines)
-
-Style instructions:
-```
-Read in Tunisian Derja as a young Tunisian woman telling a horror story to a friend at night: low, close to the mic, a natural lively pace, a short pause at each line break. She is scared but sarcastic: the lines after «أما مخّك التونسي يقول» are dry and funny, with a small smile in the voice. Speed up and get breathless at the scares. Quoted characters: a different tone for each (a happy little girl, an annoyed wife who turns warm, a tired sad driver; the song line is sung softly and nervously), never shouting. The vote at the end: calm, quiet, a little playful.
-```
-Script:
-```
-كَانْ شِيفُورْ تَاكْسِي يْعَيَّطْلِكْ بْإِسْمِكْ… مَا تْجَاوْبِيهِشْ.
-حَتَّى كَانْ الكُورْسَة بْلَاشْ.
-وْحَتَّى كَانْ عِينِيهْ يْقَطّْرُو.
-فِي الجُزْءْ اللِّي فَاتْ، رْكِبْتِي تَاكْسِي بْلَاشْ… وْبِحْذَاكْ بْنَيَّة، أُمّْهَا تْلَوِّجْ عْلِيهَا.
-اليُومْ نْجَرّْبُو الحَلّْ نُومْرُو زُوزْ: نْعَيّْطُو لْأُمّْهَا.
-تَوَّا أَيّْ بْنِتْ عَاقْلَة تْعَيِّطْ لِلْبُولِيسْ.
-أَمَّا مُخِّكْ التُّونْسِي يْقُولْ:
-«وْنْقُولِلْهُمْ شْنُوَّة؟ رْكِبْتْ مْعَ مِيِّتْ… خَاطْرُو بْلَاشْ؟»
-تْعَيّْطِيلْهَا بِغْنَايِتْهَا: «مَحْلَا مَحْلَا قَدّْهَا…»
-عْلَى القَنْطْرَة… أُمّْ السَّفْسَارِي. وَاقْفَة.
-الشِّيفُورْ يَضْرِبْ فْرَانْ… وْهَالمَرَّة، الفْرَانْ يْشِدّْ.
-البْنَيَّة تْصِيحْ: «مَامَا! رَانِي مْعَ بَابَا!»
-وْأُمّْهَا تْغَزْرِلُو: «ثْمَانْيَة وْعِشْرِينْ سْنَة… وْمَا سْأَلْتِشْ عْلَى الثّْنِيَّة؟»
-يْهَبِّطْ رَاسُو: «أَنَا اللِّي طُحْتْ بِاللّْوَاجْ فِي الوَادْ.»
-«وْمْنِينْ تَعْرِفْ إِسْمِي؟»
-يْوَرِّيكْ مِيدِعْةْ بِنْتُو… وْإِسْمْهَا مْطَرَّزْ عْلِيهَا:
-إِسْمِكْ إِنْتِي.
-«بِنْتِي مَا وَصَّلْتْهَاشْ… نْوَصِّلْ كُلّْ بْنِتْ عَنْدْهَا إِسْمْهَا. بْلَاشْ.»
-مَرْتُو تْمِدّْلُو يِدّْهَا: «نْرَوّْحُو؟»
-يْنَحِّي خِيطْ أَحْمَرْ مِنْ صُبْعُو…
-وْيِمْشِيوْ الثّْلَاثَة، يِدّْ فِي يِدّْ.
-أَمَّا التَّاكْسِي… مَا يُقْعُدْشْ بْلَا شِيفُورْ.
-تِرْمْشِي… تَلْقَايْ رُوحِكْ فِي بْلَاصْتُو.
-الخِيطْ الأَحْمَرْ عْلَى صُبْعِكْ… وْكُمِّكْ يْقَطَّرْ.
-السَّاعَة وَحْدَة. بَابْ عْلِيوَة. بْنِتْ وَحْدْهَا… وْتَعْرْفِي إِسْمْهَا.
-وْفُمِّكْ يِتْكَلِّمْ وَحْدُو: «طَالْعَة لْنَابِلْ؟ أُطْلْعِي… بْلَاشْ.»
-قُدَّامِكْ ثْلَاثَة حْلُولْ:
-وَاحِدْ: تْقُولِيلْهَا «أُهْرْبِي»… وْتْسُوقِي وَحْدِكْ، العْمُرْ الكُلّْ.
-زُوزْ: تَعْطِيهَا بْلَاصْتِكْ وْتْرَوّْحِي… وْتُقْعُدْ هِيَّ.
-ثْلَاثَة: تِخْدْمِي كُلّْ لِيلَة… عْلَى الأَقَلّْ المَازُوطْ بْلَاشْ.
-وَاحِدْ، زُوزْ وَلَّا ثْلَاثَة؟ قُولِيلِي فِي الكُومُنْتَارْ…
-وْتَاڨِي صَاحِبْتِكْ اللِّي تْقُلِّكْ: «وَصّْلِينِي… عْلَى ثْنِيّْتِكْ.»
 ```
 
 ## 4 — «صندوق العروسة» ج2  →  save as `vo/4_sandouk2.wav`  (33 lines)
