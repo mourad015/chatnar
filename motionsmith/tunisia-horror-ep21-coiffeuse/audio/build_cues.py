@@ -51,15 +51,15 @@ cue(b(7),'record-scratch.mp3',-19,dur=1.0,fadeout=0.2); cue(wt(7,5),'coins-drop.
 cue(b(8),'steps-stone.mp3',-9,dur=1.4,fadeout=0.3); cue(wt(8,3),'es-whisper-swell.mp3',-17,dur=1.2,fadeout=0.3)
 cue(b(9),'es-hairdryer.mp3',-28,dur=e(11)-b(9),fadein=0.4,fadeout=0.5)
 cue(b(12),'es-scissors.mp3',-6,dur=3.0,fadeout=0.4); cue(wt(12,5),'paper-flip.mp3',-20)
-cue(b(15),'skin-rub.mp3',-22,dur=1.0,fadeout=0.3); cue(wt(15,4),'pen-scribble.mp3',-5,dur=e(15)-wt(15,4)+0.2,fadeout=0.2)
+cue(b(15),'skin-rub.mp3',-22,dur=1.0,fadeout=0.3); cue(wt(15,4),'pen-scribble.mp3',2,dur=e(15)-wt(15,4)+0.2,fadeout=0.2)
 cue(J0-0.2,'es-hit-scary.mp3',-9,dur=1.4,fadeout=0.5); cue(J0,'es-whisper-swell.mp3',-24,dur=1.2,fadeout=0.3)
 cue(J1,'es-hit-loud.mp3',-6,dur=0.8,fadeout=0.4); cue(J1+0.02,'js-evil-impact.mp3',-15)
 # souk, attar, smoke
-cue(b(18),'es-crowd-walla.mp3',-30,dur=b(20)-b(18),fadein=0.4,fadeout=0.3); cue(wt(19,5),'newspaper.mp3',-2,dur=0.8,fadeout=0.3)
+cue(b(18),'es-crowd-walla.mp3',-21,dur=b(20)-b(18),fadein=0.4,fadeout=0.3); cue(wt(19,5),'newspaper.mp3',-2,dur=0.8,fadeout=0.3)
 cue(J2,'es-hit-loud.mp3',-6,dur=0.8,fadeout=0.4); cue(J2,'tr-boom-deep.mp3',-16); cue(b(21),'es-whisper-swell.mp3',-14,dur=1.4,fadeout=0.4)
 cue(b(22),'es-fire.mp3',-2,dur=e(22)-b(22),fadein=0.3,fadeout=0.5); cue(wt(22,6),'wind-eerie.mp3',-24,dur=e(22)-wt(22,6)+0.6,fadein=0.3,fadeout=0.4)
 # choice
 cue(wt(24,0)-0.3,'ding.mp3',-24); cue(b(25)-0.3,'ding.mp3',-24); cue(b(26)-0.35,'ding.mp3',-24)
-cue(wt(24,3),'steps-stone.mp3',-13,dur=1.0,fadeout=0.3); cue(wt(25,2),'es-scissors.mp3',-6,dur=1.2,fadeout=0.3); cue(wt(25,5),'es-lighter.mp3',-14); cue(wt(26,5),'pops.mp3',-19)
+cue(wt(24,3)-0.3,'steps-stone.mp3',-6,dur=1.0,fadeout=0.3); cue(wt(25,2),'es-scissors.mp3',-6,dur=1.2,fadeout=0.3); cue(wt(25,5),'es-lighter.mp3',-14); cue(wt(26,5),'pops.mp3',-19)
 cue(e(28)+0.3,'es-hit-scary.mp3',-14,dur=1.6,fadeout=0.8)
 finish([FL,J0,J1,J2])
