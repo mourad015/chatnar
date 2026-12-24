@@ -34,7 +34,7 @@ S(wt(7, 2), (c, T, u) => cam(c, T, u, [540, 940, 1.35], [540, 930, 1.5], () => X
 S(wt(7, 5), (c, T, u) => cam2(c, T, u, [540, 900, 1.0], [540, 890, 1.08], () => { softBg(c, x => taxiDash(x, T, T, { hand: 0, noGear: 1, radio: 0 })); shade(c, 0.3, '10,8,24'); soft(c, 540, 800, 700, 700, '255,170,190', 0.25); N.brain(c, T, 540, 800, 1.45, { arms: 0.5, talk: talk(T, wt(7, 5), e(7)), sly: 1, lx: Math.sin(T * 2.4), ly: 0 }); }), 'cut', 'hall');
 // ---- the song, the bridge
 S(b(8), (c, T, u) => cam(c, T, u, [500, 950, 1.25], [490, 965, 1.4], () => MEtaxi(c, T, { fear: 0.5, open: 1.1, mouth: 0.25 + 0.2 * Math.abs(Math.sin(T * 6)) })), 'cut', 'night');
-S(wt(8, 2), (c, T, u) => cam(c, T, u, [540, 930, 1.5], [540, 930, 1.85], () => GIRLB(c, T, { sing: 1 })), 'cut', 'teal');
+S(wt(8, 2), (c, T, u) => cam(c, T, u, [540, 930, 1.5], [540, 930, 1.85], () => GIRLB(c, T, { sing: 0 })), 'cut', 'teal');
 S(b(9) - 0.1, (c, T, u) => cam(c, T, u, [540, 960, 1.0], [540, 950, 1.1], () => X.safBridge(c, T, { k: 0.15 + 0.1 * u })), 'dip', 'night');
 S(wt(9, 2), (c, T, u) => cam(c, T, u, [540, 900, 1.15], [540, 880, 1.3], () => X.safBridge(c, T, { k: 0.35 + 0.15 * u })), 'cut', 'night');
 S(wt(9, 4), (c, T, u) => { cam(c, T, u, [528, 470, 2.1], [528, 470, 2.35], () => SAFX(c, T, { eye: 1, dim: 0 }), shake(T, wt(9, 4), 20, 0.35)); white(c, T, wt(9, 4)); }, 'cut', 'red');
@@ -46,13 +46,13 @@ S(wt(11, 2), (c, T, u) => cam(c, T, u, [540, 960, 1.0], [540, 950, 1.08], () => 
 S(b(12), (c, T, u) => cam2(c, T, u, [540, 960, 1.0], [540, 940, 1.06], () => X.motherGlare(c, T, { mood: 'cross', talk: 0 })), 'cut', 'bkhour');
 S(wt(12, 2), (c, T, u) => cam2(c, T, u, [540, 820, 1.35], [540, 810, 1.45], () => X.motherGlare(c, T, { mood: 'cross', talk: talk(T, wt(12, 2), wt(12, 5) - 0.2) })), 'cut', 'bkhour');
 S(wt(12, 5), (c, T, u) => cam(c, T, u, [540, 900, 1.2], [540, 930, 1.3], () => DRIN(c, T, { look: [0.7, 0.3] })), 'cut', 'night');
-S(b(13), (c, T, u) => cam(c, T, u, [540, 920, 1.35], [540, 940, 1.5], () => DRIN(c, T, { look: [0, 0.9], talk: talk(T, wt(13, 2), e(13)) })), 'cut', 'night');
+S(b(13), (c, T, u) => cam(c, T, u, [540, 920, 1.35], [540, 940, 1.5], () => X.driverBow(c, T, { k: seg(T, wt(13, 0) + 0.15, wt(13, 1) + 0.35, travel), talk: talk(T, wt(13, 2), e(13)) })), 'cut', 'night');
 S(wt(13, 3), (c, T, u) => { cam(c, T, u, [540, 1230, 1.12], [560, 1290, 1.25], () => wadi(c, T, T, { fall: 0.1 + 0.9 * u })); stamp(c, T, wt(13, 3) + 0.1, '1998', 540, 420, '#f5a623', 120); }, 'cloth', 'memory');
 S(b(14), (c, T, u) => cam(c, T, u, [500, 950, 1.35], [490, 965, 1.5], () => MEtaxi(c, T, { fear: 0.5, open: 1.2, mouth: 0.15 + 0.15 * Math.abs(Math.sin(T * 7)) })), 'dip', 'night');
 S(b(15), (c, T, u) => cam(c, T, u, [540, 960, 1.0], [540, 950, 1.1], () => X.smock(c, T, { slide: 0 })), 'cut', 'night');
 S(wt(15, 3), (c, T, u) => cam(c, T, u, [540, 900, 1.35], [540, 890, 1.55], () => X.smock(c, T, { slide: 0.35 * u })), 'cut', 'night');
 S(b(16) - 0.35, (c, T, u) => cam(c, T, u, [540, 900, 1.6], [540, 890, 1.75], () => X.smock(c, T, { slide: 0.35 + 0.65 * seg(T, b(16) - 0.3, wt(16, 1)) })), 'cut', 'red');
-S(wt(16, 1), (c, T, u) => { cam(c, T, u, [480, 960, 1.55], [475, 975, 1.7], () => MEtaxi(c, T, { fear: 1, open: 1.5, mouth: 0.3 }), shake(T, wt(16, 1), 18, 0.35)); white(c, T, wt(16, 1)); }, 'cut', 'red');
+S(wt(16, 1), (c, T, u) => { cam(c, T, u, [480, 960, 1.55], [475, 975, 1.7], () => MEtaxi(c, T, { fear: 1, open: 1.5, mouth: 0.3 }), shake(T, wt(16, 1) + 0.28, 18, 0.35)); if (T >= wt(16, 1) + 0.28) white(c, T, wt(16, 1) + 0.28); }, 'cut', 'red');
 S(b(17), (c, T, u) => cam(c, T, u, [540, 920, 1.2], [540, 925, 1.32], () => DRIN(c, T, { talk: talk(T, b(17), wt(17, 3)), look: [0, 0.2] })), 'cut', 'night');
 S(wt(17, 3), (c, T, u) => cam(c, T, u, [540, 960, 1.02], [560, 955, 1.1], () => X.roadGirls(c, T, { k: u })), 'cut', 'night');
 S(wt(17, 7), (c, T, u) => cam(c, T, u, [540, 940, 1.15], [540, 940, 1.22], () => X.meterZero(c, T, { calm: 1 })), 'cut', 'hall');

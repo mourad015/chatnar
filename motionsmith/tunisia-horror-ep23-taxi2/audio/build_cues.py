@@ -61,7 +61,7 @@ cue(BR,'brake-stop.mp3',-14,skip=0.6,dur=wt(10,5)-BR+0.3,fadein=0.03,fadeout=0.4
 cue(wt(11,2)-0.2,'es-car-door.mp3',-17); cue(wt(12,1),'record-scratch.mp3',-23,dur=0.6,fadeout=0.2); cue(b(13),'drips.mp3',-20,dur=1.2,fadeout=0.3)
 cue(wt(13,3)+0.5,'es-splash-big.mp3',-18,dur=1.7,fadeout=0.7)
 cue(b(15),'drips.mp3',-18,dur=e(15)-b(15),fadeout=0.4); cue(b(16)-0.3,'es-whisper-swell.mp3',-19,dur=NM-b(16)+0.25,fadeout=0.05)
-cue(NM,'es-hit-loud.mp3',-7,dur=0.9,fadeout=0.45); cue(NM+0.02,'js-evil-impact.mp3',-16,dur=1.6,fadeout=0.8)
+cue(NM+0.28,'es-hit-loud.mp3',-7,dur=0.9,fadeout=0.45); cue(NM+0.30,'js-evil-impact.mp3',-16,dur=1.6,fadeout=0.8)
 cue(wt(17,8),'ding.mp3',-24); cue(b(20),'steps-stone.mp3',-21,dur=e(20)-b(20),fadein=0.2,fadeout=0.6); cue(wt(20,2),'es-bells-small.mp3',-25,skip=1.6,dur=1.4,fadeout=0.6)
 # the taxi wants a driver
 cue(b(21)-0.2,'es-creak-long.mp3',-20,dur=1.8,fadein=0.1,fadeout=0.3); cue(wt(21,5),'key-lock.mp3',-14)
@@ -75,4 +75,4 @@ cue(wt(27,2),'barefoot-run.mp3',-19,dur=0.9,fadeout=0.3); cue(wt(27,3),'wind-eer
 cue(wt(29,4),'pour-bowl.mp3',-24,dur=1.4,fadein=0.1,fadeout=0.4); cue(wt(29,7),'pops.mp3',-19)
 cue(b(31)+0.1,'paper-flip.mp3',-23); cue(wt(31,3)-0.1,'es-key-turn.mp3',-22,dur=0.6,fadeout=0.2); cue(wt(31,5),'pops.mp3',-19)
 cue(EN+0.3,'es-car-door.mp3',-15); cue(EN+0.35,'es-hit-scary.mp3',-15,dur=1.6,fadeout=0.8)
-finish([J1,SAF,NM,YOU])
+finish([J1,SAF,NM+0.28,YOU])

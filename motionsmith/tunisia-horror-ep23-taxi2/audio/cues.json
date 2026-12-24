@@ -328,7 +328,7 @@
 "fadeout": 0.05
 },
 {
-"t": 48.773,
+"t": 49.053,
 "file": "../assets/sfx/es-hit-loud.mp3",
 "gain": -20.8,
 "align": "start",
@@ -336,9 +336,9 @@
 "fadeout": 0.45
 },
 {
-"t": 48.793,
+"t": 49.073,
 "file": "../assets/sfx/js-evil-impact.mp3",
-"gain": -13.8,
+"gain": -13.9,
 "align": "start",
 "dur": 1.6,
 "fadeout": 0.8
@@ -406,7 +406,7 @@
 {
 "t": 60.568,
 "file": "../assets/music/lv/es-miasma_30_17.22_q.wav",
-"gain": -20.7,
+"gain": -20.6,
 "align": "start",
 "dur": 17.223000000000013,
 "fadein": 0.5,
@@ -492,7 +492,7 @@
 {
 "t": 71.887,
 "file": "../assets/sfx/heartbeat-phone.wav",
-"gain": -22.4,
+"gain": -22.3,
 "align": "start",
 "dur": 1.425999999999999,
 "fadeout": 0.3
