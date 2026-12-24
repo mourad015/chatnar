@@ -11,7 +11,7 @@ g=lambda k,v:G.get(k,v)
 def transitions():
     for s in SH[1:]:
         t,tr=s["t"],s["tr"]
-        if tr.startswith("whip"): cue(t-0.2,"swish-bright.mp3",-14)
+        if tr.startswith("whip"): cue(t-0.42,"swish-bright.mp3",-27)
         elif tr=="zoom": cue(t-0.25,"swish-harsh.mp3",-27)
         elif tr=="flash": cue(t-0.05,"camera-flash.mp3",-26)
         elif tr in("cloth","fog"): cue(t-0.35,"whoosh-reverse.mp3",-27)

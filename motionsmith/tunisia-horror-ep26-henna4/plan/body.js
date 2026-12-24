@@ -70,8 +70,8 @@ S(wt(23, 2), (c, T, u) => cam(c, T, u, [540, 950, 1.0], [520, 964, 1.12], () => 
 S(b(24), (c, T, u) => cam(c, T, u, [540, 960, 1.0], [540, 960, 1.15], () => K.palmMacro(c, T, { rub: 0.2 + 0.8 * seg(T, b(24), wt(24, 3)), glow: 0.2 })), 'cut', 'hall');
 S(wt(24, 3), (c, T, u) => cam2(c, T, u, [540, 910, 1.0], [560, 905, 1.08], () => K.nameStays(c, T, {}), shake(T, wt(24, 4), 9, 0.25)), 'cut', 'red');
 S(b(25), (c, T, u) => cam(c, T, u, [550, 941, 1.14], [560, 965, 1.3], () => K.palmMacro(c, T, { cy: 745, drop: seg(T, wt(25, 1), e(25), x => x), glow: 0.5 })), 'cut', 'hook');
-const W1 = (T, k, d = 0.3) => clamp((T - wt(26, k) + 0.06) / d), CS = b(27) - 1.2; // the couscous only if the voice leaves room after «حماتك»
-S(b(26), (c, T, u) => cam2(c, T, u, [540, 985, 1.02], [540, 975, 1.1], () => K.palmMacro(c, T, { cy: 745, dark: 1130, write: [W1(T, 0), W1(T, 1), W1(T, 2, 0.22), W1(T, 3)], glow: 0.6 })), 'cut', 'hook');
+const W1 = (T, k, d = 0.3) => clamp((T - wt(26, k) + 0.2) / d), CS = b(27) - 0.92; // the couscous only if the voice leaves room after «حماتك»
+S(b(26), (c, T, u) => cam2(c, T, u, [540, 985, 1.02], [540, 975, 1.1], () => K.palmMacro(c, T, { cy: 745, dark: 1130, write: [W1(T, 0), W1(T, 1), W1(T, 2, 0.22), W1(T, 3, 0.26)], glow: 0.6 })), 'cut', 'hook');
 if (b(27) - CS > 0.75) S(CS, (c, T, u) => cam(c, T, u, [540, 970, 1.0], [540, 949, 1.08], () => K.couscous(c, T, {})), 'cloth', 'bkhour');
 // ---- the three choices
 const VT = (c, T, hi) => vote3(c, T, V0, hi);

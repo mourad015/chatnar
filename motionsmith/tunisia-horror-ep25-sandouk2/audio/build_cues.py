@@ -71,7 +71,7 @@ cue(J3,'es-hit-scary.mp3',-7,dur=1.1,fadeout=0.5); cue(J3,'tr-boom-dark.mp3',-16
 cue(b(19),'heartbeat-phone.wav',-22,dur=e(19)-b(19),fadein=0.3,fadeout=0.3); cue(wt(19,2)+0.1,'key-lock.mp3',-14); cue(wt(19,4),'skin-rub.mp3',-22,dur=0.9,fadeout=0.3); cue(wt(19,6)+0.05,'es-bells-small.mp3',-20,skip=1.6,dur=1.2,fadeout=0.5)
 # 1987
 cue(wt(21,1),'wedding-cheer.mp3',-28,dur=e(21)-wt(21,1),fadein=0.4,fadeout=0.4); cue(wt(22,1)+0.35,'barefoot-run.mp3',-16,dur=max(0.6,wt(22,3)-wt(22,1)-0.3),fadeout=0.2)
-cue(wt(22,6),'es-whisper-swell.mp3',-24,dur=1.2,fadeout=0.4); cue(b(23)+0.2,'pen-scribble.mp3',-11,dur=0.7,fadeout=0.2); cue(wt(23,3),'pen-scribble.mp3',-9,dur=0.7,fadeout=0.2); cue(wt(23,5),'pen-scribble.mp3',-8,dur=0.7,fadeout=0.2)
+cue(wt(22,6),'es-whisper-swell.mp3',-24,dur=1.2,fadeout=0.4); cue(b(23)+0.2,'pen-scribble.mp3',-11,dur=0.7,fadeout=0.2); cue(wt(23,3),'pen-scribble.mp3',-9,dur=0.7,fadeout=0.2); cue(wt(23,5)+0.18,'pen-scribble.mp3',-8,dur=0.7,fadeout=0.2)
 # the bill, the photo
 cue(wt(24,2),'ding.mp3',-25); cue(wt(24,3)+0.1,'paper-flip.mp3',-17); cue(wt(24,5),'coins-drop.mp3',-23,dur=0.9,fadeout=0.3)
 cue(b(25)+0.1,'skin-rub.mp3',-17,dur=1.0,fadeout=0.3); cue(b(25),'es-bells-small.mp3',-27,skip=1.6,dur=1.4,fadeout=0.5); cue(wt(25,5),'heartbeat-phone.wav',-14,dur=max(0.4,J1-wt(25,5)-0.08),fadein=0.1,fadeout=0.05)

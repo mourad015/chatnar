@@ -565,7 +565,7 @@
 "fadeout": 0.2
 },
 {
-"t": 64.25,
+"t": 64.23,
 "file": "../assets/sfx/pen-scribble.mp3",
 "gain": -5.0,
 "align": "start",
@@ -733,7 +733,7 @@
 {
 "t": 88.103,
 "file": "../assets/sfx/tube-hum.mp3",
-"gain": -19.1,
+"gain": -23.1,
 "align": "start",
 "dur": 2.5400000000000063,
 "fadein": 0.2,

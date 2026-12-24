@@ -116,6 +116,12 @@
 "fadeout": 0.2
 },
 {
+"t": 15.096,
+"file": "../assets/sfx/swish-bright.mp3",
+"gain": -13.0,
+"align": "start"
+},
+{
 "t": 15.216,
 "file": "../assets/sfx/steps-stone.mp3",
 "gain": -8.2,
@@ -123,12 +129,6 @@
 "dur": 4.165000000000001,
 "fadein": 0.2,
 "fadeout": 0.3
-},
-{
-"t": 15.316,
-"file": "../assets/sfx/swish-bright.mp3",
-"gain": -5.0,
-"align": "start"
 },
 {
 "t": 17.494,
@@ -498,9 +498,9 @@
 "align": "start"
 },
 {
-"t": 63.553,
+"t": 63.333,
 "file": "../assets/sfx/swish-bright.mp3",
-"gain": -5.0,
+"gain": -13.0,
 "align": "start"
 },
 {
@@ -561,7 +561,7 @@
 "fadeout": 0.6
 },
 {
-"t": 71.81,
+"t": 72.09,
 "file": "../assets/sfx/whoosh-reverse.mp3",
 "gain": -28.5,
 "align": "start"
