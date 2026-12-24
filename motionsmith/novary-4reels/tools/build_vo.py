@@ -15,6 +15,9 @@ FX = {
   'saf':    'rubberband=pitch=0.95,lowpass=f=6000,chorus=0.7:0.9:55:0.4:0.25:2,aecho=0.8:0.75:95|190:0.45|0.3',  # the safsari woman
   'bride':  'rubberband=pitch=0.82,lowpass=f=4200,chorus=0.6:0.9:45|62:0.4|0.32:0.3|0.45:2|1.4,aecho=0.8:0.7:80|170:0.45|0.28',  # the burnt bride
   'oldman': 'rubberband=pitch=0.8,lowpass=f=5500,aecho=0.8:0.5:50:0.3',                     # the old man at the door
+  'driver': 'rubberband=pitch=0.8,lowpass=f=4800,aecho=0.8:0.4:18|34:0.25|0.15',            # the taxi driver, inside a closed car
+  'girl':   'rubberband=pitch=1.3,highpass=f=220,aecho=0.8:0.6:60|130:0.3|0.18',            # the little girl
+  'habiba': 'rubberband=pitch=1.07,highpass=f=120,aecho=0.8:0.4:28:0.22',                   # the sweet hairdresser
   'phone':  'highpass=f=360,lowpass=f=3300,acompressor=threshold=-22dB:ratio=4:attack=5:release=80',  # on a phone speaker
 }
 G = P.get('gains', {}); R = sorted(P['ranges']); D = dur(VT); parts = []; p = 0.0

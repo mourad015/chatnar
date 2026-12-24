@@ -18,7 +18,7 @@ def transitions():
         elif tr=="slam": cue(t-0.03,"tr-boom-dark.mp3",-20)
 def finish(SC):
     global C
-    EXTRA=float(os.environ.get("EXTRA","6"))
+    EXTRA=float(os.environ.get("EXTRA","9"))
     for c in C:
         if "/music/" not in c["file"] and any(j-0.1<=c["t"]<=j+0.3 for j in SC): c["gain"]-=EXTRA
     if len(sys.argv)>1: C=[c for c in C if "/music/" in c["file"] or "drone" in c["file"]]
