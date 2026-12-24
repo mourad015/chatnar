@@ -25,3 +25,14 @@ Vertical 9:16 photoreal horror cover. Night, a small medina room lit by a brass 
 ## 3 — «التاكسي بلاش» ج2
 
 Vertical 9:16 photoreal horror cover. Night, heavy rain, seen from the pavement through the open window of an old yellow Tunisian taxi. Very large in the frame, a young Tunisian woman with long dark hair and a pink sweater sits at the steering wheel, her mouth stretched in a smile that is far too wide while her wide eyes are full of tears and beg for help, looking straight at the viewer. One hand grips the wheel, a red thread tied around her finger, river water dripping from her sleeve. Behind her in the dark back seat, a small girl with wet black hair and an old white dress sits very still. Thick red smoke fills the inside of the car, crimson rim light on the hair and on the wet yellow door, raindrops in sharp focus on the metal, deep black shadows, film grain, shallow depth of field. No text, no letters, no taxi sign with writing.
+
+
+## 6 — «جلب الحبيب» ج3
+```
+Vertical 9:16 photoreal horror cover. Night, inside a narrow old Tunisian spice shop, shelves of glass jars and hanging dried herbs lost in the dark. Very large in the frame, face close to the camera, an old Tunisian spice seller with a red chechia, a long white beard and no eyebrows at all, deep wrinkles, calm dark eyes looking straight at the viewer, smiling far too warmly with a full mouth of polished gold teeth, one single tooth among them still white and fresh. In the bottom corner, close to the lens, his weathered hand holds out a small paper cone of glowing incense. Thick red smoke pours from the cone and wraps around his shoulders, crimson rim light on the chechia and the beard, warm gold reflections on the teeth, deep black shadows, film grain, shallow depth of field. No text, no letters, no writing on the paper or the jars.
+```
+
+## 7 — «قروب العايلة» ج3
+```
+Vertical 9:16 photoreal horror cover. Night, the open door of a Tunisian apartment. Very large in the frame, an elderly Tunisian grandmother wrapped in a white sefsari stands with her back to us in the corridor, her head turned over her shoulder much too far, her kind wrinkled face looking straight at the viewer with a gentle smile that does not reach her pale eyes. She holds a steaming bowl of couscous behind her back. Around her, hundreds of red rose petals fall and burn at the edges like embers. In the bottom corner, close to the lens, a young woman's hand holds a phone that lights the scene cold blue, its screen only a soft glow. Thick red smoke along the floor, crimson rim light on the white cloth, deep black shadows, film grain, shallow depth of field. No text, no letters, nothing readable on the phone.
+```
