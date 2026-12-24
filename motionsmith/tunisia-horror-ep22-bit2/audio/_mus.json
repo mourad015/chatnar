@@ -1,0 +1,115 @@
+{
+"duration": 159.19,
+"fps": 30,
+"out": "../cache/mus",
+"cues": [
+{
+"t": 0,
+"file": "../assets/music/lv/es-miasma_120_3.36_q.wav",
+"gain": -25.7,
+"align": "start",
+"dur": 3.3649999999999998,
+"fadein": 0.2,
+"fadeout": 0.06
+},
+{
+"t": 4.045,
+"file": "../assets/music/lv/es-miasma_126_5.16_q.wav",
+"gain": -22.9,
+"align": "start",
+"dur": 5.162000000000001,
+"fadein": 0.3,
+"fadeout": 0.4
+},
+{
+"t": 9.307,
+"file": "../assets/music/lv/es-spiral_15_12.24_q.wav",
+"gain": -22.6,
+"align": "start",
+"dur": 12.243999999999998,
+"fadein": 0.5,
+"fadeout": 0.12
+},
+{
+"t": 25.75,
+"file": "../assets/music/lv/es-spiral_50_7.37_q.wav",
+"gain": -18.1,
+"align": "start",
+"dur": 7.372,
+"fadein": 0.4,
+"fadeout": 0.3
+},
+{
+"t": 33.322,
+"file": "../assets/music/lv/es-miasma_30_17.01_q.wav",
+"gain": -21.9,
+"align": "start",
+"dur": 17.009999999999998,
+"fadein": 0.8,
+"fadeout": 0.4
+},
+{
+"t": 50.832,
+"file": "../assets/music/lv/es-sleep-forever_10_14.05_q.wav",
+"gain": -22.1,
+"align": "start",
+"dur": 14.053999999999995,
+"fadein": 0.8,
+"fadeout": 0.15
+},
+{
+"t": 68.113,
+"file": "../assets/music/lv/es-i-cant-see_30_5.6_q.wav",
+"gain": -18.3,
+"align": "start",
+"dur": 5.599999999999994,
+"fadein": 0.8,
+"fadeout": 0.12
+},
+{
+"t": 81.498,
+"file": "../assets/music/lv/es-sleep-forever_45_22.55_q.wav",
+"gain": -21.7,
+"align": "start",
+"dur": 22.549000000000007,
+"fadein": 0.8,
+"fadeout": 0.12
+},
+{
+"t": 105.397,
+"file": "../assets/music/lv/es-miasma_60_14.32_q.wav",
+"gain": -16.7,
+"align": "start",
+"dur": 14.320000000000007,
+"fadein": 0.8,
+"fadeout": 0.3
+},
+{
+"t": 121.598,
+"file": "../assets/music/lv/es-spiral_80_11.96_q.wav",
+"gain": -19.7,
+"align": "start",
+"dur": 11.959000000000017,
+"fadein": 0.5,
+"fadeout": 0.4
+},
+{
+"t": 133.657,
+"file": "../assets/music/lv/es-i-cant-see_70_11.24_q.wav",
+"gain": -20.9,
+"align": "start",
+"dur": 11.243999999999971,
+"fadein": 0.6,
+"fadeout": 0.12
+},
+{
+"t": 146.956,
+"file": "../assets/music/lv/es-sleep-forever_10_12.23_q.wav",
+"gain": -23.3,
+"align": "start",
+"dur": 12.234000000000009,
+"fadein": 0.6,
+"fadeout": 1.8
+}
+]
+}

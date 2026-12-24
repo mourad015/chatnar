@@ -1,0 +1,58 @@
+0 [narrator] You sit up in bed at night while a long cut lock of hair curls in through the window like a beckoning finger.
+1 [narrator] You touch your shortened hair ends and look sadly at the lock in the window.
+2 [narrator] Close-up: the floating lock of hair has twisted into the shape of your own open mouth.
+3 [narrator] Flashback: smiling Habiba with black-hennaed fingers ties a paper packet with red thread behind your salon chair.
+4 [narrator] A big number 1 card, with you in a hoodie tiptoeing towards the salon in the medina alley.
+5 [narrator] The salon door stands ajar in the dark alley, with a strip of light on the ground and you frozen on the step.
+6 [narrator] A wall of shelves filled with paper packets tied in red thread, all trembling, with your small silhouette in front.
+7 [narrator] Close-up of one packet with a few strands of hair moving out of it like small feelers.
+8 [narrator] Your hands hold an open packet, completely empty, with its red thread hanging loose.
+9 [narrator] An old yellowed packet labelled «نجاة» glows softly, with the pale outline of a veiled bride behind it.
+10 [نجاة (whisper from the packet)] You hold Najet's packet to your ear with your eyes wide.
+11 [narrator] Habiba's tall silhouette fills the lit salon doorway, her long shadow reaching across the floor.
+12 [narrator] You crouch behind the salon chair with only your curious eyes peeking over the top.
+13 [narrator] Habiba from behind, her perfect golden-brown chignon shining under the lamp.
+14 [narrator] Habiba sits down at her lit mirror and raises her black-hennaed fingers to her chignon.
+15 [narrator] Close-up of her two hands lifting the whole chignon upwards, her head still hidden by her arms.
+16 [narrator] In the mirror, Habiba is completely bald and calm, holding the golden wig in her hands.
+17 [narrator] A sensible girl's silhouette sprints out of the salon, leaving a dust cloud.
+18 [narrator] A small cartoon brain with a red chechia pops up above your head with one eyebrow raised.
+19 [مخّك التونسي (narrator, dry)] The brain, dressed as a detective, points at a shampoo bottle on the counter still in its wrapping and covered in cobwebs.
+20 [narrator] The wig on its stand, with fine strands running out to rows of tiny faceless bride silhouettes.
+21 [narrator] Macro shot: one dark strand, your hair colour, freshly sewn into the golden wig with red thread, with your empty packet beside it.
+22 [narrator] Habiba, with the wig back on, gives a slow wide smile in the mirror.
+23 [narrator] Close-up of your face behind the chair: terrified eyes and exactly the same wide smile.
+24 [narrator] Habiba raises one hand at the mirror and your hand shoots up from behind the chair, giving you away.
+25 [حبيبة (in the girl's own voice)] Habiba looks straight at you through the mirror, speaking, while your own mouth moves with hers.
+26 [حبيبة (in the girl's own voice)] In the mirror, Habiba's reflection now has your face under the golden chignon.
+27 [narrator] Three numbered paper packets tied in red thread stand in a row on the salon counter.
+28 [narrator] Your scissors close in on a single dark strand while the rest of the golden wig rises like waves and leans towards your head.
+29 [narrator] You hold a lit match before the packets and the wig as the names on the packets fade away, yours included.
+30 [narrator] You in a salon apron with a hairdryer and perfect hair, smiling the same smile as Habiba beside you.
+31 [narrator] The numbers 1, 2 and 3 are written on the foggy salon mirror next to a comment bubble.
+32 [narrator] A friend proudly swears with her hand raised while a hair extension slips off behind her.
+
+NOTES: 195 words in 33 lines, counted by script. That is the top of the 165-195 range. If the read runs long, cut line 8 first (3 words). The voiced lines were checked by script to be the same words as the plain text.
+
+WHAT I CHANGED
+- Hook: it now says «شعرك المقصوص» (your cut hair). Plain «شعرك» was confusing, because a first-time listener thinks of the hair on your head. I dropped «في الليل», so it is shorter, and line 6 gives the time. Line 3 now repeats «يعيّطلك».
+- Recap: «المقصوص» added, so a newcomer understands what is in the packet.
+- Line 6: cut to «الصالون محلول». The hook already says that your voice is calling.
+- Najet: «ماتت ليلة عرسها» replaces the year. It is clearer in one hearing and fits the earlier episodes (wedding night, 1987).
+- Line 12: «الباب يتسكّر. حبيبة.» sounded as if she was already in the room, so hiding made no sense. It is now «خطاوي… حبيبة جات.»
+- Line 13: wrong feminine «تتخبّى» changed to «تتخبّاي» (like تلقاي, تستنّاي).
+- Joke: the old one said Habiba told you your hair was damaged and needed a 200-dinar protein treatment. That never happened in part 1, where she offered the brushing free. The new one is about بلاش and about her: she is bald, so she has never bought shampoo.
+- Wig: «بيروك» is now said plainly. Before, the listener had to guess that the chignon was a wig.
+- Hand: «ورا الكرسي» changed to «معاها», so it is heard that your hand copies hers.
+- Habiba's line: «أنا اللي كنت نعيّطلك» replaces «عيّطتلك», whose ط+ت the AI voice would stumble on.
+- Choice 1: the cost was unclear (the hair wakes up, and then what?). Now it looks for a new head.
+- Choice 2: small change from the plan. Your packet is empty, so burning only the shelf could not make you forget your name. You now burn the packets and the chignon, which holds your strand.
+- Last line: now a quote, «شعري طبيعي.», which is easier to say and funnier.
+- Vowels: يْعَيَّطْلِكْ changed to يْعَيِّطْلِكْ, نْجِّمْ to نَجِّمْ, العْمُرْ to العُمْرْ.
+
+FOR THE RECORDING
+- Leave a full beat of silence between «وتنحّي شعرها» and «حبيبة… فرطاسة».
+- Lines 26 and 27 are Habiba speaking in the girl's voice: use the narrator's voice lightly doubled, not Habiba's part 1 voice.
+- Listen to these words in the AI voice: فَرْطَاسَة, شِينْيُونْ, بِيرُوكْ, خْطَاوِي, يْوَشْوْشُو.
+
+There is no claim anywhere that viewers voted. Only two full characters need drawing (you and Habiba). Najet is a packet with a pale outline, and the brides are repeated silhouettes.

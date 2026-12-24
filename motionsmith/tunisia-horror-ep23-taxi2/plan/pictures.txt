@@ -1,0 +1,68 @@
+0 [narrator] Close-up of a taxi rear-view mirror at night, the driver's wet eyes staring straight at you.
+1 [narrator] The old taxi meter glows 0.000 while water runs down its glass.
+2 [narrator] Back in the mirror, muddy river water drips from both of the driver's eyes.
+3 [narrator] Cutaway side view of the old yellow taxi: wet driver in front, you and a small wet-haired girl in the back.
+4 [narrator] A big number 2 card lights up beside the silhouette of a woman in a white safsari.
+5 [narrator] Your thumb hovers over the call button on your phone in the dark back seat.
+6 [narrator] The recurring cartoon brain pops up above your head, arms crossed, very sure of itself.
+7 [your Tunisian brain (narrator, dry)] The brain imagines you at a police desk, dripping and embarrassed, while an officer's pen stops in mid-air.
+8 [narrator, then you, singing softly and nervously] You sing into the dark window and the little girl beside you slowly lifts her head.
+9 [narrator] Through the windscreen, a woman in a dripping white safsari stands motionless in the headlights on the rainy bridge.
+10 [narrator] The driver's wet shoe slams the brake pedal and the taxi stops one step away from the white safsari.
+11 [narrator, then the little girl, bright and happy] The mother opens the back door and the little girl stretches both arms towards her.
+12 [narrator, then the safsari mother, an annoyed wife] The mother, one hand on her hip and her daughter on her arm, glares at the driver, who shrinks in his seat.
+13 [narrator, then the driver, low and tired] The driver bows his head over the wheel; behind him, a faded louage silhouette beside a river and the year 1998.
+14 [you, whispering] You lean forward between the front seats and ask him.
+15 [narrator] The driver holds up a small old school smock, his thumb covering the stitched name on the chest.
+16 [narrator] The thumb slides away from the stitched name, blurred by water, and your shocked face is reflected in the window.
+17 [the driver, sad and gentle] The driver smiles sadly, holding the smock, as silhouettes of girls waiting at the roadside pass in his window.
+18 [narrator, then the safsari mother, now warm] The mother's pale hand reaches through the driver's window, open, waiting for his.
+19 [narrator] Close-up: the driver unties the red thread from his finger and leaves it on the steering wheel.
+20 [narrator] Seen from behind, father, girl and mother walk off hand in hand in the rain, the safsari now dry and glowing warm.
+21 [narrator] The empty driver's seat, the red thread moving on the wheel, and all the door locks clicking down by themselves.
+22 [narrator] After a blink to black, you are sitting in the driver's seat with both hands on the steering wheel.
+23 [narrator] Extreme close-up: the red thread knots itself around your finger, then water starts to drip from your sleeve.
+24 [narrator] The empty Bab Alioua station at night, its clock on 01:00, one girl alone with a bag, seen through your wet windscreen.
+25 [narrator, then you with the driver's flat, wet tone] The taxi window rolls down: your mouth smiles and talks while your eyes are terrified.
+26 [narrator] Three choice cards hang from the rear-view mirror on red threads.
+27 [narrator] Card 1: the girl runs away safely while your taxi drives alone on an endless looping road.
+28 [narrator] Card 2: you walk home free while the girl sits at the wheel with the red thread on her finger.
+29 [narrator] Card 3: you lean on the haunted taxi in sunglasses, dripping, beside a fuel pump that shows 0.000.
+30 [narrator] The three cards swing side by side above an empty comment box with a blinking cursor.
+31 [narrator, quoting a cheerful friend] A smiling friend with three shopping bags is already in the haunted taxi, fastening her seat belt.
+
+NOTES: 32 lines, 194 words (counted by script, splitting on spaces). Apart from the «غنّاية» spelling noted under VOWELLING, the plain and vowelled versions match word for word. No line mentions a vote result.
+
+WHAT I CHANGED
+- Hook: «ما تسألوش منين» was a wrong form for a girl, and it was a weak warning. It is now a real danger: he calls you by name, do not answer. The order is now free ride, then dripping eyes, so the scariest line comes last. «عينيه يقطّرو» matches part 1 («مبلولين»), where he denies crying.
+- Recap: «ضايعة على أمّها» became «أمّها تلوّج عليها», which is what the girl says in part 1.
+- «أمّ السفساري» is now named only when she appears on the bridge. A newcomer hears "her mother" first, then sees who she is.
+- Brain joke: «ما عنديش صولد» was weak, because calling the police is free. The new line is about explaining to the police that you got in with a dead man because it was free.
+- Song: «تعيّطيلها بغنّايتها» now says plainly that singing is how you call the mother.
+- Brake: "for the first time since 1998" contradicted part 1, where he stops to pick you up. It is now «وهالمرّة، الفران يشدّ» (this time the brake holds), and the river line explains it a few seconds later. This departs from the plan's wording on purpose.
+- The girl now says «ماما! راني مع بابا!», echoing her part 1 line. It tells newcomers he is the father, so the wife's joke works at once and «أنا بوها» is no longer needed.
+- The driver's confession is shorter: «أنا اللي طحت باللواج في الواد».
+- The name: he now says why he drives these girls and why it is free. He never got his own daughter home, so he takes home every girl who has her name.
+- Tender moment: the wife holds out her hand and says «نروّحو؟».
+- Red thread: he now takes it off his finger before leaving. In the draft it appeared on your finger with no explanation for newcomers.
+- «الفولان» is gone. By ear it is close to «فلان», and it was a pronunciation risk. It is now «في بلاصتو».
+- «وتعرفي اسمها» at Bab Alioua closes the loop: now you are the driver who knows the name.
+- Choice 1: «تقوللها» corrected to the feminine «تقوليلها». Choice 3 now has a real cost (work every night).
+
+VOWELLING
+- «مِيدِعْةْ بِنْتُو» replaces «مِيدَعْةْ».
+- «مِيِّتْ», not the standard Arabic «مَيِّتْ».
+- «غنّاية» is spelled as in part 1's text and vowelled as in part 1's voice panel (غْنَايَة).
+- Check these in the first take: «تْجَاوْبِيهِشْ», «يَضْرِبْ فْرَانْ», «سْأَلْتِشْ», «مِيدِعْةْ».
+
+DRAWING
+- Never show a readable name on the smock. Keep it blurred by water, so every viewer imagines her own.
+- Show the thread left on the steering wheel after he unties it, then moving to your finger.
+- The safsari drips on the bridge and is dry when they walk off. This is only in the picture now, not in the words.
+- Keep the accident as a faded silhouette with «1998» on screen, because the year is no longer spoken.
+
+VOICE
+- Hold a full beat before «اسمك إنتي.», before «أما التاكسي…» and before «وتعرفي اسمها.»
+- «طالعة لنابل؟ اطلعي… بلاش.» should copy the driver's delivery from part 1.
+
+«ثمانية وعشرين سنة» counts 1998 to 2026. If the reel goes out in 2027 it is still close enough, or change it to «تسعة وعشرين».

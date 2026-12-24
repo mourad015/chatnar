@@ -1,0 +1,55 @@
+0 [narrator] A hand with black henna letters in the palm reaches toward an old hand with black-stained fingertips.
+1 [narrator] Extreme close-up of the palm as the black letters crawl like small worms.
+2 [narrator] A tray of Tunisian sweets slides out of the dark, held by two hennaed hands with no face visible.
+3 [narrator] Old wedding photo of you in white with a man in black sitting beside you; a divorce paper lands on it and the black name shows through.
+4 [narrator] A big number 3 card flips over, and you walk past it looking at the jinn's name in your open palm.
+5 [narrator] A narrow medina alley at midnight with one red door at the end and a street sign with the alley's name.
+6 [Habiba the hairdresser (sweet, bored like a receptionist)] Habiba, pretty with black-hennaed fingers, half opens the red door and holds out a small paper ticket.
+7 [narrator] A row of plastic chairs like at the municipality: you with your ticket, and beside you a stiff man in black politely holding his.
+8 [narrator] The lamp swings: your shadow and the chairs' shadows fall on the wall, and his place is empty.
+9 [narrator] He slowly turns his pale face to you, and the name in your palm glows at the same moment.
+10 [narrator] A dotted outline of a sensible girl runs out of the door while you stay in the chair.
+11 [narrator] The recurring little brain character wearing a red chechia pops up over your head.
+12 [your Tunisian brain (dry, delighted)] The brain compares ticket 6 (yours) with ticket 7 (the jinn's), then remembers a huge queue at a municipality window labelled «مضمون».
+13 [narrator] The jinn leans to your ear, dark damp earth crumbling from his sleeve, and you freeze.
+14 [the jinn (deep, tired whisper)] He sadly opens his own palm, and your name is written there in black henna.
+15 [you (whispering, shocked)] You and the jinn lean together like two patients gossiping in a waiting room.
+16 [narrator, then the jinn (small, ashamed voice)] The scary man shrinks in his chair like a scolded schoolboy, eyes on his shoes.
+17 [narrator] The inner door swings open by itself on red light, with the henna woman in her red melhfa holding the tray of sweets.
+18 [narrator, then the henna woman (suddenly tender, motherly)] She pinches the jinn's cheek, kisses his forehead and pushes a sweet into his mouth.
+19 [narrator] Your wide-eyed face in front of a family portrait on the wall: the henna woman, the jinn and Habiba.
+20 [narrator] Flashback: she knocks on house doors at night, with a photo of her son sticking out of her henna bundle.
+21 [the henna woman (soft, smiling, chilling)] Close-up of her smile with rust-black teeth, pointing one hennaed finger straight at the viewer.
+22 [narrator] The henna woman and Habiba squeeze you between them on a sofa like a family photo, with labels «حماتك» and «لوزتك».
+23 [narrator] Left: you calmly look at the jinn. Right: your knees wobble like jelly in front of the mother-in-law.
+24 [narrator] She grips your wrist and rubs the name with her thumb, and it only gets blacker.
+25 [narrator] Extreme close-up of the palm as wet black henna starts drawing a new line by itself.
+26 [narrator, reading the palm in horror] The full sentence sits in the palm, with the steam of a big couscous dish rising behind it.
+27 [narrator] You stand in the waiting room before three doors numbered 1, 2 and 3.
+28 [narrator] You and the jinn stand bravely side by side under the giant shadow of his mother holding one slipper.
+29 [narrator] She runs one hennaed finger along a shelf and inspects the dust while you stand there with a broom and a packed suitcase waits by the door.
+30 [narrator] You sit like a queen with perfect hair as Habiba blow-dries it, the mother hennas your hand and the jinn holds your bag.
+31 [narrator] Three waiting-room tickets numbered 1, 2 and 3 lie on an open hennaed palm.
+32 [narrator] A smiling friend takes a selfie, and behind her the henna woman winks and lifts the couscous lid.
+
+NOTES: 33 lines, 195 words, the top of the allowed range, so do not add words. I checked an almost-final version by script: word count, and voiced text matching plain text apart from vowels and the house «إسم» hamza. After that I only moved one word: added «الجنّ» in line 14 and removed «وحدو» in line 18, so the count is unchanged. If the recording runs long, cut line 6 first.
+
+What I changed from the draft:
+- Line 4 (recap): now says the free henna married you to a jinn and «حتى الطلاق ما نفعش». In part 3 the judge did accept the divorce, so the old recap left a hole. It also sets up the jinn's «حتى أنا نحبّ نطلّق», which had nothing to refer back to. Pregnancy is still not mentioned.
+- Line 5: «باش تمسحو» sounded like "you all wipe". Now «تمسحلك اسمو بلاش», which matches choice 3 of part 3 and carries the word «بلاش».
+- Lines 8 and 13: the municipality comparison moved out of the narration and into the brain's joke, so the joke lands only once. The brain line now follows the house form «بلاش؟ و…؟»: waiting all day for a «مضمون». The old «دورو» could be heard as the coin.
+- Line 14: now names the jinn, because after the brain line «يوشوشلك» had no clear subject. The wet-earth smell was cut to save words and is kept in the picture.
+- Line 18: «وصحن حلو» could mean "a nice plate". Now «هازّة صحن حلو».
+- Line 19: «تبوسو» became «تبوس الجنّ», so the reveal is clear by ear.
+- Line 21: «حنّتها» became «الحنّة بلاش», the plain question the whole series has been asking.
+- Line 25: reworded so it is clear the palm is rubbed and the name stays.
+- Line 26: «يتكتب» became «يطلع», because the voiced form had a doubled t the voice could trip on.
+- Line 29: «تشدّي صفّ» became «تشدّي مع», which is more natural Derja.
+- Line 30: «تفقّد» could be heard as "loses". Now «تتفقّد».
+- Line 31: added «العمر الكل», so choice 3 has a real cost.
+
+Vowel fixes: تْحِلّْلِكْ and تْحُكّْلِكْ follow the house pattern of يْمِدّْلِكْ. صْحَنْ and الجِمْعَة were corrected.
+
+For the voice: leave a beat after line 22, the strongest line. The jinn is deep and tired, then small on «أمّي». Pause after each question mark in line 24.
+
+Word choice: «حماتك» is kept as briefed. «عزوزتك» is the more popular everyday word. If you prefer it, change lines 23, 24, 27 and 33 together.

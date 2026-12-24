@@ -1,0 +1,60 @@
+0 [narrator] A bride under a white veil stands knocking at an apartment door in a dark stairwell.
+1 [narrator] Peephole view: the veiled bride points at a big 'بلاش' tag.
+2 [narrator] Close-up of your eye at the peephole, with an 'آخر سوم؟' chat bubble crossed out.
+3 [narrator] The red chest with green and gold paint in your room, and behind it the smoky silhouette of a bride.
+4 [narrator] You photograph the chest with your phone, with a big number 2 on screen.
+5 [you (the ad text)] Phone screen showing the listing: chest photo, 'بلاش' and the reason.
+6 [buyer 1] A first message bubble pops up on the phone.
+7 [buyer 2] A second bubble pops up from a man with a moustache avatar.
+8 [you] You type the reply with a tired, flat face.
+9 [buyer 2] The moustache avatar's bubble grows larger while your eye twitches.
+10 [buyer 3] You drop your forehead on the chest as one more bubble pops up.
+11 [narrator] A clock at eleven, the open door, and a woman with her face hidden by a wedding veil, smoke rising from it.
+12 [نجاة (burned, whispering voice)] Close-up of the veil, with no face visible, only two faint glowing points.
+13 [narrator] Your hand on the door handle, frozen.
+14 [narrator] The little brain character in a red chechia appears above your head.
+15 [your Tunisian brain] The brain holds a calculator beside a small moving truck priced 70 and a flight of stairs with its own extra price tag.
+16 [narrator] The bride walks away carrying the huge chest in one hand like a shopping basket, then you sleep smiling.
+17 [narrator] A clock at three, and a dark corridor with two bare feet in silver anklets under a scorched wedding hem.
+18 [نجاة (burned, whispering voice)] The bride's veiled shadow fills the gap behind your closed bedroom door as your eyes snap open in bed.
+19 [narrator] You lift the blanket: the locked silver anklet shines on your ankle.
+20 [narrator] Split screen phone call: you in bed, your mother pale in her kitchen.
+21 [your mother (shaking voice)] Sepia flashback marked 1987: your grandmother, young, in a wedding dress beside the red chest.
+22 [your mother (shaking voice)] The grandmother runs down a medina alley while hands lower the veil onto a frightened نجاة.
+23 [your mother (shaking voice)] The young grandmother cries as she scratches the bride's face out of the framed wedding photo with her nail.
+24 [narrator] A sooty gloved hand gives you a very long till receipt, dated 1987, with your name on it.
+25 [narrator] The old wedding photo slides under the door, and the bride behind the scratches has your face.
+26 [narrator, then نجاة for the quoted words] The shadow of a veil and two anklets show in the light under the closed door.
+27 [narrator] You sit on the bed with three empty choice cards in front of you.
+28 [narrator] Card 1: the open anklet in front of the burnt medina house, lit with wedding candles, and an empty white dress in your size.
+29 [narrator] Card 2: your grandmother in her armchair and slippers, with the veil's shadow on the wall behind her.
+30 [narrator] Card 3: you admire the anklet on your ankle while نجاة sits beside you on the sofa like a flatmate.
+31 [narrator] The three cards side by side with large numbers 1, 2 and 3.
+32 [narrator] A girl in pyjamas types 'آخر سوم؟' while the veiled bride reads over her shoulder.
+
+NOTES: 33 lines, 195 words. A script counted 196, then I cut one word (line 21, «سرّ العايلة» became «السرّ»). 195 is the top of the range, so any added word needs a cut. The same script found that the voiced and plain letters match on every line; line 21 was changed after that check.
+
+CHANGED
+- Line 4 (recap): now «جبتي بلاش صندوق نجاة… عروسة اتحرقت ليلة عرسها». It drops «مولاتو» and says plainly who نجاة is.
+- Line 12: the draft said «عروسة تدقّ» and left the veil to the picture. Now «مرا بفوال عروسة. ريحتها دخّان», so the veil is heard.
+- Line 16 (brain joke): «والدروج بالزايد» was unclear on one hearing. Now «تهزّو بلاش؟ والكميونة بسبعين دينار… من غير الدروج؟», which also brings back the house «بلاش؟ و…؟» form.
+- Line 18: «الخلاخل ترجع» assumed the listener remembers part 1. Now «خلاخل في الكوريدور», the image used in ep18.
+- Line 19 (picture only): نجاة was leaning over the bed, then behind the door seven lines later. She now stays behind the door throughout.
+- Line 25: «ونجاة جابتلك الفاتورة» ties the family secret to why نجاة comes to you. The draft never linked them.
+- Line 26: it now has a verb, «تدخل التصويرة من تحت الباب».
+- Line 29 (choice 1): «ليلة العرس» did not say whose wedding. Now «ليلة عرسك», a clear cost that fits her «جهازي… ولّا جسمك» in ep18. This goes slightly further than the plan, and a part 3 would have to respect it. For length, "it only opens there" is now implied: «تحلّي الخلخال وترجّعيه… أما في الدار المحروقة».
+- Line 30 (choice 2): «ما تنجّمش تهرب مرّتين» became «ما عادش تجري», shorter and drier. I removed the walking stick from the picture, because a bride of 1987 is about sixty today.
+- Line 33: «على البلاش» became «على حاجة بلاش», which is more natural.
+- Vowels: مُتْوَفِّرْ became مِتْوَفِّرْ, because the first sounded like standard Arabic.
+
+KEPT
+- The hook, the ad text, the five Marketplace messages, the mother's lines and the vote line. The feminine forms were already correct.
+
+CONTINUITY
+- Agrees with ep18: نجاة is the grandmother's cousin, burned in 1987, the anklet locked by itself, and the photo was scratched by nail.
+- Agrees with novary-bit2: نجاة was the old man's bride and wanted to leave. She never asks for another girl's name, only «وين جدّتك؟».
+
+VOICE
+- I kept صَنْدُوقْ and خِلْخَالْ as in the recorded ep18 panel. The later «البيت بلاش» panels use صُنْدُوقْ.
+- Not tried in the AI voice. Listen first to: بْفْوَالْ (from French "voile"; if it fails, try فُوَالْ), المَارْكِتْ بْلَاسْ, لِصْفَاقِسْ, الكَمْيُونَة, مَا عَادِشْ, وْتَاڨِي.
+- Play the five messages fast with a notification sound, then hard silence before line 12. Lines 22 to 24 are one quote, so keep the mother's voice across all three.
