@@ -42,7 +42,7 @@ S(b(10), (c, T, u) => cam(c, T, u, [540, 960, 1.0], [540, 990, 1.14], () => X.br
 S(wt(10, 3), (c, T, u) => cam(c, T, u, [540, 940, 1.12], [540, 940, 1.18], () => X.safBridge(c, T, { k: lerp(0.6, 1, seg(T, wt(10, 3), wt(10, 5), decel)), stop: 1 }), shake(T, wt(10, 5), 16, 0.4)), 'cut', 'night');
 // ---- the family
 S(b(11), (c, T, u) => cam(c, T, u, [540, 930, 1.6], [540, 930, 1.85], () => GIRLB(c, T, { sing: 0, smile: 1 })), 'cut', 'night');
-S(wt(11, 2), (c, T, u) => cam(c, T, u, [540, 960, 1.0], [540, 950, 1.08], () => X.reunion(c, T, { k: seg(T, wt(11, 2) - 0.1, wt(11, 3), decel) })), 'cut', 'bkhour');
+S(wt(11, 2), (c, T, u) => cam(c, T, u, [540, 960, 1.0], [540, 950, 1.08], () => X.reunion(c, T, { k: seg(T, wt(11, 2) - 0.05, wt(11, 3) + 0.75, travel) })), 'cut', 'bkhour');
 S(b(12), (c, T, u) => cam2(c, T, u, [540, 960, 1.0], [540, 940, 1.06], () => X.motherGlare(c, T, { mood: 'cross', talk: 0 })), 'cut', 'bkhour');
 S(wt(12, 2), (c, T, u) => cam2(c, T, u, [540, 820, 1.35], [540, 810, 1.45], () => X.motherGlare(c, T, { mood: 'cross', talk: talk(T, wt(12, 2), wt(12, 5) - 0.2) })), 'cut', 'bkhour');
 S(wt(12, 5), (c, T, u) => cam(c, T, u, [540, 900, 1.2], [540, 930, 1.3], () => DRIN(c, T, { look: [0.7, 0.3] })), 'cut', 'night');
