@@ -21,3 +21,20 @@ Vertical 9:16 photorealistic horror poster, 35mm, shallow depth of field. A Tuni
 ```
 Vertical 9:16 photorealistic horror poster, 35mm, shallow depth of field. A dark Tunisian bedroom. An antique red wooden bride's chest painted with green and gold flowers sits open, warm light and smoke coming out of it; inside, an embroidered blouza, silver anklets and an old 1980s wedding photo with the bride's face scratched out. A young Tunisian woman in a traditional embroidered fouta and blouza looks into a tall mirror; in the mirror, standing right behind her, a burnt bride in a ruined white dress and gold headdress whose face is scratched away. A silver anklet glints on the young woman's ankle. Thick red smoke rolls across the top of the frame, crimson rim light, deep black shadows. No text, no letters, no logos, no watermark.
 ```
+
+## Extra covers (asked 24 Dec 2026)
+
+### قروب العايلة 1
+```
+Vertical 9:16 photorealistic horror poster, 35mm, shallow depth of field. A dark Tunisian bedroom at 3 a.m. Large in the foreground, a terrified young Tunisian woman with long black hair and a pink pyjama top sits up in bed under a red striped wool blanket, face close to the camera, lit from below by the cold glow of the phone in her hand, eyes wide, looking straight at the viewer; only the back of the phone is visible. Behind her, a closed wooden bedroom door with a brass handle, warm light under it, and in that strip of light the shadow of two bare feet with the toes pointing the wrong way, away from the room. Thin incense smoke creeps in under the door. On the wall, a dim framed portrait of an old Tunisian grandfather with a white beard, round glasses and a red chechia, his eyes catching the light. Thick red smoke rolls along the top of the frame, crimson rim light on her hair, deep black shadows, film grain. No text, no letters, no logos, no watermark.
+```
+
+### قروب العايلة 2
+```
+Vertical 9:16 photorealistic horror poster, 35mm, shallow depth of field. A dark Tunisian bedroom at night. Large in the foreground, a terrified young Tunisian woman with long black hair and a pink pyjama top holds a phone to her ear, face close to the camera, eyes turned sideways towards the wardrobe behind her, a cold teal glow from the phone on her cheek. Right behind her, an old carved wooden wardrobe stands half open: inside hangs an old man's brown striped wool kachabia and a red chechia, and between the clothes, half hidden in the dark, a tall figure wrapped in a wet white silk Tunisian safsari, one pale eye showing, grey wet bare feet under the hem, water pooling on the floor. A small light glows from a second phone deep in the wardrobe. Thick red smoke rolls along the top of the frame, crimson rim light on the wardrobe door and on her hair, deep black shadows, film grain. No text, no letters, no logos, no watermark.
+```
+
+### جلب الحبيب 2, second version (the attar in the mirror)
+```
+Vertical 9:16 photorealistic horror poster, 35mm, shallow depth of field. A dark Tunisian bedroom at night full of incense smoke. Large in the foreground, a frightened young Tunisian woman with long dark hair, face close to the camera, looking straight at the viewer, a smoking paper cone of incense in her hand. Behind her, a big old mirror with a carved wooden frame, its glass fogged; in the mirror, sitting calmly on her bed, an old Tunisian attar with no eyebrows and no eyelashes, a white beard, a red chechia and a brown striped burnous, smiling with all gold teeth. The bed itself, visible outside the mirror, is empty. Thick red smoke from the incense rolls along the top of the frame, crimson rim light on her hair and on the mirror frame, gold glint on the teeth, deep black shadows, film grain. No text, no letters, no writing on the mirror, no logos, no watermark.
+```
