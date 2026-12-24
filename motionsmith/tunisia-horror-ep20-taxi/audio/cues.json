@@ -239,9 +239,9 @@
 "file": "../assets/sfx/radio-tune.mp3",
 "gain": -20,
 "align": "start",
-"dur": 5.041000000000004,
+"dur": 4.3,
 "fadein": 0.1,
-"fadeout": 0.04
+"fadeout": 0.3
 },
 {
 "t": 37.45,
@@ -250,9 +250,19 @@
 "align": "start"
 },
 {
+"t": 39.88,
+"file": "../assets/sfx/radio-tune.mp3",
+"gain": -13,
+"align": "start",
+"skip": 0.88,
+"dur": 0.8860000000000028,
+"fadein": 0.2,
+"fadeout": 0.03
+},
+{
 "t": 40.646,
 "file": "../assets/sfx/light-off.mp3",
-"gain": -11,
+"gain": -5,
 "align": "start",
 "skip": 5.15,
 "dur": 0.4,

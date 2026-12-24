@@ -50,7 +50,7 @@ cue(FL-0.02,'es-hit-loud.mp3',-10,dur=0.6,fadeout=0.3); cue(FL,'es-whisper-f.mp3
 cue(b(3),'clock-tick.mp3',2,dur=2.0,fadeout=0.3); cue(b(3),'wind-eerie.mp3',-28,dur=b(5)-b(3),fadein=0.5,fadeout=0.5); cue(b(4)+0.4,'brake-stop.mp3',-28,skip=1.5,dur=1.3,fadein=0.1,fadeout=0.4); cue(wt(5,6),'pops.mp3',-20)
 cue(b(8),'record-scratch.mp3',-19,dur=1.0,fadeout=0.2); cue(wt(8,5),'coins-drop.mp3',-7,dur=1.0,fadeout=0.3); cue(wt(8,11),'glitch.mp3',-16)
 # inside
-cue(b(9),'es-car-door.mp3',-14); cue(b(10),'drips.mp3',-2,dur=e(10)-b(10),fadeout=0.3); cue(b(11),'radio-tune.mp3',-20,dur=wt(12,1)+0.02-b(11),fadein=0.1,fadeout=0.04); cue(wt(12,1)-0.1,'light-off.mp3',-11,skip=5.15,dur=0.4,fadein=0.03,fadeout=0.15)
+cue(b(9),'es-car-door.mp3',-14); cue(b(10),'drips.mp3',-2,dur=e(10)-b(10),fadeout=0.3); cue(b(11),'radio-tune.mp3',-20,dur=4.3,fadein=0.1,fadeout=0.3); cue(39.88,'radio-tune.mp3',-13,skip=0.88,dur=wt(12,1)+0.02-39.88,fadein=0.2,fadeout=0.03); cue(wt(12,1)-0.1,'light-off.mp3',-5,skip=5.15,dur=0.4,fadein=0.03,fadeout=0.15)
 cue(J0,'es-hit-scary.mp3',-5,dur=1.0,fadeout=0.4); cue(J0,'heartbeat-phone.wav',-14,dur=e(15)-J0,fadein=0.2,fadeout=0.3)
 cue(wt(16,3),'es-whisper-swell.mp3',-9,dur=1.2,fadeout=0.3)
 cue(J1,'es-hit-loud.mp3',-6,dur=0.8,fadeout=0.4); cue(J1+0.02,'js-evil-impact.mp3',-15); cue(J1,'drips.mp3',4,dur=e(17)-J1,fadeout=0.4)
