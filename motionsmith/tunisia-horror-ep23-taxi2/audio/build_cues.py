@@ -11,7 +11,7 @@ g=lambda k,v:G.get(k,v)
 def transitions():
     for s in SH[1:]:
         t,tr=s["t"],s["tr"]
-        if tr.startswith("whip"): cue(t-0.2,"swish-bright.mp3",-26)
+        if tr.startswith("whip"): cue(t-0.42,"swish-bright.mp3",-27)
         elif tr=="zoom": cue(t-0.25,"swish-harsh.mp3",-27)
         elif tr=="flash": cue(t-0.05,"camera-flash.mp3",-26)
         elif tr in("cloth","fog"): cue(t-0.35,"whoosh-reverse.mp3",-27)
@@ -31,35 +31,48 @@ def finish(SC):
     json.dump(d,open("cues.json" if len(sys.argv)<2 else "_mus.json","w"),ensure_ascii=False,indent=0)
     print(len(C),"cues")
 
-# Reel 6 «التاكسي بلاش»
-FL=wt(0,7)+0.1; J0=b(13); J1=wt(17,3); J2=wt(19,1); J3=wt(20,4)
+# «التاكسي بلاش» الجزء الثاني
+J1=wt(0,4)+0.36; SAF=wt(9,4); BR=wt(10,2); NM=wt(16,1); YOU=wt(22,1); V=b(26); EN=e(31)+0.2
 cue(0.0,'es-miasma.mp3',g('hook',-20),skip=120,dur=b(3)-0.1,fadein=0.3,fadeout=0.4)
-cue(b(3),'es-i-cant-see.mp3',g('station',-6),skip=0,dur=b(6)-b(3),fadein=0.8,fadeout=0.5)
-cue(b(6),'es-spiral.mp3',g('brain',-15),skip=15,dur=b(9)-b(6),fadein=0.5,fadeout=0.6)
-cue(b(9),'es-miasma.mp3',g('taxi',-15),skip=30,dur=J1-0.3-b(9),fadein=0.8,fadeout=0.12)
-cue(b(9),'drone-deep.mp3',-28,skip=20,dur=J1-0.3-b(9),fadein=1.5,fadeout=0.12)
-cue(J1+1.2,'es-miasma.mp3',g('girl',-9),skip=112,dur=b(22)-(J1+1.2),fadein=0.8,fadeout=0.6)
-cue(b(22),'es-sleep-forever.mp3',g('vote',-19),skip=10,dur=D-b(22),fadein=1.5,fadeout=1.8)
+cue(b(3),'es-spiral.mp3',g('story',-15),skip=15,dur=b(8)-0.1-b(3),fadein=0.5,fadeout=0.3)
+cue(b(8),'es-i-cant-see.mp3',g('song',-3),skip=0,dur=SAF-0.12-b(8),fadein=0.8,fadeout=0.12)
+cue(SAF+0.7,'es-miasma.mp3',g('bridge',-14),skip=60,dur=b(15)-0.05-(SAF+0.7),fadein=0.6,fadeout=0.4)
+cue(b(15),'es-spiral.mp3',g('name',-16),skip=40,dur=NM-0.12-b(15),fadein=0.4,fadeout=0.1)
+cue(NM+0.9,'es-sleep-forever.mp3',g('home',-20),skip=40,dur=b(21)-0.35-(NM+0.9),fadein=0.8,fadeout=0.5)
+cue(b(21),'es-miasma.mp3',g('wheel',-14),skip=30,dur=V-0.1-b(21),fadein=0.5,fadeout=0.4)
+cue(V,'es-sleep-forever.mp3',g('vote',-19),skip=10,dur=D-V,fadein=1.2,fadeout=1.8)
 transitions()
-# ambience: rain at the station, rain on the roof and the old engine inside
-cue(0.0,'es-rain-car.mp3',-32,dur=b(9),fadein=0.5,fadeout=0.5); cue(b(9),'es-rain-car.mp3',-26,skip=4,dur=b(22)-b(9),fadein=0.5,fadeout=0.8); cue(b(9),'es-engine-idle.mp3',-26,dur=min(18,b(22)-b(9)),fadein=0.8,fadeout=1.0); cue(b(9)+17.5,'es-engine-idle.mp3',-26,dur=max(1,b(22)-b(9)-17.5),fadein=0.5,fadeout=1.0)
+# rain on the roof, the old engine
+cue(0.0,'es-rain-car.mp3',-30,dur=b(20),fadein=0.5,fadeout=1.0); cue(b(21),'es-rain-car.mp3',-30,skip=4,dur=V-b(21),fadein=0.6,fadeout=0.8)
+cue(b(3)+0.3,'es-engine-idle.mp3',-30,dur=b(7)-b(3)-0.3,fadein=0.6,fadeout=0.6); cue(b(8),'es-engine-idle.mp3',-30,dur=BR-b(8),fadein=0.6,fadeout=0.1)
 # hook
-cue(0.0,'es-hit-scary.mp3',-16,dur=1.4,fadeout=0.6); cue(0.8,'brake-stop.mp3',-30,skip=1.5,dur=1.2,fadein=0.1,fadeout=0.4)
-cue(FL-0.02,'es-hit-loud.mp3',-10,dur=0.6,fadeout=0.3); cue(FL,'es-whisper-f.mp3',-20,dur=0.6,fadeout=0.2); cue(FL,'tr-boom-deep.mp3',-18)
-# station
-cue(b(3),'clock-tick.mp3',2,dur=2.0,fadeout=0.3); cue(b(3),'wind-eerie.mp3',-28,dur=b(5)-b(3),fadein=0.5,fadeout=0.5); cue(b(4)+0.4,'brake-stop.mp3',-28,skip=1.5,dur=1.3,fadein=0.1,fadeout=0.4); cue(wt(5,6),'pops.mp3',-20)
-cue(b(8),'record-scratch.mp3',-19,dur=1.0,fadeout=0.2); cue(wt(8,5),'coins-drop.mp3',-7,dur=1.0,fadeout=0.3); cue(wt(8,11),'glitch.mp3',-16)
-# inside
-cue(b(9),'es-car-door.mp3',-14); cue(b(10),'drips.mp3',-2,dur=e(10)-b(10),fadeout=0.3); cue(b(11),'radio-tune.mp3',-20,dur=4.3,fadein=0.1,fadeout=0.3); cue(39.88,'radio-tune.mp3',-13,skip=0.88,dur=wt(12,1)+0.02-39.88,fadein=0.2,fadeout=0.03); cue(wt(12,1)-0.1,'light-off.mp3',-5,skip=5.15,dur=0.4,fadein=0.03,fadeout=0.15)
-cue(J0,'es-hit-scary.mp3',-5,dur=1.0,fadeout=0.4); cue(J0,'heartbeat-phone.wav',-14,dur=e(15)-J0,fadein=0.2,fadeout=0.3)
-cue(wt(16,3),'es-whisper-swell.mp3',-9,dur=1.2,fadeout=0.3)
-cue(J1,'es-hit-loud.mp3',-6,dur=0.8,fadeout=0.4); cue(J1+0.02,'js-evil-impact.mp3',-15); cue(J1,'drips.mp3',4,dur=e(17)-J1,fadeout=0.4)
-cue(wt(18,3),'wind-eerie.mp3',-24,dur=1.6,fadein=0.2,fadeout=0.4); cue(68.36,'es-whisper-f.mp3',-6,dur=0.55,fadein=0.05,fadeout=0.25)
-cue(J2,'es-hit-scary.mp3',-5,dur=1.0,fadeout=0.4); cue(J2,'drips.mp3',4,dur=1.4,fadeout=0.4)
-cue(J3,'tr-boom-deep.mp3',-15); cue(J3,'es-hit-scary.mp3',-5,dur=1.0,fadeout=0.4)
-cue(b(21),'wind-eerie.mp3',-13,dur=e(21)-b(21)+1,fadein=0.3,fadeout=0.5); cue(wt(21,4),'splash.mp3',-7,dur=1.2,fadeout=0.4)
-# choice
-cue(wt(23,0)-0.3,'ding.mp3',-24); cue(b(24)-0.3,'ding.mp3',-24); cue(b(25)-0.35,'ding.mp3',-24)
-cue(wt(23,2),'es-car-door.mp3',-18); cue(92.02,'es-whisper-f.mp3',-6,dur=0.45,fadein=0.05,fadeout=0.2); cue(wt(25,6),'pops.mp3',-19)
-cue(e(27)+0.3,'es-splash-big.mp3',-16,dur=1.8,fadeout=0.8)
-finish([FL,J0,J1,J2,J3])
+cue(0.0,'es-hit-scary.mp3',-16,dur=1.4,fadeout=0.6); cue(wt(0,3),'es-whisper-f.mp3',-18,dur=0.6,fadein=0.05,fadeout=0.2)
+cue(J1-0.02,'es-hit-loud.mp3',-10,dur=0.7,fadeout=0.35); cue(J1,'tr-boom-deep.mp3',-18)
+cue(b(1),'drips.mp3',-18,dur=e(1)-b(1),fadeout=0.3); cue(wt(1,3),'ding.mp3',-22); cue(wt(2,3),'drips.mp3',-16,dur=1.0,fadeout=0.3)
+# part one, solution two, the brain
+cue(wt(3,4)-0.1,'es-car-door.mp3',-18); cue(wt(4,4)-0.15,'pops.mp3',-19); cue(wt(4,5),'es-whisper-swell.mp3',-22,dur=1.0,fadeout=0.3)
+cue(wt(5,4),'es-ringback.mp3',-24,dur=1.3,fadeout=0.2); cue(wt(6,1)-0.1,'pops.mp3',-19)
+cue(b(7),'typing.mp3',-24,dur=wt(7,2)-b(7),fadeout=0.05); cue(wt(7,2),'record-scratch.mp3',-20,dur=0.8,fadeout=0.2)
+# the song, the bridge, the brake
+cue(wt(8,2),'ghost-whispers.mp3',-24,dur=e(8)-wt(8,2),fadein=0.3,fadeout=0.4); cue(b(9),'wind-eerie.mp3',-24,dur=SAF-b(9),fadein=0.3,fadeout=0.05)
+cue(SAF,'es-hit-scary.mp3',-9,dur=1.2,fadeout=0.6); cue(SAF,'tr-boom-deep.mp3',-17)
+cue(BR,'brake-stop.mp3',-14,skip=0.6,dur=wt(10,5)-BR+0.3,fadein=0.03,fadeout=0.4); cue(BR,'splash.mp3',-20,dur=0.8,fadeout=0.3)
+# the family
+cue(wt(11,2)-0.2,'es-car-door.mp3',-17); cue(wt(12,1),'record-scratch.mp3',-23,dur=0.6,fadeout=0.2); cue(b(13),'drips.mp3',-20,dur=1.2,fadeout=0.3)
+cue(wt(13,3)+0.5,'es-splash-big.mp3',-18,dur=1.7,fadeout=0.7)
+cue(b(15),'drips.mp3',-18,dur=e(15)-b(15),fadeout=0.4); cue(b(16)-0.3,'es-whisper-swell.mp3',-19,dur=NM-b(16)+0.25,fadeout=0.05)
+cue(NM,'es-hit-loud.mp3',-7,dur=0.9,fadeout=0.45); cue(NM+0.02,'js-evil-impact.mp3',-16,dur=1.6,fadeout=0.8)
+cue(wt(17,8),'ding.mp3',-24); cue(b(20),'steps-stone.mp3',-21,dur=e(20)-b(20),fadein=0.2,fadeout=0.6); cue(wt(20,2),'es-bells-small.mp3',-25,skip=1.6,dur=1.4,fadeout=0.6)
+# the taxi wants a driver
+cue(b(21)-0.2,'es-creak-long.mp3',-20,dur=1.8,fadein=0.1,fadeout=0.3); cue(wt(21,5),'key-lock.mp3',-14)
+cue(YOU-0.7,'es-riser-strings.mp3',-24,skip=5.9,dur=0.7,fadeout=0.03); cue(YOU,'es-hit-scary.mp3',-8,dur=1.2,fadeout=0.6); cue(YOU+0.02,'tr-boom-deep.mp3',-16); cue(YOU+0.3,'heartbeat-phone.wav',-15,dur=b(23)-YOU-0.3,fadeout=0.3)
+cue(b(23)+0.1,'skin-rub.mp3',-20,dur=1.2,fadeout=0.3); cue(wt(23,5)-0.1,'drips.mp3',-15,dur=0.9,fadeout=0.2)
+cue(b(24),'clock-tick.mp3',-24,dur=wt(24,4)-b(24),fadeout=0.3); cue(wt(24,6),'heartbeat-phone.wav',-15,dur=e(24)-wt(24,6)+0.2,fadeout=0.3)
+cue(b(25),'door-slide.mp3',-20,dur=0.9,fadeout=0.2); cue(wt(25,5),'tr-boom-deep.mp3',-19); cue(wt(25,6)+0.35,'js-evil-impact.mp3',-19,dur=0.9,fadeout=0.6)
+# the choice
+cue(b(28)-0.3,'ding.mp3',-24); cue(b(29)-0.3,'ding.mp3',-24); cue(b(27)-0.2,'ding.mp3',-24)
+cue(wt(27,2),'barefoot-run.mp3',-19,dur=0.9,fadeout=0.3); cue(wt(27,3),'wind-eerie.mp3',-26,dur=e(27)-wt(27,3)+0.3,fadein=0.2,fadeout=0.4); cue(b(28)+0.3,'es-car-door.mp3',-20)
+cue(wt(29,4),'pour-bowl.mp3',-24,dur=1.4,fadein=0.1,fadeout=0.4); cue(wt(29,7),'pops.mp3',-19)
+cue(b(31)+0.1,'paper-flip.mp3',-23); cue(wt(31,3)-0.1,'es-key-turn.mp3',-22,dur=0.6,fadeout=0.2); cue(wt(31,5),'pops.mp3',-19)
+cue(EN+0.3,'es-car-door.mp3',-15); cue(EN+0.35,'es-hit-scary.mp3',-15,dur=1.6,fadeout=0.8)
+finish([J1,SAF,NM,YOU])
