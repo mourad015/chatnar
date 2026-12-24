@@ -198,7 +198,7 @@
 {
 "t": 31.581,
 "file": "../assets/sfx/es-rain-car.mp3",
-"gain": -20,
+"gain": -24,
 "align": "start",
 "skip": 4,
 "dur": 34.374,
@@ -208,7 +208,7 @@
 {
 "t": 31.581,
 "file": "../assets/sfx/es-engine-idle.mp3",
-"gain": -20,
+"gain": -24,
 "align": "start",
 "dur": 18,
 "fadein": 0.8,
@@ -265,30 +265,30 @@
 },
 {
 "t": 42.48,
-"file": "../assets/sfx/heartbeat.mp3",
-"gain": -32.0,
+"file": "../assets/sfx/heartbeat-phone.wav",
+"gain": -23.0,
 "align": "start",
-"dur": 2.518,
+"dur": 2.49,
 "fadein": 0.2,
 "fadeout": 0.04,
 "skip": 0
 },
 {
-"t": 44.958,
-"file": "../assets/sfx/heartbeat.mp3",
-"gain": -32.0,
+"t": 44.93,
+"file": "../assets/sfx/heartbeat-phone.wav",
+"gain": -23.0,
 "align": "start",
-"dur": 2.518,
+"dur": 2.49,
 "fadein": 0.04,
 "fadeout": 0.04,
 "skip": 0
 },
 {
-"t": 47.436,
-"file": "../assets/sfx/heartbeat.mp3",
-"gain": -32.0,
+"t": 47.381,
+"file": "../assets/sfx/heartbeat-phone.wav",
+"gain": -23.0,
 "align": "start",
-"dur": 2.365,
+"dur": 2.42,
 "fadein": 0.04,
 "fadeout": 0.3,
 "skip": 0
@@ -296,7 +296,7 @@
 {
 "t": 49.081,
 "file": "../assets/sfx/es-engine-idle.mp3",
-"gain": -20,
+"gain": -24,
 "align": "start",
 "dur": 18.022,
 "fadein": 0.5,
@@ -357,7 +357,7 @@
 {
 "t": 65.055,
 "file": "../assets/sfx/es-rain-car.mp3",
-"gain": -20,
+"gain": -24,
 "align": "start",
 "skip": 1.0,
 "dur": 18.931,
@@ -382,7 +382,7 @@
 {
 "t": 66.203,
 "file": "../assets/sfx/es-engine-idle.mp3",
-"gain": -20,
+"gain": -24,
 "align": "start",
 "dur": 17.022,
 "fadein": 0.9,
@@ -390,12 +390,13 @@
 "skip": 1.0
 },
 {
-"t": 67.577,
+"t": 68.36,
 "file": "../assets/sfx/es-whisper-f.mp3",
-"gain": 0,
+"gain": -6,
 "align": "start",
-"dur": 1.0,
-"fadeout": 0.3
+"dur": 0.55,
+"fadein": 0.05,
+"fadeout": 0.25
 },
 {
 "t": 69.486,
@@ -453,7 +454,7 @@
 {
 "t": 82.325,
 "file": "../assets/sfx/es-engine-idle.mp3",
-"gain": -20,
+"gain": -24,
 "align": "start",
 "dur": 1.661,
 "fadein": 0.9,
@@ -494,12 +495,13 @@
 "align": "start"
 },
 {
-"t": 91.023,
+"t": 92.02,
 "file": "../assets/sfx/es-whisper-f.mp3",
-"gain": 0,
+"gain": -6,
 "align": "start",
-"dur": 0.8,
-"fadeout": 0.3
+"dur": 0.45,
+"fadein": 0.05,
+"fadeout": 0.2
 },
 {
 "t": 93.7,
