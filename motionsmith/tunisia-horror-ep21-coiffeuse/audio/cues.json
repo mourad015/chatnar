@@ -32,7 +32,7 @@
 {
 "t": 1.08,
 "file": "../assets/sfx/es-scissors.mp3",
-"gain": -16,
+"gain": -6,
 "align": "start",
 "dur": 1.2,
 "fadeout": 0.3
@@ -136,7 +136,7 @@
 {
 "t": 25.068,
 "file": "../assets/sfx/coins-drop.mp3",
-"gain": -16,
+"gain": -7,
 "align": "start",
 "dur": 1.0,
 "fadeout": 0.3
@@ -167,7 +167,7 @@
 {
 "t": 28.152,
 "file": "../assets/sfx/steps-stone.mp3",
-"gain": -22,
+"gain": -9,
 "align": "start",
 "dur": 1.4,
 "fadeout": 0.3
@@ -204,7 +204,7 @@
 {
 "t": 39.737,
 "file": "../assets/sfx/es-scissors.mp3",
-"gain": -15,
+"gain": -6,
 "align": "start",
 "dur": 3.0,
 "fadeout": 0.4
@@ -309,7 +309,7 @@
 {
 "t": 74.893,
 "file": "../assets/sfx/newspaper.mp3",
-"gain": -9,
+"gain": -2,
 "align": "start",
 "dur": 0.8,
 "fadeout": 0.3
@@ -354,7 +354,7 @@
 {
 "t": 85.248,
 "file": "../assets/sfx/es-fire.mp3",
-"gain": -18,
+"gain": -2,
 "align": "start",
 "dur": 6.440999999999988,
 "fadein": 0.3,
@@ -407,7 +407,7 @@
 {
 "t": 98.972,
 "file": "../assets/sfx/es-scissors.mp3",
-"gain": -18,
+"gain": -6,
 "align": "start",
 "dur": 1.2,
 "fadeout": 0.3
