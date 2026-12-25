@@ -7,8 +7,8 @@
 | 3 | التاكسي بلاش ج2 | finished (v2), reviewed, sent |
 | 4 | صندوق العروسة ج2 | finished (v2), reviewed, sent |
 | 5 | الحنّانة ج4 | finished (v2), reviewed, sent |
-| 6 | جلب الحبيب ج3 | voice, drawings, sound done; rendering, then review |
-| 7 | قروب العايلة ج3 | drawings and sound design done; waiting for the voice (vo/7_groupe3.wav) |
+| 6 | جلب الحبيب ج3 | FINISHED, reviewed twice, sent (v3, 109.9 s) |
+| 7 | قروب العايلة ج3 | drawings reviewed and repaired, sound design done; waiting only for the voice (vo/7_groupe3.wav) |
 
 Drawing code, music, effects and videos are not in git (engine licence, licensed audio, public repo). They were sent privately as backup files.
 
