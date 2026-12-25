@@ -1,0 +1,79 @@
+{
+"duration": 109.96,
+"fps": 30,
+"out": "../cache/mus",
+"cues": [
+{
+"t": 0,
+"file": "../assets/music/lv/es-miasma_120_7.26_q.wav",
+"gain": -26.0,
+"align": "start",
+"dur": 7.263000000000001,
+"fadein": 0.2,
+"fadeout": 0.4
+},
+{
+"t": 7.363,
+"file": "../assets/music/lv/es-spiral_15_19.08_q.wav",
+"gain": -18.5,
+"align": "start",
+"dur": 19.076999999999998,
+"fadein": 0.5,
+"fadeout": 0.15
+},
+{
+"t": 32.021,
+"file": "../assets/music/lv/es-spiral_50_6.99_q.wav",
+"gain": -19.1,
+"align": "start",
+"dur": 6.985999999999997,
+"fadein": 0.3,
+"fadeout": 0.06
+},
+{
+"t": 45.59,
+"file": "../assets/music/lv/es-miasma_60_6.62_q.wav",
+"gain": -23.0,
+"align": "start",
+"dur": 6.620999999999995,
+"fadein": 0.5,
+"fadeout": 0.3
+},
+{
+"t": 52.311,
+"file": "../assets/music/lv/es-spiral_30_7.55_q.wav",
+"gain": -19.8,
+"align": "start",
+"dur": 7.545000000000002,
+"fadein": 0.3,
+"fadeout": 0.25
+},
+{
+"t": 60.206,
+"file": "../assets/music/lv/es-sleep-forever_40_18.45_q.wav",
+"gain": -24.7,
+"align": "start",
+"dur": 18.451000000000015,
+"fadein": 0.6,
+"fadeout": 0.2
+},
+{
+"t": 79.057,
+"file": "../assets/music/lv/es-miasma_30_4.78_q.wav",
+"gain": -21.4,
+"align": "start",
+"dur": 4.780000000000001,
+"fadein": 0.4,
+"fadeout": 0.4
+},
+{
+"t": 83.937,
+"file": "../assets/music/lv/es-sleep-forever_10_26.02_q.wav",
+"gain": -22.5,
+"align": "start",
+"dur": 26.022999999999996,
+"fadein": 1.0,
+"fadeout": 1.8
+}
+]
+}
